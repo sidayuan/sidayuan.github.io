@@ -33,7 +33,7 @@ Highlights:
 </div>
 
 
-I'm a <span style="color:#8B19FF">data scientist</span> by trade and a <span style="color:#8B19FF">mathematician</span> by nature.
+I'm a <span style="color:#8B19FF">data engineer</span> and <span style="color:#8B19FF">data scientist</span> by trade, and a <span style="color:#8B19FF">mathematician</span> by nature.
 
 I currently work at [Canva](https://www.canva.com/). <span style="color:lightgrey">It should go without saying that absolutely nothing on this website reflects the views of my past and present employers, institutions and colleagues. This is my <i>personal</i> space.</span>
 
