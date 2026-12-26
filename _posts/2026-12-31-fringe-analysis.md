@@ -14,27 +14,27 @@ published: True
 ## Why should you read this post?
 
 - You're looking for a new TV show to watch.
-- You've heard about Fringe and you want to know more about it.
-- You want to know which Fringe episodes to skip.
-- You're already a fan of Fringe and want to read a retrospective about the show.
-- You're interested in Fringe from a statistical analysis perspective.
+- You've heard about _Fringe_ and you want to know more about it.
+- You want to know which _Fringe_ episodes to skip.
+- You're already a fan of _Fringe_ and want to read a retrospective about the show.
+- You're interested in _Fringe_ from a statistical analysis perspective.
 - You're interested in seeing how statistical analysis can be applied to a TV show.
-- ... you just want some guy's opinions about every episode of Fringe.
+- ... you just want some guy's opinions about every episode of _Fringe_.
 
 
 ## The tl;dr
 
 In this post:
-- I introduce the TV show Fringe. I argue why you should watch it, and provide a list of episodes to skip if you need it.
-- I provide my thoughts on Fringe as a whole. Why I love the show, what works, what doesn't, and how it changed over time.
+- I introduce the TV show _Fringe_. I argue why you should watch it, and provide a list of episodes to skip if you need it.
+- I provide my thoughts on _Fringe_ as a whole. Why I love the show, what works, what doesn't, and how it changed over time.
 - I conduct statistical analysis on the dataset I had put together throughout my recent rewatch of the show. I examine how my ratings changed from season to season, how episode attributes, character appearances, writers and directors impact my episode ratings. I conduct the same analysis on the IMDb episode average ratings to understand the general audience's tastes for Fringe episodes. From this, I draw conclusions on how my tastes differ to that of the general audience, and the most important factors for a good Fringe episode. We answer fun questions like:
   - How much does skipping bad episodes improve the viewing experience of the show?
   - Which characters do audiences love to see?
-  - Does the Fringe audience like romance?
-  - Does the Fringe audience like moral ambiguity?
-  - Who are the best writers and directors of Fringe?
+  - Does the _Fringe_ audience like romance?
+  - Does the _Fringe_ audience like moral ambiguity?
+  - Who are the best writers and directors of _Fringe_?
   - How much does the writing and directing matter? Which matters more?
-  - What's the theoretically perfect Fringe episode?
+  - What's the theoretically perfect _Fringe_ episode?
 
 <br>
 
@@ -44,7 +44,7 @@ In this post:
 
 <br>
 
-## Intro to Fringe
+## Intro to _Fringe_
 
 <span style="color:red">[TO-DO: image of Fringe posters]</span>
 
@@ -62,9 +62,9 @@ Where _Fringe_ differs from most popular sci-fi is that it's set in the late 200
 _Fringe_ lasted for 100 episodes over five seasons. <span style="color:#8B19FF">It goes places you won't expect</span>, and it's one of the lucky shows that got to the end on its own terms.
 
 
-### Why watch Fringe?
+### Why watch _Fringe_?
 
-I've rewatched _Fringe_ three times at this point, and I'll likely keep rewatching it for the rest of my life. Strangely enough, it's not very well known; I've only come across a few people in my life who had watched the show independently. So let me sell you on the show.
+I've rewatched _Fringe_ four times at this point, and I'll likely keep rewatching it for the rest of my life. Strangely enough, it's not very well known; I've only come across a few people in my life who had watched the show independently. So let me sell you on the show.
 
 ___Fringe_ is fundamentally a brilliant mystery show.__ Not everything is as it seems. As you start watching Fringe, you'll notice bits and pieces of dialogue that seem to suggest there's more to the events depicted in the episodes. It eventually snowballs until the show reveals its secret. And just when you think you've seen the big thing behind the curtains, the show pulls the rug from under you again. And again. The mysteries and secrets to the show are so exciting, that <span style="color:#8B19FF">even on a rewatch it still feels thrilling!</span>
 
@@ -99,7 +99,7 @@ If you're a fellow _Fringe_ fan, you probably want to crucify me for this aggres
 _Fringe_ is actually an ideal show to skip around due to the fact that it has a lot of case-of-the-week episodes that don't move the wider story along. Let me explain how my skip lists work.
 
 The main skip list on the left (10 episodes) is what I'd recommend to anyone on a first watch of the show. These are chosen based meeting all of the following criteria:
-- case-of-the-week episodes that don't contribute to the wider story of Fringe,
+- case-of-the-week episodes that don't contribute to the wider story of _Fringe_,
 - don't have much of a focus on the relationships in the show,
 - and are just mediocre (or even bad).
 
@@ -109,15 +109,154 @@ The main skip list ensures that you're skipping the subpar parts of the show wit
 
 The additional skip list are for first-time viewers who are really impatient, and have low tolerance for mediocre episodes. It pains me to cut more, but if it'll maximise your chances of becoming a _Fringe_ fan, I'll do it. This second skip list are episodes that are better than the ones from the first list and may have a _little_ more character moments, but are still considered subpar case-of-the-week episodes.
 
-If you got to the end of Season 3 using this skip list and now consider yourself a fan of the show (as you should), consider watching some of the episodes you've skipped to get more _Fringe_! Take a look at the ratings and my comments for each of the skipped episodes to get a feel for if they're worth your time.
+If you got to the end of Season 3 using this skip list and now consider yourself a fan of the show (as you should), consider watching some of the episodes you've skipped to get more _Fringe_, or doing a full rewatch one day. Take a look at the ratings and my comments for each of the skipped episodes to get a feel for if they're worth your time.
 
 
-## My retrospective on Fringe
+## A retrospective on _Fringe_
 
-__From this point, you're in the spoilers territory.__
+__From this point on, you're in the spoilers territory.__
+
+_Fringe_ is not a perfect TV show. It's not even my favourite show. But to me, it's the most important.
+
+### My history with the show
+
+I was 11-years-old when I turned on the TV one night in Christchurch, New Zealand. What I saw was a hand coming out of a screen, grabbing a poor victim's head, later finding out that it liquefied his brains. It took me 18 years later to recognise it for what it was. A metaphor. I was the victim. The hand was _Fringe_ reaching out from the TV, grabbing a hold of my frontal lobe for all eternity.
+
+The next day, I told my friends in primary school about what I saw. This cool TV show opening a window into peculiar images I've never seen before. I told them to tune in next time. Some of them must have taken my advice, because some time later, I recall one conversation at the playground in which a couple of friends accused me of being into "weird" TV shows. Well, it's not an insult if it's true.
+
+I followed the show as much as I could, but later that year, I moved with my family to Sydney, Australia. I didn't watch much TV then. Soon after that, I got much more into computers. Video games preoccupied me more than anything else in few years that followed. But I remember at some point trying to stream Season 5 from an unofficial website. I can't remember whether I had watched all of _Fringe_ at that point, or just a sporadic collection of episodes.
+
+At some point during my last few years of high school, I managed to rewatch the whole show. The next rewatch was during my first year of university. That was also when I got into a relationship, and during the end-of-year break, I managed to get my girlfriend to watch the show. The next time I rewatched _Fringe_ was over five years after that, when I just started my second job. A few months ago, _Fringe_ was added Amazon Prime, and since she has a subscription, we gave it another rewatch. That brings us to today.
+
+_Fringe_ with given me so much. It's more than just a good TV show. It was the first show that really got me interested in TV shows and movies. It taught me that it's worth thinking about stories deeply, and to analyse them; there's always more to it than just a "good story". It taught me that stories can have compelling characters and relationships that you can love. It showed me the definition of science fiction and mystery, two of my favourite genres to this day.
+
+It also inspired in me a love for science and beyond. It's no mistake that I took on more science subjects in high school, and ended up pursuing a maths degree. Few people study those things because they already understand their technical significance and applications to society. They study them because they were inspired by something _visceral_. Some people studied physics because they looked up at the night sky and found something beautiful and mysterious. I leaned towards science and maths at least in part because of _Fringe_.
+
+In the episode 'White Tulip', Walter told the other physicist that they weren't able to travel far enough back in time because they were using a lower order Taylor approximation than what's actually needed. I took first year calculus in 2016. So during rewatch that year, I finally understood it. I laughed. Learning maths actually made me enjoy this TV show more. <span style="color:lightgrey">(It's also funny for another reason: mathematicians often joke that physicists like to approximate maths term too loosely.)</span>
+
+### The heart of _Fringe_
+
+I love the show. But every time I rewatch it, I'm reminded that I'm always thinking about the best parts of the show, and not of the show as a whole. Memory will trick you like that. We'll get more into my ratings and the data analysis later in this post; for now I want to discuss the show at a qualitative level.
+
+At the core of _Fringe_ is really just two themes: "how far would you go for the people you love?", and "actions have consequences". These themes are constantly recurring throughout the show, and when they coincide together, you get the best parts of _Fringe_. These are powerful themes, because the former provides an emotional core, while the latter sets up for uncertainty and tragedy, which provides tension. This is a powerful formula for deeply moving and fulfilling stories. For example, the episodes 'Peter', 'White Tulip', 'The Day We Died', 'And Those We've Lost', 'August', 'Marionette' and 'The Firefly' all combine these two themes, and they're easily some of the best episodes of the show.
+
+### The Peter-Walter axis
+
+Since these themes are fundamentally coupled with the relationship between Peter and Walter, we can thus say that their father-son relationship is the soul of the show.
+
+At the beginning of Season 1, Peter loathes his father and is very short with him. He views Walter with suspicion and incompetence. Walter on the other hand seems desperate to rekindle his relationship with his son. The conflict between the characters makes for a powerful setup. From their work together throughout Season 1, their relationship gradually changes. Peter develops empathy and respect for his father, going so far as to proactively protect his mental health, while Walter is able to play a fatherly role in Peter's life. We see the two characters resolving their conflicts and finding new meaning in their relationship.
+
+Since the audience become acquainted to this fragile growth, their relationship is used throughout to elevate the show emotionally. For example, we see the desperation in Peter to save his father in 'Grey Matters', and we see that reciprocated in 'The Firefly'. We feel deeply for their rekindled relationship because we saw the beautiful struggle it took to get there. And when the show ends with "I love you, dad", we feel the devastation so completely and utterly. When the _Fringe_ focuses on Peter and Walter's relationship, we get an outstanding show.
+
+### The Peter-Olivia axis
+
+Olivia and Peter's relationship is another axis of the show. There was always an expectation that they'd be together from the very first episode, yet _Fringe_ takes its time with this. From episode to episode, you get friendly banter between the two. Occasionally, there'll be a shot of one of them touching the other in a platonic way. But it took 35 episodes for their relationship to finally move to something beyond just colleagues. That's one hell of a slowburn.
+
+While not as hard-hitting as the father-son relationship, the romance is still a draw for the show. I'll admit that every time I rewatch the show, seeing their interactions as colleagues and beyond is always something I look forward to. Olivia's stoicism and independence means even the smallest reciprocation of affection before start of their relationship is tantalising.
+
+Where their relationship starts to lose steam is when it becomes the status quo and the tension is gone. In contrast, even after Peter and Walter's relationship become normalised and reach a level of contentment, there's always the tension of its fragility which we feel from Walter's anxiety that he is to be punished by divinity for his actions, which is confirmed by the ending to the show.
+
+### Breadcrumbs and red herrings
+
+In Seasons 1 and 2, _Fringe_ masterfully puts breadcrumbs and foreshadowing that hints at where the show is going. It does so without giving away too much of it to spoil the twists and turns, but provides just enough for the audience to believe that it's going somewhere interesting. Examples like Peter being touchy when his mother is mentioned, Walter saying "I don't want to lose him again", or when the LSD-powered psychic who can identify people from the other universe briefly hesitate when talking to Peter. It's an effective remedy to give audiences a reason to care about the show between the case-of-the-week episodes which make up the majority of the first two seasons.
+
+Where it doesn't work so well is when details are called to attention as an obvious marker for a setup, but the payoff never happens. For example, as the end of the 'The Same Old Story', the eipsode ends with a dramatic and ominous reveal that the antagonist is a clone. But this is never brought up again. This happens again one season later with 'Of Human Action'. And what about Olivia's stepdad sending her creepy birthday cards? Or Olivia saying she knows the face of the man who's going to kill her? These red herrings are a detraction from the show, especially on a rewatch, as they demonstrate a lack of intentionality, or seams in how the show was produced.
+
+For a similar reason, it's not a payoff at all if a callback happens way too far down the line. For example, the observer child was introduced in a mediocre episode in Season 1, yet was brought back 71 episodes later. At that point that's a shallow reference, not a compelling payoff.
+
+### The golden arc
+
+The third act of Season 2 (from episode 15 onwards) and Season 3 is the best stretch of the show. The moment Peter's origin story is revealed, we get a face as well as a motivation to the antagonist. This humanists the enemy, and makes the situation more emotionally, morally and situationally nuanced. It's not your run-of-the-mill bad guy. It's not even a paramilitary wannabes. It's a real clandestine war between two equally capable worlds. I've never seen anything like it. It's an incredible spy thriller, and this new dimension to the show is used to tell compelling unique stories. I love the "Universe B" episodes. I love Fauxlivia, Walternate and all of the alternate versions of the _Fringe_ team; they're well-characterised and very distinct from the primary versions of them that we're used to. All five of my favourite _Fringe_ episodes are in this stretch of 31 episodes. It's easily the best part of the show and when I think of _Fringe_, I think of this.
+
+One thing that _Fringe_ loves to do is to take its time to process major events by following it up with a bunch of case-of-the-week episodes. It uses these episodes as a backdrop while the characters emotionally process the implications of things. For example, the few episodes following Olivia learning about Peter's origin and deliberating with Walter whether to tell him. The six episodes following Olivia's return from the other side and how she processes the tragedy and humiliation of having her life stolen. This is a good idea, it draws out the tension longer so that audiences drown it in. The show often takes opportunities to have the themes in those case-of-the-week episodes to parallel with the wider situation with our characters. 'White Tulip' is the greatest example here, where the two major themes of the show are shared between Walter and the self-contained story in the episode. This is a major reason why I significantly prefer case-of-the-week episodes after the second half of Season 2, as there's actually something for the characters to mull over in parallel.
+
+### Season 4
+
+The ending to Season 3 is the natural ending to _Fringe_. But since the showrunners wanted another season, they introduced a last-minute cliffhanger: Peter suddenly disappears after he saves the day. This was frustrating, but all in service of more _Fringe_, right? Well... we get more of the show, but something feels _different_. It's as if the show has lost its purpose after the satisfying conclusion to Season 3.
+
+When you've played the songs you want to play but the people want more, what do you do? You start playing encores of your classic hits. The first episode feels like a mishmash of the first episodes to Seasons 1 and 2. Peter's relationships with Olivia and Walter get reset as a cheap way to inject tension into them. We get to experience it all again, yay. You like shapeshifters? Here are some new ones! You love Jones right? Of course you do! You remember that weird porcupine monster? Here you go! The excessive rehashing of cases and themes from previous seasons is lacking creativity, but at least it's watchable, as the quality of the episodes are still higher compared to Season 1. So if you wanted more _Fringe_, you got it. But it won't blow your mind.
+
+Lincoln being introduced to the Universe A Fringe team was an awkward mistake. I like his character, but where's his place? He feels more out of place than Peter is, and Peter doesn't even exist! We all know Peter's coming back, so where's all this investment into Lincoln and his crush on Olivia going? The answer is nowhere. And to solve the Lincoln problem, they killed off alt-Lincoln and replaced him with this new Lincoln. Why even bother?
+
+The other timeline changes felt unnecessary and even erased some of the progress in the previous seasons. The worst part is William Bell. I was perfectly content with Bell sacrificing himself at the end of a Season 2 as a misunderstood hero. Now, all of a sudden, he's a world-ending genocidal maniac? While I find Season 4 mostly watchable, the finale to Season 4 was awful for so many reasons. One of them being Olivia having the ability to catch bullets and generate infinite energy. Come on. This season is a fever dream.
+
+Another thing emulated in Season 4 from Season 1 is case-of-the-week episodes where the antagonist is motivated by a psychosexual fixation on women. These episodes are 'Same Old Story' and 'Inner Child' in Season 1, and 'Wallflower' and 'A Short Story About Love' in Season 4. I hate this stuff. It's not fascinating, it's just gross misogynist tropes with the latter two antagonists being straight up incels. 'Wallflower' is the worst one because they really tried to make the guy sympathetic, and I just can't for the love of god understand why. Thankfully it's _only_ four episodes, but it's four episodes too much. This is why I'm a big fan of the skip list -- I don't want a prospective _Fringe_ fan being turned off by stuff like this and missing out on all the great parts of the show.
+
+### Season 5
+
+Episode 19 of Season 4 is our introduction to the observer invasion arc. And thank god for that because it right before the finale to Season 4 we're shown a glimpse of something that's actually worth watching.
+
+Season 5, without a doubt, is great _Fringe_. I found that while it wasn't knocking out my favourite episodes of the show, Season 5 is consistently great. Emphasis on the consistency -- I really do find this season to be by far the most consistent season in terms quality. 'Transilience Thought Unifier Model-11' is a great opener to the season. I'm honestly shocked by the beautiful moments in the episode where the show breathes, which is unfortunately rare for _Fringe_. I love all the off-screen implications too.
+
+The worldbuilding on display for this season is excellent. It also has the benefit of no case-of-the-week episodes, which is undoubtly a factor in its consistency. The finale to Season 5 is incredible and that final scene. Wow. Bring a tissue box or two. It's the perfect way to end the show.
+
+Windmark is the villain I wish Jones and Newton were. I absolutely loved Jones and his episodes in Season 1 were consistently the best. Unfortunately he was wasted in the Season 1 finale with an underwhelming motivation, and Season 4 decided to rehash this as well. Newton was a worth stand-in for Jones in Season 2, but he also became wasted potential in Season 3. Windmark on the other hand met and exceeded the on-screen presence of Jones and Newton, and has a satisfying motivation and character arc.
+
+Etta lacked the oomph that the three main characters have; a distinct characteristic that leaves an impression. Olivia is a tortured stoic. Peter is a charismatic rogue. Walter is an adorable mad genius with regret. Etta is... well-adjusted? There's no tension there. And when she dies, we see her for what she is: a sacrificial lamb to eccentuate the tension in our main characters. More could've been done here.
+
+The resolution to Peter's grief arc is also dissatisfying. After all the insane things he does out of grief, he arrives back at... status quo. That's it? Where's the impact from his actions? That's the second core theme of the show missing from this subplot. In general, whenever _Fringe_ falls short of something great, you can generally use this thematic analysis to understand what it's missing and how it could've been improved.
+
+Also, The soundmixing for this season however is strangely worse compared to every other season.
+
+Overall, the observer invasion arc is my second favourite storyline of the show. It's a worth ending. I absolutely love it.
+
+### Other things
+
+Other thoughts:
+- I wish _Fringe_ episode runtimes remained at the Season 1 runtime of around 50 minutes.
+- I liked Broyles and Astrid. I wish they did more with Astrid than just having her as a stand-in for the audience. Even the most interesting Astrid episode was just about alternate Astrid.
+- I consistently love the "weird" episodes. Even 'Brown Betty', which has the lowest IMDb score of the show. Even lower than 'Unearthed'? Really??
+- I don't like episodes with monsters. Dunno why, just never really my thing.
+- I find it unintentionally funny that Olivia keeps killing the suspects.
+- I like it when antagonists are sympathetic and wish there was more of that.
 
 
-## A statistical analysis of Fringe
+### My top 10 _Fringe_ episodes
+
+There may be some controversial takes in here, but that's why it's _my_ top 10 list and not IMDb's! I also include the comments I had written immediately after watching these episodes.
+
+__10. Season 4 Episode 6 'And Those We've Left Behind'__
+
+A fantastic episode with great emotional pull and some very cool moments. The performance by the wife-husband actors in this episode is just legendary. It's such a great Peter episode too.
+
+__9. Season 3 Episode 1 'Olivia'__
+
+No downtime at all, and we get a tragedy. A beautiful episode about finding one's place, even if underlying it all is a lie. I appreciate when _Fringe_ takes its time.
+
+__8. Season 2 Episode 8 'August'__
+
+Best episode up to this point in the show. It's about the beauty and value of a mundane life. It carries emotional weight that keeps you invested. The payoff from the resolution is significant. It also provides so much more about the observers. An absolute banger.
+
+__7. Season 5 Episode 1 'Transilience Thought Unifier Model-11'__
+
+Wow, what a great episode. There are some shockingly beautiful moments where the show breathes, that are quite rare for _Fringe_. Fantastic writing on display. I also love all the story implications that happen off-camera, told through conversations.
+
+__6. Season 3 Episode 9 'Marionette'__
+
+_Fringe_ goes back to 'normal' after Olivia returns to Universe A, which is how the show likes to process consequences. The scene when Olivia realises the extent of the deceit is heartbreaking, and seeing her try to politely accept it followed by progressively breaking down throughout the episode is beautifully tragic. The case-of-the-week is actually incredible. That ballet scene is an all-timer, and the performance of the guest actor was so exquisitely poignant. The way the episode explored identity is a deep exercise in existential horror that the rest of the show never does as well as this episode.
+
+__5. Season 3 Episode 22 'The Day We Died'__
+
+An incredible episode about blowback and retribution. It has some very emotionally powerful moments, and the flashforward setting is fresh and interesting. We get some key lore questions answered, and the resolution at the end is satisfying. It's the finally a point where the show could conclude, but the jarring cliffhanger at the end leaves an opening for Season 4.
+
+__4. Season 3 Episode 18 'Bloodline'__
+
+Wow what an episode! Thrilling from beginning to end. The climax of the episode is so powerful and emotional. We get to see Henry again. Lincoln and Francis learn that they're pawns on a chessboard. This episode rescues the show from a seven-episode slump. We're so back!
+
+__3. Season 3 Episode 3 'The Plateau'__
+
+The coolest episode of _Fringe_. This is the first full Universe B episode. The antagonist is so cool and the actor's performance is outstanding. The resolution is satisfying. The directing in this episode is a cut above. The editing for when the possibilities are being calculated is so memorable.
+
+__2. Season 2 Episode 18 'White Tulip'__
+
+An absolutely phenomenal case-of-the-week episode. It's a microcosm for what Walter's going through. It's the heart of the show in a nutshell. The emotional beats absolutely land as we feel the ripple effects from 'Peter'. The sci-fi is fantastic. As a cherry on top, the mathematical mistake the physicist made is funny. Easily among the very best of _Fringe_.
+
+__1. Season 2 Episode 16 'Peter'__
+
+This is the soul of _Fringe_. The emotional depth. The answering of questions you didn't even know you had. The culmination of everything that has come before. The incredible performance by John Noble. The inflection point this episode represents for the show. A perfect episode.
+
+
+## A statistical analysis of _Fringe_
 
 
 ### Why did I do this?
@@ -169,7 +308,7 @@ __From this point, you're in the spoilers territory.__
 #### How do my tastes compare to the IMDb audience?
 
 
-#### The theoretically perfect Fringe episode
+#### The theoretically perfect _Fringe_ episode
 
 
 ### Learnings from this exercise
