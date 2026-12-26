@@ -164,13 +164,26 @@ Where it doesn't work so well is when details are called to attention as an obvi
 
 For a similar reason, it's not a payoff at all if a callback happens way too far down the line. For example, the observer child was introduced in a mediocre episode in Season 1, yet was brought back 71 episodes later. At that point that's a shallow reference, not a compelling payoff.
 
-### The golden arc
+### The four arcs
 
-The third act of Season 2 (from episode 15 onwards) and Season 3 is the best stretch of the show. The moment Peter's origin story is revealed, we get a face as well as a motivation to the antagonist. This humanists the enemy, and makes the situation more emotionally, morally and situationally nuanced. It's not your run-of-the-mill bad guy. It's not even a paramilitary wannabes. It's a real clandestine war between two equally capable worlds. I've never seen anything like it. It's an incredible spy thriller, and this new dimension to the show is used to tell compelling unique stories. I love the "Universe B" episodes. I love Fauxlivia, Walternate and all of the alternate versions of the _Fringe_ team; they're well-characterised and very distinct from the primary versions of them that we're used to. All five of my favourite _Fringe_ episodes are in this stretch of 31 episodes. It's easily the best part of the show and when I think of _Fringe_, I think of this.
+ _Fringe_ has five seasons, but I've always found it more useful to think about the first three seasons as two major arcs. I detail these as follows.
+
+ __The Beginning Arc.__ This is the first 35 episodes of _Fringe_, or the entire first season plus the first 15 episodes of the second season. Calling this an arc might be a stretch, as it feels more like a _phase_. In this initial phase, the show is trying to find its footing. The majority of these are mostly mediocre case-of-the-week episodes, and even the story-driven episodes can feel wildly inconsistent. Two things define this first "arc": the show is throwing a wide range of things at the wall and seeing what sticks, and it's not revealed who the enemies really are. Therefore, the Beginning Arc can be thought of as a baseline in which the show has yet to explore its core themes. I wish this initial phase was shorter, and that's the intention behind my skip list.
+
+ __The Golden Arc.__ Otherwise known as the inter-universe war arc. This is comprised of the remainder of Season 2 (from 'Peter') and all of Season 3, which is 30 episodes. The episode before ('Jacksonville') is when we learn that Peter is from the otherside, and the 'Peter' is when we finally meet the man behind the man -- the primary antagonist -- and what terrible tragedy motivates him. This arc is all about the war between the two universes. It begins with its reveal and ends with the ceasefire. I call it the "Golden" Arc because it's the best and most important arc of the show. It's uniquely _Fringe_, and it's what cements the show as great in the eyes of the fans.
+
+ __The Reset Arc.__ This is just Season 4, minus Episode 19 ('Letters of Transit'). 21 Episodes. This arc is defined by a reset of the timeline where Peter went missing. But again, this feels less like an arc and more like a phase, as Season 4 appears to really just be "more _Fringe_". I explain this later.
+
+ __The Future Arc.__ This is Episode 19 ('Letters of Transit') plus Season 5. 14 Episodes. Otherwise known as the observer invasion arc. This arc tells a self-contained end-to-end story about a displaced _Fringe_ team being resistance fighters against a brutal occupation. It's by far the most distinct of the arcs in the show, but it's very _Fringe_ and it definitely concludes the show. It's also some of the best work in the show, a worthy second behind The Golden Arc.
+
+
+### The Golden Arc
+
+The moment Peter's origin story is revealed, we get a face as well as a motivation to the antagonist. This humanises the enemy, and makes the situation more emotionally, morally and situationally nuanced. It's not your run-of-the-mill bad guy. It's not even a paramilitary wannabes. It's a real clandestine war between two equally capable worlds. I've never seen anything like it. It's an incredible spy thriller, and this new dimension to the show is used to tell compelling unique stories. I love the "Universe B" episodes. Each universe is infiltrating the other. There is beautiful symmetry here. I love Fauxlivia, Walternate and all of the alternate versions of the _Fringe_ team; they're well-characterised and very distinct from the versions we're acquainted with. All five of my favourite _Fringe_ episodes are in this stretch of 31 episodes. It's easily the best part of the show and when I think of _Fringe_, I think of this.
 
 One thing that _Fringe_ loves to do is to take its time to process major events by following it up with a bunch of case-of-the-week episodes. It uses these episodes as a backdrop while the characters emotionally process the implications of things. For example, the few episodes following Olivia learning about Peter's origin and deliberating with Walter whether to tell him. The six episodes following Olivia's return from the other side and how she processes the tragedy and humiliation of having her life stolen. This is a good idea, it draws out the tension longer so that audiences drown it in. The show often takes opportunities to have the themes in those case-of-the-week episodes to parallel with the wider situation with our characters. 'White Tulip' is the greatest example here, where the two major themes of the show are shared between Walter and the self-contained story in the episode. This is a major reason why I significantly prefer case-of-the-week episodes after the second half of Season 2, as there's actually something for the characters to mull over in parallel.
 
-### Season 4
+### The Reset Arc
 
 The ending to Season 3 is the natural ending to _Fringe_. But since the showrunners wanted another season, they introduced a last-minute cliffhanger: Peter suddenly disappears after he saves the day. This was frustrating, but all in service of more _Fringe_, right? Well... we get more of the show, but something feels _different_. It's as if the show has lost its purpose after the satisfying conclusion to Season 3.
 
@@ -182,7 +195,7 @@ The other timeline changes felt unnecessary and even erased some of the progress
 
 Another thing emulated in Season 4 from Season 1 is case-of-the-week episodes where the antagonist is motivated by a psychosexual fixation on women. These episodes are 'Same Old Story' and 'Inner Child' in Season 1, and 'Wallflower' and 'A Short Story About Love' in Season 4. I hate this stuff. It's not fascinating, it's just gross misogynist tropes with the latter two antagonists being straight up incels. 'Wallflower' is the worst one because they really tried to make the guy sympathetic, and I just can't for the love of god understand why. Thankfully it's _only_ four episodes, but it's four episodes too much. This is why I'm a big fan of the skip list -- I don't want a prospective _Fringe_ fan being turned off by stuff like this and missing out on all the great parts of the show.
 
-### Season 5
+### The Future Arc
 
 Episode 19 of Season 4 is our introduction to the observer invasion arc. And thank god for that because it right before the finale to Season 4 we're shown a glimpse of something that's actually worth watching.
 
@@ -211,7 +224,7 @@ Other thoughts:
 - I like it when antagonists are sympathetic and wish there was more of that.
 
 
-### My top 10 _Fringe_ episodes
+## My top 10 _Fringe_ episodes
 
 There may be some controversial takes in here, but that's why it's _my_ top 10 list and not IMDb's! I also include the comments I had written immediately after watching these episodes.
 
