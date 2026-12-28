@@ -258,6 +258,13 @@ _Fringe_ is a show with soul. Whatever shortcomings it has, it's more than made 
 
 And that's why I'll keep coming back to the show <span style="color:#8B19FF">for the rest of my life.</span>
 
+<br>
+<div style="text-align: center; color: grey;">
+<i>
+"I love you, dad."
+</i>
+</div>
+<br>
 
 ### Other things
 
@@ -316,42 +323,182 @@ This is the soul of _Fringe_. The emotional depth. The answering of questions yo
 
 ## A statistical analysis of _Fringe_
 
+In my most recent rewatch of the show, I did something different. After each episode, I'd record my rating for the episode along with some brief thoughts. After I finished the rewatch, I enriched this dataset with variables that could potentially explain my ratings. For example:
+- The director and writers for each episode.
+- Whether an episode was a case-of-the-week.
+- Whether an episode was set in Universe B.
+- Whether an episode focused on Olivia and Peter's relationship, or Walter and Peter's relationship, or both.
+- Which characters appeared in the episode.
+
+... and so on. This meant I now have a pretty rich dataset in which we can do some analysis to gain insights into the show as well as audience tastes. That's exactly what we'll dive into in the following.
+
+This is a very different style of analysis compared to the qualitative retrospective above, so the findings are going to be very different. It'll be interesting to see how much agreement there is between the two styles of analysis of _Fringe_.
+
 
 ### Why did I do this?
 
-- What sort of questions was I hoping to answer?
+<div style="text-align: center; color: grey;">
+<i>
+"'Only those that risk going too far can possibly know how far they can go.' That's what Belly used to say."
+<br>
+- Walter Bishop (in 'The Box')
+</i>
+</div>
+<br>
+
+
+To be honest, it all started because I like to rate movies. I too have a [Letterboxd account](https://letterboxd.com/sida1049/).
+
+The reason why I rate movies is because it challenges me to think about why I liked or didn't like it. Calling a movie "good" or "bad" is a thought-terminating reaction. If that's the only way we talked about media, we'd never know how a film could've been improved, what parts of it was good vs what wasn't, and how to create a good film equipped with the learnings from what came before. If my instinct is to give a new movie an 8/10 but there's another movie I watched that was also 8/10 but I liked the latter more, it forces me to defend or revise the former's rating. It's an exciting, organic process in which you arrive at reasons that make sense to you. You're arguing against yourself. It's an enriching exercise.
+
+Some say that rating something is reductive. I agree. But that misses the point; it's not the score that I'm after, but the thought process for how I land on a score that's actually valuable. Something about destinations and journeys.
+
+With _Fringe_, my initial thought was to look at how my rating moved from episode to episode, season to season. I had a general vibe of the quality across the seasons, but I wanted confirmation. But as I started filling out my spreadsheet, I realised that I have something much richer. I had a dataset for which I can do statistcal analysis on. It made me realise I can answer questions like:
+- Does the writing or directing matter more?
+- Who are my favourite characters?
+- How do my tastes compare to the general audience based on IMDb's average scores?
+- What's the theoretically perfect _Fringe_ episode?
+
+This got me very, very excited. We can learn things beyond _Fringe_, and extrapolate insights to the general realm of storytelling itself.
+
 
 #### Why Fringe is a great show to analyse
+
+It was an accident, but halfway into filling out my ratings spreadsheet, I realised something. I had struck gold: _Fringe_ is the perfect TV show to do statistical analysis on. There are two reasons for this.
+
+The first is that the show has 100 episodes. For a TV show, that's a lot. If _Fringe_ only had two seasons, then forget about doing statistics. If it had three seasons, maybe we can do a little bit. But with five whole season and 100 episodes, we're in business. That's a dataset, baby.
+
+The second reason for why the show is perfect for statistics, is precisely because _Fringe_ is not a perfect show. In fact, ratings for episodes can vary rather sharply. For example, I rated 'Of Human Action' a five. The very next episode 'August' is a nine. That's a massive jump. And in statistics, variance is everything. The more variance in a dataset, the more insights you can get from it. We're essentially trying to breakdown the movements of episode ratings by the differences from episode to episode.
+
+Let's think of a counterexample. _Andor_ is an absolute banger of a show. It's also extremely consistent. While I haven't rated it, I imagine most of the episode are probably a nine or ten. Since the ratings don't vary much, it's very difficult or even impossible to attribute the movements of its ratings based on the stuff in each episode. Because there simply isn't much of a _movement_.
+
+So I'm grateful that _Fringe_ isn't always great. <span style="color:lightgrey">That's the statistician in me talking.</span>
 
 
 #### My rating system
 
+At this point you're probably curious about how my rating system actually works. And this is an important point to clarify, as everyone's ratings mean something slightly different.
+
+My rating system is out of ten:
+- __10: A masterpiece.__ No real room for improvement. It's art. It's absolute cinema.
+- __9: I really love it.__ It's very close to a masterpiece.
+- __8: I love it.__ It's great. It's not perfect, but I'd highly recommend it.
+- __7: I like it.__ Has problems, but overall I had a good time.
+- __6: I didn't like it.__ I wish it was done differently. But I can see how the general audience might like it.
+- __5: I really didn't like it.__ I don't see how anyone can. It's not worth watching.
+
+I also give halves, e.g. 7.5/10.
+
+Anything less than five is the hate territory. It's Dante's levels of hell. Thankfully I didn't end up rating any episode less than five. But there were two episodes got a 5/10, and for a show that I love, that's a lot.
+
 
 #### Why this is also a great retrospective on statistical analysis
 
+Any statistician who isn't a liar will tell you that it's actually very rare for statistics to turn up absolute truths. Statistical methods are used as an absolute last resort when there's no other way to get at the truth of something. In a perfect world, no one should have a need for statistical methods.
 
-#### Would I recommend it?
+This is why when academic statisticians conduct any analysis, most of the time the conclusion is "we need to get more data" or "we should conduct more studies". This isn't just procrastination, but an admission of the truth: statistics can point us in the right (but often vague) direction. When we pretend statistical results are the truth, that's when we run into problems and disappointments. Unfortunately, in the private sector, pragmatism is valued above all. Including truth. Which is why businesses that employ people to do stats pretend that statistics is a precise science that can yield the truth. Sometimes, this leads to useful results. Other times, we're in la-la land but we're too "pragmatic" to admit it. That is the curse of statistics: it's extremely useful if we can trust it. But the allure of its potential usefulness blind most people to the _if_ part. Or in other words, wishful thinking.
+
+But today, we're in luck. We're trying to use statistics to understand how different elements of _Fringe_ episodes impact its rating, but unlike most statistical scenarios, we're not totally blind. Because I know what I like. I feel it in my heart of hearts what I prefer and don't prefer about a _Fringe_ episode. Maybe not completely, but at least partially. This means I can actually validate the analysis to assess where it gets things right, and what its blindspots are. This actually makes for an interesting retrospective on statistical analysis itself.
+
+The other neat thing is that we can then apply the same analysis to IMDb ratings with an idea of how much we can trust the insights, based on how much of it is getting right about my tastes.
+
+Without further ado, let's begin.
 
 
 ### At a glance
 
+Before I rewatched the show, if you were to ask me what I'd have rated _Fringe_ as a whole, I'd have given 8/10. This was on the basis that the highs were high and the lows were low, but it's overall a satisfying show. If you were to challenge me to rate the seasons, I'd have given:
+- Season 1: 7.5
+- Season 2: 8
+- Season 3: 8.5
+- Season 4: 7.5
+- Season 5: 8.5
 
-#### What I expected vs what I found
+<span style="color:lightgrey">Funnily enough, according to those season averages, the average rating for the show is 7.97, which is surprisingly close to 8. That was pure luck -- I was expecting something much more off.</span>
 
+As it turns out, my average rating for a _Fringe_ episode was 7.6. That's my series average. I was quite shocked at how low this was.
 
+<span style="color:red">[TO-DO: season ratings]</span>
 
-#### Season breakdown
+Looking at the season averages, they were 7.15 for Season 1, 7.39 for Season 2, 8.14 for Season 3, 7.5 for Season 4, and 8.04 for Season 5. My goodness. So in my head, my score of 8/10 for the show really only applied to when the show was at its peak, which are Season 3 and 5, whereas the other seasons fell significant short of it. That is, about half of _Fringe_ falls closer to my "I like it" category rather than "I love it". This provides ammunition for my hypothesis that we always rate the TV shows we love higher than we should, because we only ever think about the best parts and brush past the mediocre parts.
 
+In comparison, the IMDb audience average per episode is 8.22. IMDb's season averages are 8.02, 8.20, 8.30, 8.21 and 8.45. These scores are inflated compared to mine. This could be due to different interpretations of the rating system - maybe IMDb's 8 is my 7.5. Is my colour red your colour red? Who knows. But one thing that I suspect inflates the IMDb score over time is survivor bias. Viewers who didn't enjoy the show dropped out early, whereas viewers who immediately liked the show stuck around until the end. This is easy to prove: the first episode had 5,698 reviewers on IMDb, whereas the last episode only had 4,166 reviewers. That's a nearly 27% drop off rate for viewers. <span style="color:lightgrey">(That is, if we assume that IMDb reviewers are reliable in reviewing everything they watch and that their viewing habits are representative of the general audience.)</span>
 
+So is it really the case that Season 5 is significantly better than Season 3? Well, we can answer that later.
 
-#### Me vs IMDb audience scores
+Nevertheless, the IMDb prefers Season 5 to over any other season by a pretty significant margin. Does that lend credance to my hypothesis that _Fringe_'s conservatism was always holding it back, and that when it went full blown left-wing terrorism that it unleashed its true potential? It sounds like a stretch when I put it like that, but I do think there's something to it. I postulate that audiences respond well to stories about the liberation, sacrifice, and fighting imperialism from the perspective of the oppressed underdogs. It's why people still tune into stories about World War 2 over 80 laters year. It's why people love _Star Wars_. _Fringe_ already has a strong cast of characters, ideas and lore, so when it's put into the anti-imperialism context, it's no surprise that it takes the show to new heights for many viewers.
 
+Conversely, a question to ask is if I believed in my hypothesis about the Future Arc and politics of _Fringe_, why is Season 3 still slightly higher (+0.1) on average? A fair challenge, but it really boils down to the fact that Season 3 had more greatest-of-all-time episodes, whereas the baseline quality of Season 5 was higher due to the inverted setting. Specifically, the lowest rating I gave for episodes in the Future Arc was 7.5, whereas Season 3 had six episodes (27%) that were 7s. So if it wasn't for the four episodes that I rated 9.5 or higher, Season 5 would've edged out for sure.
+
+Taking a step back, I wonder how strongly do my episode ratings correlate with IMDb's ratings. That is, do they consistently move in the same direction? The correlation coefficient between the two ratings is 0.60. This means that they're definitely correlated: on average when my rating for an episode is higher or lower, so is the IMDb audience rating. However, the two rating systems are far from being perfectly correlated.
+
+<span style="color:red">[TO-DO: episode ratings]</span>
+
+Moreover, it looks like there's a wider spread in the distribution of my ratings compared to IMDb's.
+
+<span style="color:red">[TO-DO: ratings distribution]</span>
+
+This means IMDb's ratings are somewhat "same-y", being clustered around a tighter set of scores. Part of this is likely due to the fact that the IMDb episode ratings are averages, so naturally when we look across averages, they tend to vary less. That is, if I were to pluck out a single IMDb user's episode ratings, they'd probably be just as varied as my ratings are.
+
+Another interesting question is how much variance there is in distribution of scores for each season.
+
+<span style="color:red">[TO-DO: standard deviation by season]</span>
+
+Ignoring the fact that my ratings have a higher variance baseline, we see that both myself and the general audience agree that Season 2 is the most inconsistent in terms of episode quality. It has the highest highs and lowest lows, so this doesn't surprise me. But that's where our agreement stops According to my ratings, Season 5 is by _far_ the most consistent season. But the IMDb audience thinks Season 3 is the most consistent. Meanwhile, I think Season 3 is the second most _inconsistent_. This sharp disagreement in season consistency is very interesting. It hints that there are major disagreements between my preferences and that of the general audience.
 
 
 ### How skipping episodes improves the show
 
+If a viewer were to follow by main skip list, what would be the impact?
+
+Since the episodes skipped are all in Seasons 1 and 2, their impact is isolated to those seasons. If the main skip list was followed
+
+|  | My rating | IMDb rating |
+| --- | --- | --- |
+| Season 1 | Avg: 7.35, Std: 0.64 | Avg: 8.08, Std: 0.44 |
+| Season 2 | Avg: 7.97, Std: 1.07 | Avg: 8.49, Std: 0.57 |
+| Show average | Avg: 7.79, Std: 0.91 | Avg: 8.29, Std: 0.45 |
+
+<span style="color:lightgrey">Std is standard deviation, a measure of variance/spread of the data. Lower means more consistent.</span>
+
+We see that by applying the main skip list, Season 2 becomes significantly better and more consistent. For me, it makes Season 2 almost as goood as Season 5. For the general audience, it makes it the best season of _Fringe_.
+
+If the additional 7 episodes from the second list are skipped:
+
+|  | My rating | IMDb rating |
+| --- | --- | --- |
+| Season 1 | Avg: 7.58, Std: 0.51 | Avg: 8.23, Std: 0.39 |
+| Season 2 | Avg: 8.27, Std: 0.95 | Avg: 8.65, Std: 0.49 |
+| Show average | Avg: 7.89, Std: 0.88 | Avg: 8.34, Std: 0.42 |
+
+For me, Season 1 now becomes better than Season 4, and Season 2 now becomes the best season of _Fringe_. The show average is at 7.9, which is much closer to the 8 in my mind from before this analysis. This is the true impact of the skip list: it provides an experience of the show to new viewers that much more closely resembles the _Fringe_ I hold so highly in my head. It significantly increases the average quality and consistency of the show, which in turn maximises the chances of converting new viewers into fans.
+
+
+### Regression analysis methodology
+
+We now want to understand how the different aspects of _Fringe_ episodes impact our episode ratings. Before we get into it, it's worth going over the methodology we're using since we'll be reusing it over and over.
+
+Regression analysis is a class of statistical methods for understanding how a set of variables move with a target variable. Or in other words, estimating the relationship between variables. In our case, since we want to understand (for example) how whether an episode is case-of-the-week is associated with a change in the episode's ratings. I'm gonna say it: I prefer episodes that aren't case-of-the-week, so I might expect something like "an episode being case-of-the-week is associated with a 0.5 decrease in my ratings, on average". The goal is to estimate that effect, which I'm guessing off the top of my head is a 0.5 decrease but it could be anything (even an increase). This can be done by:
+1. Designing a regression model. This means deciding which variables (e.g. whether an episode is case-of-the-week, whether an episode takes place in Universe B) are going to be part of the model.
+2. Estimating the model's parameters based on the dataset. This means doing the maths to fit the regression model on the data, which gives us the model parameters that  represent the effects associated with those variables (e.g. case-of-the-week is associated with a decrease in my rating by 0.5, Universe B is associated with an increase in my rating by 0.5).
+
+Not every variable we include in the model will have statistical evidence of having any effect based on the data. For example, maybe I include a variable in my regression model for whether the episode features John Scott. Based on the data, the effect associated with John Scott's appearance is very small relative to than the statistical uncertainty associated with the estimate ("standard error"). When this happens, we say that there's no evidence of that variable's effect. And this makes sense: maybe it really doesn't make a difference to my enjoyment of an episode whether John Scott appears in it or not. If that's the case, then we want the regression analysis to reflect this by suggesting that there's no statistically significant effect.
+
+<details>
+<summary>Additional details if you're interested.</summary>
+Now we have a dataset with lots of variables. This means we can have lots of different regression models depending on our choice of variables to include. But the problem is, there's a trade-off: if we include too many variables, we're "spreading the data too thin" and our model will be overwhelmed. The statistical uncertainty will be too high to give us useful insights. But if we choose a very narrow set of variables, we run the risk of (1) missing out on key variables that explain our episode ratings, and (2) not controlling for the effects of confounding variables. For an example of the latter issue, let's say I want to understand the impact of Walternate's appearance on an episode ratings, and I omit the Universe B variable from the model. The problem is that a lot of the time, Walternate appears during Universe B episodes. The model might estimate Walternate's appearance to have an average of +1 on my ratings, but this could actually be due to the fact that I love Universe B episodes, not because I love Walternate. The solution here is to include both variables in the model, so it can try and split their impacts on my ratings correctly by controlling for each other.
+<br>
+
+So how do we choose what set of variables to include in a model? The first answer is that if I just want to understand how a very specific set of variables (e.g. the choice of writers) have on my ratings, then that's valid. No need to fuss over it too much. <span style="color:lightgrey">Actually there is a lot of nuances, but don't worry about it.</span>
+The second is that if I want to trim the model down to compromise with the limited size of the dataset (100 data points) by looking at a smaller set of variables that are most likely relevant, I'll engage in a model selection procedure called backwards elimination. This is where I start by throwing in all the variables in there, calculate the results, eliminate the variable with the least amount of statistical evidence of having any impact on my ratings, recalculate, and repeat. I keep doing this until I reach a model criteria that balances the number of variables the model has based on their relevance observed through this procedure. <span style="color:lightgrey">If you must know, the criteria is minimum AIC constrained by keeping all variables with t-statistic greater than 1. This is an intentional choice to err towards keeping more variables rather than aggressive cutting.</span>
+<br>
+
+One last point. Heteroscedasticity. This is a statistical issue in which the "residuals" from the model appear to have non-random patterns. All you need to know is that if this is detected during the procedure, then we apply a corrective procedure. Just stats stuff. <span style="color:lightgrey">Specifically, we run both the Breusch-Pagan and White tests on the models. If there's statistical evidence in either of then, we apply the HC3 standard error correction.</span>
+</details>
+<br>
 
 ### Episode attributes analysis
+
 
 
 ### Character appearances analysis
