@@ -239,7 +239,7 @@ No seriously, think about it:
 - In 2036, the Observers establish a racially supremacist apartheid state. It's an <span style="color:#8B19FF">extreme authoritarian, patriarchal, right-wing occupation project that views "natives" as animals.</span> Reminds you of anywhere? <span style="color:lightgrey">(Of course I'm talking about the Third Reich!)</span> This is the morally unambiguous evil. There are even Nazi uniforms for god's sake!
 - <span style="color:#8B19FF">The role of Fringe Division in supporting an authoritarian, oppressive system is finally called into question.</span> In 2036, Fringe Division functions much like it used to. <span style="color:#8B19FF">It hasn't really changed</span> -- what did change is the fact that there's now a second, higher class of humans that the Fringe Division can't touch. But even this isn't new: the Fringe Division never prosecuted the military-industrial complex and the elites back then either. The show makes it very clear that despite Broyles' efforts to go soft on his fellow humans like a reluctant manager, his role fundamentally a collaborationist one: police the occupied population through violent mechanisms to support the apartheid state.
 - The original Fringe team play the role of <span style="color:#8B19FF">underground revolutionaries that refuse compromise with the apartheid project.</span> In no uncertain terms, their goal is to topple the oppressive state in any means necessary, or die trying.
-- The Fringe team now has <span style="color:#8B19FF">an expanded range of morally permissible actions that they used to consider abhorrent when they were agents of US authoritarianism</span>, despite these actions can be considered terrorism. These include assassinations of high ranking officers <span style="color:lightgrey">(contrast this with 'Concentrate and Ask Again'!)</span>, destruction of infrastructure, torture and killing of law enforcement, infiltration and corruption of law enforcement, using makeshift chemical weapons to cause instability, and ultimately the destruction of an entire state. In short, <span style="color:#8B19FF">the Fringe team is engaging in radical left-wing terrorism.</span>
+- The Fringe team now has <span style="color:#8B19FF">an expanded range of morally permissible actions that they used to consider abhorrent when they were agents of US authoritarianism</span>, despite these actions can be considered terrorism. These include assassinations of high ranking officers <span style="color:lightgrey">(contrast this with 'Concentrate and Ask Again'!)</span>, guerrilla warfare, destruction of infrastructure, torture and killing of law enforcement, infiltration and corruption of law enforcement, using makeshift chemical weapons to cause instability, and ultimately the destruction of an entire state. In short, <span style="color:#8B19FF">the Fringe team is engaging in radical left-wing terrorism.</span>
 - Anthropogenic climate change is another theme in this arc. The Observers are intentionally polluting the air to make it more palatable to them, but poisonous to everything else on the planet. The Fringe team tries to disrupt this process through direct action. So, <span style="color:#8B19FF">eco-terrorism.</span>
 - There's <span style="color:#8B19FF">agit-prop</span> everywhere. Posters by the resistance to the occupation persuading the public to resist.
 
@@ -490,24 +490,200 @@ Now we have a dataset with lots of variables. This means we can have lots of dif
 <br>
 
 So how do we choose what set of variables to include in a model? The first answer is that if I just want to understand how a very specific set of variables (e.g. the choice of writers) have on my ratings, then that's valid. No need to fuss over it too much. <span style="color:lightgrey">Actually there is a lot of nuances, but don't worry about it.</span>
-The second is that if I want to trim the model down to compromise with the limited size of the dataset (100 data points) by looking at a smaller set of variables that are most likely relevant, I'll engage in a model selection procedure called backwards elimination. This is where I start by throwing in all the variables in there, calculate the results, eliminate the variable with the least amount of statistical evidence of having any impact on my ratings, recalculate, and repeat. I keep doing this until I reach a model criteria that balances the number of variables the model has based on their relevance observed through this procedure. <span style="color:lightgrey">If you must know, the criteria is minimum AIC constrained by keeping all variables with t-statistic greater than 1. This is an intentional choice to err towards keeping more variables rather than aggressive cutting.</span>
+The second is that if I want to trim the model down to compromise with the limited size of the dataset (100 data points) by looking at a smaller set of variables that are most likely relevant, I'll engage in a model selection procedure called backwards elimination. This is where I start by throwing in all the variables in there, calculate the results, eliminate the variable with the least amount of statistical evidence of having any impact on my ratings, recalculate, and repeat. I keep doing this until I reach a model criteria that balances the number of variables the model has based on their relevance observed through this procedure. <span style="color:lightgrey">If you must know, the criteria is minimum AIC constrained by keeping all variables with t-statistic greater than 1. This is an intentional choice to err towards keeping more variables rather than aggressive cutting. Control variables are excluded from the elimination process.</span>
 <br>
 
 One last point. Heteroscedasticity. This is a statistical issue in which the "residuals" from the model appear to have non-random patterns. All you need to know is that if this is detected during the procedure, then we apply a corrective procedure. Just stats stuff. <span style="color:lightgrey">Specifically, we run both the Breusch-Pagan and White tests on the models. If there's statistical evidence in either of then, we apply the HC3 standard error correction.</span>
 </details>
 <br>
 
+The way that we'll be conducting the regression analysis will be split into two parts. The first is where we intentionally choose a set of variables that represent a specific lens in which we can view the show. These are:
+- __Episode attributes.__ Qualitative aspects of an episode, such as whether an episode is case-of-the-week or not.
+- __Character appearances.__ Trying to understand if audiences like/dislike episodes with particular characters.
+- __Director and writers.__ Trying to understand whether audiences like/dislike a particular writer or director.
+
+The second part to the regression analysis is putting variables from all three of the above sets together into one model, to try and produce the model that best explains our ratings. You can think of this as our best attempt at understanding mine and IMDb audience's preferences for _Fringe_ episodes, whereas the above is for trying to understand our preferences from very specific angles.
+
 ### Episode attributes analysis
 
+We begin by looking at episode attributes. In my dataset, these are:
+- `case_of_the_week_episode`. True if an episode is predominantly focused on an isolated case rather than the larger plot.
+- `universe_b_episode`. True if an episode significantly takes place in _present-time_ Universe B. So for 'Peter' this would be false.
+- `weird_episode`. True if it's considered one of the show's famous weird episodes. So Episode 19s of Seasons 2, 3 and 4, and Season 5 Episode 9.
+- `out_of_timeline_episode`. True if the episode is a surprising time jump from the previous. So 'Peter', 'Subject 13', 'The Day We Died' and 'Letters of Transit'.
+- `olivia_peter_relationship_focus`. True if an episode has a significant focus on or development for Olivia and Peter's relationship.
+- `walter_peter_relationship_focus`. Same but for Walter and Peter's relationship.
+- `observer_focus`. True if the episode prominently features Observers. Brief appearances don't count, such as in 'Over There: Part 1' when September walks past Olivia and drops her a note.
+- `major_character_death_event`. True if the episode features the death of a recurring character which we didn't know about prior and they stay dead by the end of the episode. A lot of qualifiers I know, but it's to disqualify stuff like 'Peter' in which the Peter who died isn't a recurring character in the show, and 'Brave New World: Part 2' in which Olivia gets shot in the head but comes back to life minutes later.
+- `has_sympathetic_antagonist`. True if the antagonist for the episode is someone who's portrayed sympathetically. This roughly means that they're depicted as having sympathetic motivations, a tragic character, a victim of circumstance and/or their horrific actions are seen as out of their control or something they didn't have a choice over, or even can be argued as ethical.
+- `has_monster`. True if the episode significantly features a monster. I'm counting that fungus in 'Alone in the World' as one. I'm not counting the parasites in 'Snakehead', because they're just freaky infections.
+
+Aside from these, the only other variable I'm including in the regression analysis is episode number. It acts as a control variable in case the survivorship bias in inflating the scores of later episodes is significant.
+
+__My results:__
+
+| Variable | Coefficient | Standard error | p-value |
+| --- | --- | --- | --- |
+| intercept | 7.170637 | 0.248481 | <0.000001 |
+| <span style="color:darkgrey">episode_number</span> | <span style="color:darkgrey">+0.000516</span> | 0.003773 | <span style="color:darkgrey">0.891511</span> |
+| <span style="color:salmon">case_of_the_week_episode</span> | <span style="color:salmon">-0.388397</span> | 0.210050 | 0.067695 |
+| <span style="color:LimeGreen">__universe_b_episode__</span> | <span style="color:LimeGreen">__+1.006167__</span> | 0.256347 | __0.000168__ |
+| <span style="color:LimeGreen">out_of_timeline_episode</span> | <span style="color:LimeGreen">+0.899278</span> | 0.466560 | 0.057041 |
+| <span style="color:ForestGreen">olivia_peter_relationship_focus</span> | <span style="color:ForestGreen">+0.286584</span> | 0.190524 | 0.135995 |
+| <span style="color:ForestGreen">walter_peter_relationship_focus</span> | <span style="color:ForestGreen">+0.310451</span> | 0.206957 | 0.137057 |
+| <span style="color:LimeGreen">__observer_focus__</span> | <span style="color:LimeGreen">__+0.602075__</span> | 0.263456 | __0.024619__ |
+| <span style="color:ForestGreen">has_sympathetic_antagonist</span> | <span style="color:ForestGreen">+0.348352</span> | 0.216226 | 0.110631 |
+
+R<sup>2</sup> = 0.352876
+
+
+__IMDb results:__
+
+| Variable | Coefficient | Standard error | p-value |
+| --- | --- | --- | --- |
+| intercept | 8.161987 | 0.100204 | <0.000001 |
+| <span style="color:darkgrey">episode_number</span> | <span style="color:darkgrey">+0.001176</span> | 0.001541 | <span style="color:darkgrey">0.445508</span> |
+| <span style="color:salmon">__case_of_the_week_episode__</span> | <span style="color:salmon">__-0.268329__</span> | 0.097686 | <span style="color:salmon">__0.006017__</span> |
+| <span style="color:ForestGreen">__universe_b_episode__</span> | <span style="color:ForestGreen">__+0.248458__</span> | 0.094123 | <span style="color:ForestGreen">__0.008298__</span> |
+| <span style="color:darkgrey">weird_episode</span> | <span style="color:darkgrey">-0.400591</span> | 0.550331 | <span style="color:darkgrey">0.466670</span> |
+| <span style="color:LimeGreen">out_of_timeline_episode</span> | <span style="color:LimeGreen">+0.582596</span> | 0.300167 | <span style="color:LimeGreen">0.052270</span> |
+| <span style="color:ForestGreen">walter_peter_relationship_focus</span> | <span style="color:ForestGreen">+0.204223</span> | 0.112853 | <span style="color:ForestGreen">0.070352</span> |
+| <span style="color:ForestGreen">observer_focus</span> | <span style="color:ForestGreen">+0.228922</span> | 0.136839 | <span style="color:ForestGreen">0.094340</span> |
+| <span style="color:ForestGreen">__major_character_death_event__</span> | <span style="color:ForestGreen">__+0.213955__</span> | 0.102797 | <span style="color:ForestGreen">__0.037404__</span> |
+| <span style="color:darkgrey">has_sympathetic_antagonist</span> | <span style="color:darkgrey">-0.121874</span> | 0.121453 | <span style="color:darkgrey">0.315637</span> |
+| <span style="color:salmon">__has_monster__</span> | <span style="color:salmon">__-0.245696__</span> | 0.082248 | <span style="color:salmon">__0.002815__</span> |
+
+R<sup>2</sup> = 0.476885
 
 
 ### Character appearances analysis
 
 
+__My results:__
+
+| Variable | Coefficient | Standard error | p-value |
+| --- | --- | --- | --- |
+| intercept | 7.329670 | 0.276248 | <0.000001 |
+| <span style="color:darkgrey">episode_number</span> | <span style="color:darkgrey">+0.001303</span> | 0.003632 | <span style="color:darkgrey">0.720695</span> |
+| <span style="color:darkgrey">case_of_the_week_episode</span> | <span style="color:darkgrey">-0.245247</span> | 0.210295 | <span style="color:darkgrey">0.246578</span> |
+| out_of_timeline_episode | +0.973436 | 0.531956 | 0.070536 |
+| __universe_b_episode__ | __+0.743159__ | 0.365141 | __0.044733__ |
+| __observer_focus__ | __+0.689009__ | 0.281367 | __0.016250__ |
+| <span style="color:darkgrey">has_walternate</span> | <span style="color:darkgrey">+0.418707</span> | 0.361152 | <span style="color:darkgrey">0.249341</span> |
+| <span style="color:darkgrey">has_nina</span> | <span style="color:darkgrey">-0.221035</span> | 0.189567 | <span style="color:darkgrey">0.246662</span> |
+| <span style="color:LimeGreen">__has_newton__</span> | <span style="color:LimeGreen">__+0.799753__</span> | 0.397187 | <span style="color:LimeGreen">__0.047012__</span> |
+
+R<sup>2</sup> = 0.356299
+
+
+
+__IMDb results:__
+
+| Variable | Coefficient | Standard error | p-value |
+| --- | --- | --- | --- |
+| intercept | 8.173265 | 0.109250 | <0.000001 |
+| <span style="color:darkgrey">episode_number</span> | <span style="color:darkgrey">-0.000138</span> | 0.001684 | <span style="color:darkgrey">0.935072</span> |
+| __case_of_the_week_episode__ | __-0.290736__ | 0.085072 | __0.000951__ |
+| out_of_timeline_episode | +0.340356 | 0.217450 | 0.121042 |
+| <span style="color:darkgrey">universe_b_episode</span> | <span style="color:darkgrey">+0.031582</span> | 0.148505 | <span style="color:darkgrey">0.832070</span> |
+| <span style="color:darkgrey">observer_focus</span> | <span style="color:darkgrey">+0.192282</span> | 0.134943 | <span style="color:darkgrey">0.157641</span> |
+| <span style="color:ForestGreen">__has_walternate__</span> | <span style="color:ForestGreen">__+0.328534__</span> | 0.144409 | <span style="color:ForestGreen">__0.025280__</span> |
+| <span style="color:ForestGreen">__has_september__</span> | <span style="color:ForestGreen">__+0.308774__</span> | 0.128202 | <span style="color:ForestGreen">__0.018057__</span> |
+| <span style="color:ForestGreen">__has_bell__</span> | <span style="color:ForestGreen">__+0.360581__</span> | 0.126230 | <span style="color:ForestGreen">__0.005318__</span> |
+| <span style="color:darkgrey">has_scott</span> | <span style="color:darkgrey">-0.195482</span> | 0.172073 | <span style="color:darkgrey">0.258956</span> |
+
+R<sup>2</sup> = 0.494111
+
+
 ### Writers and directors analysis
 
 
+__My results:__
+
+| Variable | Coefficient | Standard error | p-value |
+| --- | --- | --- | --- |
+| intercept | 6.844510 | 0.231583 | <0.000001 |
+| __episode_number__ | __+0.008808__ | 0.003132 | __0.004924__ |
+| <span style="color:darkgrey">writer_Akiva_Goldsman</span> | <span style="color:darkgrey">-0.403648</span> | 0.343698 | <span style="color:darkgrey">0.240224</span> |
+| <span style="color:LimeGreen">__writer_Ashley_Edward_Miller__</span> | <span style="color:LimeGreen">__+1.343778__</span> | 0.317993 | <span style="color:LimeGreen">__0.000024__</span> |
+| <span style="color:LimeGreen">__writer_J_H_Wyman__</span> | <span style="color:LimeGreen">__+0.801787__</span> | 0.311864 | <span style="color:LimeGreen">__0.010142__</span> |
+| <span style="color:LimeGreen">writer_J_R_Orci</span> | <span style="color:LimeGreen">+0.543002</span> | 0.331633 | <span style="color:LimeGreen">0.101556</span> |
+| <span style="color:LimeGreen">writer_Jeff_Pinkner</span> | <span style="color:LimeGreen">+0.622657</span> | 0.320159 | <span style="color:LimeGreen">0.051795</span> |
+| <span style="color:LimeGreen">writer_Josh_Singer</span> | <span style="color:LimeGreen">+0.580044</span> | 0.337859 | <span style="color:LimeGreen">0.086011</span> |
+| <span style="color:LimeGreen">__writer_Monica_Owusu-Breen__</span> | <span style="color:LimeGreen">__+1.616638__</span> | 0.547004 | <span style="color:LimeGreen">__0.003122__</span> |
+| <span style="color:orangered">director_Charles_Beeson</span> | <span style="color:orangered">-0.650790</span> | 0.427869 | <span style="color:orangered">0.128259</span> |
+| <span style="color:orangered">__director_Frederick_E_O_Toye__</span> | <span style="color:orangered">__-0.927864__</span> | 0.323702 | <span style="color:orangered">__0.004151__</span> |
+| <span style="color:orangered">__director_Joe_Chappelle__</span> | <span style="color:orangered">__-0.873684__</span> | 0.352999 | <span style="color:orangered">__0.013322__</span> |
+
+R<sup>2</sup> = 0.390360
+
+
+__IMDb results:__
+
+| Variable | Coefficient | Standard error | p-value |
+| --- | --- | --- | --- |
+| intercept | 7.789918 | 0.096548 | <0.000001 |
+| __episode_number__ | __+0.005029__ | 0.001646 | __0.002941__ |
+| <span style="color:darkgrey">writer_Alison_Schapker</span> | <span style="color:darkgrey">+0.170449</span> | 0.153767 | <span style="color:darkgrey">0.270541</span> |
+| <span style="color:LimeGreen">__writer_Ashley_Edward_Miller__</span> | <span style="color:LimeGreen">__+0.671642__</span> | 0.223138 | <span style="color:LimeGreen">__0.003371__</span> |
+| <span style="color:darkgrey">writer_J_H_Wyman</span> | <span style="color:darkgrey">+0.172960</span> | 0.132839 | <span style="color:darkgrey">0.196155</span> |
+| <span style="color:darkgrey">writer_Jeff_Pinkner</span> | <span style="color:darkgrey">+0.168381</span> | 0.132205 | <span style="color:darkgrey">0.206002</span> |
+| <span style="color:LimeGreen">__director_Akiva_Goldsman__</span> | <span style="color:LimeGreen">__+0.584772__</span> | 0.222759 | <span style="color:LimeGreen">__0.010143__</span> |
+| <span style="color:ForestGreen">__director_David_Straiton__</span> | <span style="color:ForestGreen">__+0.440313__</span> | 0.220325 | <span style="color:ForestGreen">__0.048618__</span> |
+
+R<sup>2</sup> = 0.307077
+
+
 ### The best explanation of the ratings
+
+
+__My results:__
+
+| Variable | Coefficient | Standard error | p-value |
+| --- | --- | --- | --- |
+| intercept | 7.251781 | 0.250554 | <0.000001 |
+| <span style="color:darkgrey">episode_number</span> | <span style="color:darkgrey">-0.001428</span> | 0.003262 | <span style="color:darkgrey">0.662611</span> |
+| <span style="color:salmon">__case_of_the_week_episode__</span> | <span style="color:salmon">__-0.435312__</span> | 0.186775 | <span style="color:salmon">__0.022139__</span> |
+| <span style="color:LimeGreen">__universe_b_episode__</span> | <span style="color:LimeGreen">__+0.691005__</span> | 0.233142 | <span style="color:LimeGreen">__0.003940__</span> |
+| <span style="color:LimeGreen">__out_of_timeline_episode__</span> | <span style="color:LimeGreen">__+1.131493__</span> | 0.425558 | <span style="color:LimeGreen">__0.009368__</span> |
+| <span style="color:ForestGreen">olivia_peter_relationship_focus</span> | <span style="color:ForestGreen">+0.290112</span> | 0.163165 | <span style="color:ForestGreen">0.078975</span>
+| <span style="color:LimeGreen">__observer_focus__</span> | <span style="color:LimeGreen">__+0.621995__</span> | 0.246592 | <span style="color:LimeGreen">__0.013520__</span> |
+| <span style="color:ForestGreen">__has_sympathetic_antagonist__</span> | <span style="color:ForestGreen">__+0.428843__</span> | 0.193051 | <span style="color:ForestGreen">__0.028982__</span> |
+| <span style="color:darkgrey">has_nina</span> | <span style="color:darkgrey">-0.199947</span> | 0.162282 | <span style="color:darkgrey">0.221308</span> |
+| <span style="color:LimeGreen">__has_newton__</span> | <span style="color:LimeGreen">__+1.198193__</span> | 0.344567 |<span style="color:LimeGreen">__0.000800__</span>  |
+| <span style="color:ForestGreen">__writer_J_H_Wyman__</span> | <span style="color:ForestGreen">__+0.488250__</span> | 0.197754 | <span style="color:ForestGreen">__0.015552__</span> |
+| <span style="color:LimeGreen">__writer_J_R_Orci__</span> | <span style="color:LimeGreen">__+0.774576__</span> | 0.293194 | <span style="color:LimeGreen">__0.009813__</span> |
+| <span style="color:LimeGreen">__writer_Monica_Owusu-Breen__</span> | <span style="color:LimeGreen">__+1.404278__</span> | 0.331221 | <span style="color:LimeGreen">__0.000057__</span> |
+| <span style="color:orangered">__director_Frederick_E_O_Toye__</span> | <span style="color:orangered">__-0.798961__</span> | 0.298913 | <span style="color:orangered">__0.009014__</span> |
+| <span style="color:salmon">director_Joe_Chappelle</span> | <span style="color:salmon">-0.461087</span> | 0.239351 | <span style="color:salmon">0.057396</span> |
+
+R<sup>2</sup> = 0.568096
+
+
+__IMDb results:__
+
+| Variable | Coefficient | Standard error | p-value |
+| --- | --- | --- | --- |
+| intercept | 7.994040 | 0.104514 | <0.000001 |
+| <span style="color:darkgrey">episode_number</span> | <span style="color:darkgrey">+0.001914</span> | 0.001420 | <span style="color:darkgrey">0.177861</span> |
+| <span style="color:salmon">__case_of_the_week_episode__</span> | <span style="color:salmon">__-0.215964__</span> | 0.105527 | <span style="color:salmon">__0.040705__</span> |
+| <span style="color:LimeGreen">out_of_timeline_episode</span> | <span style="color:LimeGreen">+0.521844</span> | 0.345838 | <span style="color:LimeGreen">0.131317</span> |
+| <span style="color:darkgrey">walter_peter_relationship_focus</span> | <span style="color:darkgrey">+0.129855</span> | 0.105121 | <span style="color:darkgrey">0.216722</span> |
+| <span style="color:ForestGreen">major_character_death_event</span> | <span style="color:ForestGreen">+0.212705</span> | 0.120509 | <span style="color:ForestGreen">0.077554</span> |
+| <span style="color:darkgrey">has_sympathetic_antagonist</span> | <span style="color:darkgrey">-0.137103</span> | 0.109179 | <span style="color:darkgrey">0.209201</span> |
+| <span style="color:darkgrey">has_monster</span> | <span style="color:darkgrey">-0.158865</span> | 0.125659 | <span style="color:darkgrey">0.206137</span> |
+| <span style="color:ForestGreen">__has_walternate__</span> | <span style="color:ForestGreen">__+0.194244__</span> | 0.095959 | <span style="color:ForestGreen">__0.042946__</span> |
+| <span style="color:ForestGreen">__has_september__</span> | <span style="color:ForestGreen">__+0.422619__</span> | 0.128619 | <span style="color:ForestGreen">__0.001017__</span> |
+| <span style="color:darkgrey">has_bell</span> | <span style="color:darkgrey">0.278659</span> | +0.200648 | <span style="color:darkgrey">0.164896</span> |
+| <span style="color:darkgrey">writer_Akiva_Goldsman</span> | <span style="color:darkgrey">-0.243274</span> | 0.245961 | <span style="color:darkgrey">0.322628</span> |
+| <span style="color:darkgrey">writer_Alison_Schapker</span> | <span style="color:darkgrey">+0.126554</span> | 0.115554 | <span style="color:darkgrey">0.273432</span> |
+| <span style="color:ForestGreen">writer_Ashley_Edward_Miller</span> | <span style="color:ForestGreen">+0.369940</span> | 0.196428 | <span style="color:ForestGreen">0.059655</span> |
+| <span style="color:ForestGreen">writer_Glen_Whitman</span> | <span style="color:ForestGreen">+0.253998</span> | 0.147265 | <span style="color:ForestGreen">0.084569</span> |
+| <span style="color:darkgrey">writer_J_H_Wyman</span> | <span style="color:darkgrey">+0.158333</span> | 0.138735 | <span style="color:darkgrey">0.253760</span> |
+| <span style="color:ForestGreen">director_Akiva_Goldsman</span> | <span style="color:ForestGreen">+0.491759</span> | 0.329869 | <span style="color:ForestGreen">0.136022</span> |
+| <span style="color:ForestGreen">director_David_Straiton</span> | <span style="color:ForestGreen">+0.307654</span> | 0.200085 | <span style="color:ForestGreen">0.124142</span> |
+
+R<sup>2</sup> = 0.609297
 
 
 #### How do my tastes compare to the IMDb audience?
