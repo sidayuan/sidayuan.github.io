@@ -407,6 +407,8 @@ Without further ado, let's begin.
 
 ### At a glance
 
+__Spoilers ahead.__
+
 Before I rewatched the show, if you were to ask me what I'd have rated _Fringe_ as a whole, I'd have given 8/10. This was on the basis that the highs were high and the lows were low, but it's overall a satisfying show. If you were to challenge me to rate the seasons, I'd have given:
 - Season 1: 7.5
 - Season 2: 8
@@ -484,14 +486,12 @@ Regression analysis is a class of statistical methods for understanding how a se
 
 Not every variable we include in the model will have statistical evidence of having any effect based on the data. For example, maybe I include a variable in my regression model for whether the episode features John Scott. Based on the data, the effect associated with John Scott's appearance is very small relative to than the statistical uncertainty associated with the estimate ("standard error"). When this happens, we say that there's no evidence of that variable's effect. And this makes sense: maybe it really doesn't make a difference to my enjoyment of an episode whether John Scott appears in it or not. If that's the case, then we want the regression analysis to reflect this by suggesting that there's no statistically significant effect.
 
-<details>
+<details markdown="1">
 <summary>Additional details if you're interested.</summary>
 Now we have a dataset with lots of variables. This means we can have lots of different regression models depending on our choice of variables to include. But the problem is, there's a trade-off: if we include too many variables, we're "spreading the data too thin" and our model will be overwhelmed. The statistical uncertainty will be too high to give us useful insights. But if we choose a very narrow set of variables, we run the risk of (1) missing out on key variables that explain our episode ratings, and (2) not controlling for the effects of confounding variables. For an example of the latter issue, let's say I want to understand the impact of Walternate's appearance on an episode ratings, and I omit the Universe B variable from the model. The problem is that a lot of the time, Walternate appears during Universe B episodes. The model might estimate Walternate's appearance to have an average of +1 on my ratings, but this could actually be due to the fact that I love Universe B episodes, not because I love Walternate. The solution here is to include both variables in the model, so it can try and split their impacts on my ratings correctly by controlling for each other.
-<br>
 
 So how do we choose what set of variables to include in a model? The first answer is that if I just want to understand how a very specific set of variables (e.g. the choice of writers) have on my ratings, then that's valid. No need to fuss over it too much. <span style="color:lightgrey">Actually there is a lot of nuances, but don't worry about it.</span>
 The second is that if I want to trim the model down to compromise with the limited size of the dataset (100 data points) by looking at a smaller set of variables that are most likely relevant, I'll engage in a model selection procedure called backwards elimination. This is where I start by throwing in all the variables in there, calculate the results, eliminate the variable with the least amount of statistical evidence of having any impact on my ratings, recalculate, and repeat. I keep doing this until I reach a model criteria that balances the number of variables the model has based on their relevance observed through this procedure. <span style="color:lightgrey">If you must know, the criteria is minimum AIC constrained by keeping all variables with t-statistic greater than 1. This is an intentional choice to err towards keeping more variables rather than aggressive cutting. Control variables are excluded from the elimination process.</span>
-<br>
 
 One last point. Heteroscedasticity. This is a statistical issue in which the "residuals" from the model appear to have non-random patterns. All you need to know is that if this is detected during the procedure, then we apply a corrective procedure. Just stats stuff. <span style="color:lightgrey">Specifically, we run both the Breusch-Pagan and White tests on the models. If there's statistical evidence in either of then, we apply the HC3 standard error correction.</span>
 </details>
@@ -520,24 +520,68 @@ We begin by looking at episode attributes. In my dataset, these are:
 
 Aside from these, the only other variable I'm including in the regression analysis is episode number. It acts as a control variable in case the survivorship bias in inflating the scores of later episodes is significant.
 
-__My results:__
+By running this regression model, we're trying to understand how ratings can be explained from the _perspective_ of episode attributes. <span style="color:lightgrey">A regression model is just a perspective based on the variables it includes after all.</span>
+
+__My ratings as explained by episode attributes:__
+- For a very "normal" _Fringe_ episode that's case-of-the-week with nothing special (all other variables set to false), my average rating for such an episode is 6.8. Think of this as my baseline rating. <span style="color:lightgrey">An example of such an episode is 'What Lies Below', which I rated 7.</span>
+- I __love__ Universe B episodes! Such episodes are associated with me rating them +1.01 higher on average. This matches what I'd have expected, as some of my favourite Golden Arc episodes are Universe B episodes.
+- I __love__ out-of-timeline episodes! The effect on my rating is +0.90 on average. There are only four of these episodes, and three of them are certified bangers, so this checks out.
+- I __love__ episodes with an Observer focus! +0.60 on average. Also doesn't surprise me.
+- I prefer sympathetic antagonists. +0.35. I'm a huge proponent of humanising antagonists in stories, so this is expected. I'd have expected this to be higher, but then again I'm reminded that _Fringe_ doesn't always do this well. <span style="color:lightgrey">E.g. 'Wallflower'.</span>
+- I prefer episodes with a focus on Walter and Peter's relationship. +0.31. As expected, although the evidence for this is much milder than I'd have expected. I think the reason for this is due to subpar Season 1 episodes in which their relationship advances.
+- I prefer episodes with a focus on Olivia and Peter's relationship. +0.29. Yup. I'm a romantic.
+- I don't prefer case-of-the-week episodes. -0.39. Very unsurprising. Despite some amazing case-of-the-week episodes, a lot of them are mediocre and far less exciting than focusing on the wider story.
+- The remaining variables aren't significant; there's no statistical evidence suggesting that they have any effect on my ratings. This is largely expected
+- As a whole, these episode attributes explain 35% of my ratings (i.e. how they move from episode to episode). This means there's a lot to episodes that can't be explained by episode attributes alone, which makes sense.
+
+<span style="color:lightgrey">If interested, you can check out the specific regression results below, but I've already summarise the interesting bits above. You're not missing anything by skipping it.</span>
+
+<details markdown="1">
+<summary><span style="color:lightgrey">Regression results table</span></summary>
+Dependent variable: my ratings.
 
 | Variable | Coefficient | Standard error | p-value |
 | --- | --- | --- | --- |
 | intercept | 7.170637 | 0.248481 | <0.000001 |
 | <span style="color:darkgrey">episode_number</span> | <span style="color:darkgrey">+0.000516</span> | 0.003773 | <span style="color:darkgrey">0.891511</span> |
-| <span style="color:salmon">case_of_the_week_episode</span> | <span style="color:salmon">-0.388397</span> | 0.210050 | 0.067695 |
-| <span style="color:LimeGreen">__universe_b_episode__</span> | <span style="color:LimeGreen">__+1.006167__</span> | 0.256347 | __0.000168__ |
-| <span style="color:LimeGreen">out_of_timeline_episode</span> | <span style="color:LimeGreen">+0.899278</span> | 0.466560 | 0.057041 |
-| <span style="color:ForestGreen">olivia_peter_relationship_focus</span> | <span style="color:ForestGreen">+0.286584</span> | 0.190524 | 0.135995 |
-| <span style="color:ForestGreen">walter_peter_relationship_focus</span> | <span style="color:ForestGreen">+0.310451</span> | 0.206957 | 0.137057 |
-| <span style="color:LimeGreen">__observer_focus__</span> | <span style="color:LimeGreen">__+0.602075__</span> | 0.263456 | __0.024619__ |
-| <span style="color:ForestGreen">has_sympathetic_antagonist</span> | <span style="color:ForestGreen">+0.348352</span> | 0.216226 | 0.110631 |
+| <span style="color:salmon">case_of_the_week_episode</span> | <span style="color:salmon">-0.388397</span> | 0.210050 | <span style="color:salmon">0.067695</span> |
+| <span style="color:LimeGreen">__universe_b_episode__</span> | <span style="color:LimeGreen">__+1.006167__</span> | 0.256347 | <span style="color:LimeGreen">__0.000168__</span> |
+| <span style="color:LimeGreen">out_of_timeline_episode</span> | <span style="color:LimeGreen">+0.899278</span> | 0.466560 | <span style="color:LimeGreen">0.057041</span> |
+| <span style="color:ForestGreen">olivia_peter_relationship_focus</span> | <span style="color:ForestGreen">+0.286584</span> | 0.190524 | <span style="color:ForestGreen">0.135995</span> |
+| <span style="color:ForestGreen">walter_peter_relationship_focus</span> | <span style="color:ForestGreen">+0.310451</span> | 0.206957 | <span style="color:ForestGreen">0.137057</span> |
+| <span style="color:LimeGreen">__observer_focus__</span> | <span style="color:LimeGreen">__+0.602075__</span> | 0.263456 | <span style="color:LimeGreen">__0.024619__</span> |
+| <span style="color:ForestGreen">has_sympathetic_antagonist</span> | <span style="color:ForestGreen">+0.348352</span> | 0.216226 | <span style="color:ForestGreen">0.110631</span> |
 
 R<sup>2</sup> = 0.352876
 
+Coefficient is the estimated effect. Standard error is the statistical uncertainty associated with the estimated effect. The p-value is a measure of statistical significance. For our purposes, when p-value < 0.05, we say there's strong evidence that the effect is statistically significant. When 0.05 < p-value < 0.015, we say there's some evidence. When p-value > 0.15, we say there's no evidence. In some cases where the p-value is larger but close to 0.15, we might say there's very weak evidence for the effect.
 
-__IMDb results:__
+We bold the row when p-value < 0.05 to denote strong evidence, and colour the row grey when p-value > 0.15 to communicate that there's no evidence the variable has any effect.
+
+The R<sup>2</sup> is the proportion of variance in the ratings that are explained by the variables in the model. Or simply, how much do the variables explain how the ratings move from episode to episode?
+
+</details>
+<br>
+
+Overall, the regression results affirm what I already knew deep down. The only thing that surprised me was that the model didn't find sufficient evidence that I don't like monsters in my _Fringe_. I suspect this may be due to the fact that the model realised that monster episodes can be largely captured by the other variables in the model. <span style="color:lightgrey">Specifically, case-of-the-week episodes that don't involve Universe B and largely don't have sympathetic antagonists.</span> Here we see the primary limitation of our analysis: there are only a limited number of _Fringe_ episodes and certain episode attributes cluster with others, which can be inconvenient for understanding the effect of the rarer episode attributes. We can only work with what we have.
+
+From the analysis on my ratings, I'm very happy with the reliability of the analysis. It's putting numbers in the direction of what I already know to be true regarding my tastes. This gives us confidence in our methodology. And as such, we can now proceed with trying to understand the tastes of the general audience by running the same procedure on the IMDb ratings.
+
+__IMDb audience ratings as explained by episode attributes:__
+- The IMDb audience baseline score for a "normal" case-of-the-week episode is 7.9. That's higher than mine by a whole point.
+- The IMDb audience __loves__ out-of-timeline episodes! +0.58.
+- The IMDb audience prefers Universes B episodes. +0.25.
+- The IMDb audience prefers episodes a focus on Observers. +0.23.
+- The IMDb audience prefers episodes where a major character dies. +0.21.
+- The IMDb audience prefers episodes with a focus on Walter and Peter's relationship. +0.20.
+- The IMDb audience doesn't prefer episodes with monsters. -0.25.
+- The IMDb audience doesn't prefer case-of-the-week episodes. -0.27.
+- The remaining variables lack any evidence of significant effect on IMDb ratings.
+- As a whole, episode attributes explain 48% of IMDb audience ratings.
+
+<details markdown="1">
+<summary><span style="color:lightgrey">Regression results table</span></summary>
+Dependent variable: IMDb ratings.
 
 | Variable | Coefficient | Standard error | p-value |
 | --- | --- | --- | --- |
@@ -554,12 +598,32 @@ __IMDb results:__
 | <span style="color:salmon">__has_monster__</span> | <span style="color:salmon">__-0.245696__</span> | 0.082248 | <span style="color:salmon">__0.002815__</span> |
 
 R<sup>2</sup> = 0.476885
+</details>
+<br>
+
+The IMDb audience and I both agree on our love for out-of-timeline episodes, Universe B episodes, Observers, and Walter and Peter's relationship. We also don't prefer case-of-the-week stuff. But we disagree on the following:
+- I prefer sympathetic antagonists, but the IMDb audience doesn't care. Based on the stats, I like empathy and moral ambiguity more than the general audience.
+- I prefer episodes that focus on Olivia and Peter's relationship, whereas the IMDb audience is indifferent. This actually really surprised me! I guess I like romance more than the average _Fringe_ audience, who can go without it.
+
+Moreover, episodes attributes explain way more of the general audience's ratings (48%) than mine (35%). This means the general audience cares more about episode attributes than I do. Wow.
 
 
 ### Character appearances analysis
 
+Let's now move onto the character appearances analysis. The way we do this is by creating a variable per character, which is set to true for an episode if they appeared in it significantly. <span style="color:lightgrey">September's cameos don't count.</span>
 
-__My results:__
+It doesn't make much sense to include the core _Fringe_ team since they appear in nearly every episode. I also didn't include Francis because he only appears in Season 1, so including him in the model would turn him into a proxy for Season 1 ratings.
+
+<span style="color:red">[TO-DO: Bar chart of character appearances]</span>
+
+In our regression model for character appearances, we also need to control for the most influential episode attributes, otherwise their effects will be confounded the character appearances.
+
+__My ratings as explained by character appearances:__
+- I __love__ episodes with Newton! + 0.80. Honestly, I generally forget about Newton by the time I finish my rewatches, especially compared to Jones, so this is very surprising to me. Looking at my spreadsheet, there's really no other way to put it. The episodes he's in are consistently great and there aren't any other variable that can consistently explain those scores. I guess his presence really does turns the heat up.
+
+<details markdown="1">
+<summary><span style="color:lightgrey">Regression results table</span></summary>
+Dependent variable: my ratings.
 
 | Variable | Coefficient | Standard error | p-value |
 | --- | --- | --- | --- |
@@ -575,9 +639,20 @@ __My results:__
 
 R<sup>2</sup> = 0.356299
 
+</details>
+<br>
+
+That's it. Newton's literally the only character who has any consistent impact on my ratings. Compared to the episode attributes model, the proportion of my ratings explained only went up by 0.4 percentage points. So overall, my ratings aren't really impacted by character appearances.
 
 
-__IMDb results:__
+__IMDb ratings as explained by character appearances:__
+- The IMDb audience prefers William Bell. +0.36.
+- The IMDb audience prefers Walternate. +0.33.
+- The IMDb audience prefers September. +0.31.
+
+<details markdown="1">
+<summary><span style="color:lightgrey">Regression results table</span></summary>
+Dependent variable: IMDb ratings.
 
 | Variable | Coefficient | Standard error | p-value |
 | --- | --- | --- | --- |
@@ -594,11 +669,22 @@ __IMDb results:__
 
 R<sup>2</sup> = 0.494111
 
+</details>
+<br>
+
+The closest that the IMDb audience ever got to their wish of seeing the trifecta of Walternate, Bell and September all in one episode is Season 2 Episode 22 'Over There: Part 1'. Although September was only in it for 2 seconds.
+
+Compared to the episode attributes model, the proportion of IMDb ratings explained went up by 1.7 percentage points. So character appearances also don't matter much for IMDb ratings, although slightly more so than my ratings.
+
 
 ### Writers and directors analysis
 
 
 __My results:__
+
+<details markdown="1">
+<summary><span style="color:lightgrey">Regression results table</span></summary>
+Dependent variable: my ratings.
 
 | Variable | Coefficient | Standard error | p-value |
 | --- | --- | --- | --- |
@@ -617,8 +703,15 @@ __My results:__
 
 R<sup>2</sup> = 0.390360
 
+</details>
+<br>
+
 
 __IMDb results:__
+
+<details markdown="1">
+<summary><span style="color:lightgrey">Regression results table</span></summary>
+Dependent variable: IMDb ratings.
 
 | Variable | Coefficient | Standard error | p-value |
 | --- | --- | --- | --- |
@@ -633,11 +726,18 @@ __IMDb results:__
 
 R<sup>2</sup> = 0.307077
 
+</details>
+<br>
+
 
 ### The best explanation of the ratings
 
 
 __My results:__
+
+<details markdown="1">
+<summary><span style="color:lightgrey">Regression results table</span></summary>
+Dependent variable: my ratings.
 
 | Variable | Coefficient | Standard error | p-value |
 | --- | --- | --- | --- |
@@ -659,8 +759,15 @@ __My results:__
 
 R<sup>2</sup> = 0.568096
 
+</details>
+<br>
+
 
 __IMDb results:__
+
+<details markdown="1">
+<summary><span style="color:lightgrey">Regression results table</span></summary>
+Dependent variable: IMDb ratings.
 
 | Variable | Coefficient | Standard error | p-value |
 | --- | --- | --- | --- |
@@ -685,6 +792,8 @@ __IMDb results:__
 
 R<sup>2</sup> = 0.609297
 
+</details>
+<br>
 
 #### How do my tastes compare to the IMDb audience?
 
