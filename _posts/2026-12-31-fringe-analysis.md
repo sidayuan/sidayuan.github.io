@@ -116,6 +116,10 @@ If you got to the end of Season 3 using this skip list and now consider yourself
 
 __From this point on, you're in the spoilers territory.__
 
+<span style="color:red">[TO-DO: signpost where we're going and what kind of questions we'll be answering in the retrospective. Why this retrospective is worthwhile. Something like "Fringe is a fascinating show for many reasons..."]</span>
+
+- Fringe is a show that refuses to confront its own politics. But when it finally does, it reaches new heights.
+
 _Fringe_ is not a perfect TV show. It's not even my favourite show. But to me, it's <span style="color:#8B19FF">the most important.</span>
 
 ### My history with the show
@@ -679,8 +683,27 @@ Compared to the episode attributes model, the proportion of IMDb ratings explain
 
 ### Writers and directors analysis
 
+Next, we want to understand how the choice of writers and directors impact episode ratings. A typical episode of _Fringe_ has one director and multiple writers. Across its entire run, there are many writers and directors, some with many episode credits and many with few. We exclude all writers and directors who have less than 4 episode credits under their belt.
 
-__My results:__
+<span style="color:red">[TO-DO: Bar charts for writers and directors]</span>
+
+For the regression model based on writers and directors, we simply pool all writers and directors into the model (and do backwards elimination as usual). The only control variable we keep is episode number to factor in survivorship bias. <span style="color:lightgrey">Also, there are a few duos who always collaborate on the same episodes. These are the writing duos Ashley Edward Miller & Zack Stentz, and Glen Whitman & Robert Chiapetta. In order for the regression to work, we need to drop one of each duo, but we interpret the effect of the remaining writer as the effect of the duo together.</span>
+
+__My ratings as explained by writers and directors:__
+- Monica Owusu-Breen is my favourite writer! Episodes where she's a writer on has a whooping +1.62 higher rating on average. Wow!
+- The duo Ashley Edward Miller & Zack Stentz gets second place at +1.34!
+- J. H. Wyman gets third place at +0.80! He was also a showrunner for Seasons 2 to 5.
+- Jeff Pinker gets fourth place at +0.62! He was also a showrunner for Seasons 1 to 4.
+- Josh Singer gets fifth place at +0.58!
+- J. R. Orci gets sixth place at +0.54! He was also a co-creator.
+- I don't have any directors that I liked more than the average, but instead I have directors that I really didn't prefer.
+- Frederick E. O. Toye is my least preferred director at -0.93.
+- Joe Chappelle is a close second at -0.87.
+- Charles Breeson is third at -0.65.
+- The writers and directors model explains 39% of my ratings.
+
+Since this model explains my ratings more than the last couple of models, it means I care more about the writing and directing of an episode more than what's actually in it. This doesn't surprise me at all. I know that for the most part I care more about how well a story is written and presented more than what it's actually about. It's nice to finally have the stats to back that up!
+
 
 <details markdown="1">
 <summary><span style="color:lightgrey">Regression results table</span></summary>
@@ -707,7 +730,12 @@ R<sup>2</sup> = 0.390360
 <br>
 
 
-__IMDb results:__
+__IMDb ratings as explained by writers and directors:__
+- The IMDb audience's favourite writer is the duo Ashley Edward Miller & Zack Stentz at +0.67! She's actually the _only_ writer that had a significant effect on the IMDb rating.
+- The IMDb audience's favourite director is Akiva Goldsman at +0.58!
+- The IMDb audience's second favourite director is David Straiton at +0.44.
+- That's it. It seems like the IMDb audience doesn't have strong opinions about writers and directors.
+- The writers and directors model explains 29% of the IMDb ratings.
 
 <details markdown="1">
 <summary><span style="color:lightgrey">Regression results table</span></summary>
@@ -724,16 +752,46 @@ Dependent variable: IMDb ratings.
 | <span style="color:LimeGreen">__director_Akiva_Goldsman__</span> | <span style="color:LimeGreen">__+0.584772__</span> | 0.222759 | <span style="color:LimeGreen">__0.010143__</span> |
 | <span style="color:ForestGreen">__director_David_Straiton__</span> | <span style="color:ForestGreen">__+0.440313__</span> | 0.220325 | <span style="color:ForestGreen">__0.048618__</span> |
 
-R<sup>2</sup> = 0.307077
+R<sup>2</sup> = 0.294801
 
 </details>
 <br>
 
+This is a _sharp_ fall from how much the episode attributes model explained the IMDb ratings (48%). This means the general audience cares significant less about the writing and directing of an episode compared to what's actually in it. So compared to the general audience, I care significantly more about writing and directing. There you have it: according to the stats, I'm more pretentious than the average viewer.
+
+The other interesting thing is that for the first time, in both models, the episode number became a significant variable. This can't be survivorship bias, because it's significant for me (i.e. a survivor) too. On average, after every episode, my rating goes up by +0.009, while the IMDb rating goes up by +0.005. So this means the 100th episode gets a +0.9 boost for my rating and +0.5 boost for the IMDb rating. The reason for this is because we don't have Universe B (Seasons 3 and 4) and Observer-focus (mostly in Season 5) variables in this model, so the episode number variable absorbed their impacts.
+
+One interesting question to ask is whether the writing matters more than directing? To answer this question, I ran two new regression models on each set of ratings: a writers-only model, and a directors-only model. Now, we can look at how much of the ratings are explained by each model:
+
+|  | Writers-only | Directors-only |
+| --- | --- | --- |
+| __My ratings__ | 28% | 15% |
+| __IMDb ratings__ | 22% | 11% |
+
+We see that the writers-only model explains about twice as much as the directors-only model for mine and IMDb's ratings. So we even have a quantifiable figure: the writing of a _Fringe_ episode matters about twice as much as the directing. Whether this holds up more generally beyond _Fringe_ is speculation, but my gut feeling is that in general, writing probably matters more. At the very least, it's definitely true in the case of _Fringe_.
+
 
 ### The best explanation of the ratings
 
+We've now conducted analysis on every variable I collected in my dataset. We've learnt a lot so far, but it's time to put everything together. We want a single model that explains as much of the ratings as possible. This will finally tell us what set of variables _really_ matter, with a larger set of control variables for (hopefully) more accuracy.
 
-__My results:__
+To do this, we include every variable that made it into all of our previous models, and let the backward elimination process prune us towards our final set of variables.
+
+__My ratings as explained by the best model:__
+- I __love__ episodes written by Monica Owusu-Breen! +1.40.
+- I __love__ episodes with Newton! +1.20.
+- I __love__ out-of-timeline episodes! + 1.13.
+- I __love__ episodes written by J. R. Orci! + 0.77.
+- I __love__ episodes taking place in Universe B! +0.69
+- I __love__ episodes with a focus on Observers! + 0.62.
+- I prefer episodes written by J. H. Wyman. +0.49.
+- I prefer episodes with sympathetic antagonists. +0.43.
+- I prefer episodes with a focus on Olivia and Peter's relationship. +0.29.
+- I don't prefer case-of-the-week episodes. -0.44.
+- I don't prefer episodes directed by Joe Chappelle. -0.46.
+- I __really dislike__ episodes directed by Frederick E. O. Toye. -0.80.
+- This model explains 57% of my ratings.
+
 
 <details markdown="1">
 <summary><span style="color:lightgrey">Regression results table</span></summary>
@@ -763,7 +821,17 @@ R<sup>2</sup> = 0.568096
 <br>
 
 
-__IMDb results:__
+__IMDb ratings as explained by the best model:__
+- The IMDb audience __loves__ out-of-timeline episodes! +0.52.
+- The IMDb audience prefers episodes directed by Akiva Goldsman. +0.49.
+- The IMDb audience prefers episodes with September. +0.42.
+- The IMDb audience prefers episodes written by Ashley Edward Miller & Zack Stentz. +0.37.
+- The IMDb audience prefers episodes directed by David Straiton. +0.31.
+- The IMDb audience prefers episodes written by the duo Glen Whitman & Robert Chiapetta. +0.25.
+- The IMDb audience prefers episodes with major character death. + 0.21.
+- The IMDb audience prefers episodes with Walternate. +0.19.
+- The IMDb audience doesn't prefer case-of-the-week episodes. -0.22.
+- This model explains 61% of the IMDb ratings.
 
 <details markdown="1">
 <summary><span style="color:lightgrey">Regression results table</span></summary>
@@ -795,13 +863,78 @@ R<sup>2</sup> = 0.609297
 </details>
 <br>
 
-#### How do my tastes compare to the IMDb audience?
+And there we have it! Those models are the best explanations for my ratings and IMDb ratings with the variables available in the dataset I collected. These estimates should be taken as the final and most accurate estimates from this exercise, as these models are able to control for more confounders than the previous ones.
+
+Interestingly, despite my love for seeing Walter and Peter's relationship, it has now disappeared in the most explanatory model compared to the episodes attributes model. Why is that? Simply, it gets significantly absorbed by the effects of the writers, who have written about half of all episodes that have a major focus on their relationship. This makes sense; since their relationship is the core of the show, it's inseparable from good writing.
+
+There are a couple of variables bordering on significance that are worth mentioning:
+- There's weak evidence (bordering on significance) that IMDb ratings go up by 0.002 after every episode. This is the best evidence of survivorship bias we have from this dataset. I believe it. If we were to correct the IMDb ratings for survivorship bias, the season average ratings would be 8.00, 8.14, 8.20, 8.07 and 8.27. We see that even after the survivorship bias correction, Season 5 still edges out on top. The series average becomes 8.12 (down from 8.22). With this correct, the two most highly rated episodes are 'Peter' and 'White Tulip' respectively (whereas it used to be 'Peter' and 'An Enemy of Fate'), which now aligns with my top 2 episodes! This affirms the idea that we've meaningfully captured survivorship bias in our model, and also suggests that it's not automatically ruling out variables that fell just outside of statistical significance.
+- The only other borderline significant variable is William Bell for the IMDb ratings. The IMDb audience seems to prefer episodes with Bell, at +0.28.
+
+One interesting detail is that my total set of variables is able to explain more of the IMDb ratings than my ratings. I thought that maybe this was due to the fact that my scores are in 0.5 steps whereas IMDb scores at in 0.1 steps, so I checked whether this was the case and it wasn't. <span style="color:lightgrey">I checked by rounding the IMDb scores and then seeing whether the proportion explained went down significantly. It didn't.</span> This really does mean that this dataset is better at explaining the general audience's ratings than mine. But still, even being able to explain over 50% is already way more than what I had expected coming into this analysis.
 
 
 #### The theoretically perfect _Fringe_ episode
 
+Now that we have the best breakdowns possible for how my ratings and the IMDb audience ratings work, we can imagine what the theoretically perfect _Fringe_ episode looks like for each rating system.
+
+My ideal _Fringe_ episode:
+- is written by Monica Owusu-Breen. Maybe in collaboration with J. R. Orci and/or J. H. Wyman.
+- has Newton.
+- is an out-of-timeline episode.
+- takes place in Universe B.
+- has a focus on Observers.
+- has a sympathetic antagonist.
+- has a focus on Olivia and Peter's relationship.
+- is focused on the wider plot not case-of-the-week.
+- isn't directed by Frederick E. O. Toye nor Joe Chappelle.
+
+The closest example I can think of is Season 3 Episode 22 'The Day We Died', except imagine it's somehow set in Universe B, they make Walternate more sympathetic, September is heavily involved and Newton plays a formidable opposition. To be honest, since I rated 'The Day We Died' 9.5 already, any one of those would probably push it to a 10/10.
+
+IMDb audience's ideal _Fringe_ episode:
+- is an out-of-timeline episode.
+- is directed by Akiva Goldsman or David Straiton.
+- has September and Walternate and Bell.
+- is written by Ashley Edward Miller & Zack Stentz. Maybe in collaboration with Glen Whitman & Robbert Chiapetta.
+- has a main character death.
+- is focused on the wider plot not case-of-the-week.
+
+Honestly, this is just Season 2 Episode 16 'Peter, except William Bell makes an appearance. 'Peter' is already IMDb's highest rated episode of the show.
+
 
 ### Learnings from this exercise
 
+What did I learn from this analysis exercise? Well, I learnt a lot about myself.
+- I'm pretentious. I care more about writing and directing than the general audience. I care about that more than the details of who or what's in story.
+- I'm a softy. Compared to others, I like romance, sympathetic wrongdoers and moral ambiguity.
+
+And that's all backed by the maths.
+
+I've learnt a lot about _Fringe_. I never thought about think of the show in four separate arcs, until I saw the split in my ratings data. I learnt which episodes to tell new viewers to skip if I want to convert them into a fellow _Fringe_ fan. I learnt about the tastes of the general viewer.
+
+I learnt about how a simple, classic regression methodology in statistics can be successfully applied to extract insights about a TV show. Even without using any advanced statistical machinery, the methodology was spitting truths from the data that I already knew deep down to be true. Truly, regressions are underrated. And that's another truth I've always felt deep down that got validated from this exercise.
+
+I really enjoyed this exercise, and I'd recommend it to anyone. At the end of the day, it's not the results that matters. It's the exercise _itself_ that's valuable. It doesn't really matter what the exercise is, be it scoring every episode of your favourite show, doing statistics on it, or writing a long retrospective. By undertaking _an_ exercise, you're spending dedicated time _thinking_. You arrive at new thoughts. New truths. New reasons to love something. New ideas to pursue in the future.
+
+<span style="color:red">[TO-DO: find a suitable Fringe quote.]</span>
 
 ## Data
+
+This dataset is useful for a few different reasons:
+- You want to get an opinion on whether an episode you're thinking about skipping is worth watching.
+- You want to see some dude's thoughts about every episode of _Fringe_.
+- You're curious to see how episode attributes and character appearances map across all the episodes.
+- You want to do your own data analysis.
+
+Go for it.
+
+[See the dataset here.](https://docs.google.com/spreadsheets/d/e/2PACX-1vTRaFD0c9bvCPCRwpayYfHm-CIMJaeXk4dBI3UttFVD1XMVxMujQSBIWGYIM4GXQac_-KEAErqqV3I6/pubhtml)
+__Spoilers inside.__
+
+<span style="color:lightgrey">While I'm here, I might as well mention that the dataset was handcrafted. No AI was used in its creation. AI wasn't used in the analysis either. I deeply value the mental exercise of this work. Therefore, attribute all mistakes to me.</span>
+
+There is a fair amount of subjective judgement I had to make with some of the episode attribute variables. For example, earlier I explained that `olivia_peter_relationship_focus` is true if an episode has a "significant focus on or development for Olivia and Peter's relationship". What qualifies as "significant focus" or "development"? What does it mean for an episode to "prominently feature" Observers? Or sympathetic antagonists? Truth be told, all these themes are really just "I know it when I see it", and someone else with a different pairs of eyes might arrive at a (hopefully only slightly) different dataset.
+
+If you see an opportunity for improvement, I fully encourage you to create your own dataset.
+
+It's fun!
