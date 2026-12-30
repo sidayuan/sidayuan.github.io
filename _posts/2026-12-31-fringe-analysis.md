@@ -13,21 +13,26 @@ published: True
 
 ## Why should you read this post?
 
-- You're looking for a new TV show to watch.
-- You've heard about _Fringe_ and you want to know more about it.
-- You want to know which _Fringe_ episodes to skip.
-- You're already a fan of _Fringe_ and want to read a retrospective about the show.
-- You're interested in _Fringe_ from a statistical analysis perspective.
-- You're interested in seeing how statistical analysis can be applied to a TV show.
-- ... you just want some guy's opinions about every episode of _Fringe_.
+- You're looking for a <span style="color:#8B19FF">new TV show to watch.</span> [Let me help you.](#why-watch-fringe)
+- You've heard about _Fringe_ and you <span style="color:#8B19FF">want to know more.</span> [Start here.](#intro-to-fringe)
+- You want to know <span style="color:#8B19FF">which _Fringe_ episodes to skip.</span> [See here.](#which-episodes-should-you-skip)
+- You want a list of <span style="color:#8B19FF">top 10 best _Fringe_ episodes.</span> [See here.](#my-top-10-fringe-episodes)
+- You're already a fan of _Fringe_ and want to read <span style="color:#8B19FF">a retrospective: what made the show amazing and what were its shortcomings.</span> [Start here.](#a-retrospective-on-fringe)
+- You want an analysis of <span style="color:#8B19FF">the politics of _Fringe_ and how it evolved over its run.</span> [See here.](#the-politics-of-fringe)
+- You're interested in a <span style="color:#8B19FF">statistical analysis of _Fringe_</span>, or how it can be applied to any show. [Start here.](#a-statistical-analysis-of-fringe)
+- You're interested in the <span style="color:#8B19FF">audience tastes of _Fringe_ episodes</span> based on the data. [Start here.](#at-a-glance)
+- You want to find out who were the <span style="color:#8B19FF">best writers</span> on the show. [See here.](#writers-and-directors-analysis)
+- ... you just want some guy's <span style="color:#8B19FF">opinions on every episode of _Fringe_.</span> [See here.](#data)
+
+This is a _long_ post, so I fully encourage you to skip to what you're interested in.
 
 
 ## The tl;dr
 
 In this post:
-- I introduce the TV show _Fringe_. I argue why you should watch it, and provide a list of episodes to skip if you need it.
-- I provide my thoughts on _Fringe_ as a whole. Why I love the show, what works, what doesn't, and how it changed over time.
-- I conduct statistical analysis on the dataset I had put together throughout my recent rewatch of the show. I examine how my ratings changed from season to season, how episode attributes, character appearances, writers and directors impact my episode ratings. I conduct the same analysis on the IMDb episode average ratings to understand the general audience's tastes for Fringe episodes. From this, I draw conclusions on how my tastes differ to that of the general audience, and the most important factors for a good Fringe episode. We answer fun questions like:
+- I [introduce](#intro-to-fringe) the TV show _Fringe_. I argue [why you should watch it](#why-watch-fringe), and provide a [list of episodes to skip](#which-episodes-should-you-skip) if you need it.
+- I provide my [thoughts](#a-retrospective-on-fringe) on _Fringe_ as a whole. Why I love the show, what works, what doesn't, and how it changed over time. Of particular interest is the [politics](#the-politics-of-fringe) of the show and how it impacted its storytelling.
+- I conduct [statistical analysis](#a-statistical-analysis-of-fringe) on the dataset I had put together throughout my recent rewatch of the show. I examine how my [ratings changed](#at-a-glance) from season to season, how [episode attributes](#episode-attributes-analysis), [character appearances](#character-appearances-analysis), [writers and directors](#writers-and-directors-analysis) impact my episode ratings. I conduct the same analysis on the IMDb episode ratings to understand the general audience's tastes for _Fringe_ episodes. From this, I draw conclusions on how my tastes differ to that of the general audience, and the most important factors for a good _Fringe_ episode. We answer fun questions like:
   - How much does skipping bad episodes improve the viewing experience of the show?
   - Which characters do audiences love to see?
   - Does the _Fringe_ audience like romance?
@@ -109,7 +114,9 @@ The main skip list ensures that you're skipping the subpar parts of the show <sp
 
 The additional skip list are for first-time viewers who are _really_ impatient, and have low tolerance for mediocre episodes. It pains me to cut more, but if it'll maximise your chances of becoming a _Fringe_ fan, I'll do it. This second skip list are episodes that are better than the ones from the first list and may have a _little_ more character moments, but are still considered subpar case-of-the-week episodes.
 
-If you got to the end of Season 3 using this skip list and now consider yourself a fan of the show (as you should), consider watching some of the episodes you've skipped to get more _Fringe_, or doing a full rewatch one day. Take a look at the ratings and my comments for each of the skipped episodes to get a feel for if they're worth your time. <span style="color:red">[TO-DO: link]</span>
+If you want to understand how skipping these episodes improve the show based on the stats, [see here.](#how-skipping-episodes-improves-the-show)
+
+If you got to the end of Season 3 using this skip list and now consider yourself a fan of the show (as you should), consider watching some of the episodes you've skipped to get more _Fringe_, or doing a full rewatch one day. [Take a look](#data) at the ratings and my comments for each of the skipped episodes to get a feel for if they're worth your time.
 
 
 ## A retrospective on _Fringe_
@@ -128,19 +135,19 @@ The next day, I told my friends in primary school about what I saw. This cool TV
 
 I followed the show as much as I could, but later that year, I moved with my family to Sydney, Australia. I didn't watch much TV then. Soon after that, I got more into computers. Video games preoccupied me more than anything else in few years that followed. But I remember at some point trying to stream Season 5 from an unofficial website. I can't remember whether I had watched all of _Fringe_ at that point, or just a sporadic collection of episodes.
 
-During my last few years of high school, I managed to rewatch the whole show. The next rewatch was in my first year of university. That was also when I got into a relationship, and during the end-of-year break, I managed to get my girlfriend to watch the show. The next time I rewatched _Fringe_ was over five years after that, when I just started my second job. A few months ago, _Fringe_ was added to Amazon Prime, and since my girlfriend has a subscription, we gave it another rewatch. That brings us to today.
+During my last few years of high school, I managed to rewatch the whole show. The next rewatch was in my first year of university. That was also when I got into a relationship, and during the end-of-year break, I convinced my girlfriend to watch the show. The next time I rewatched _Fringe_ was over five years after that, when I just started my second job. A few months ago, _Fringe_ was added to Amazon Prime, and since my girlfriend has a subscription, we gave it another rewatch. That brings us to today.
 
-<span style="color:#8B19FF">_Fringe_ with given me so much.</span> It's more than just a good show. It was the first show that really got me interested in TV shows and movies. It taught me that it's worth thinking about stories deeply, and to analyse them; there's always more to it than just a "good story". It taught me that stories can have compelling characters and relationships that you can love. It showed me the definition of science fiction and mystery, two of my favourite genres to this day.
+<span style="color:#8B19FF">_Fringe_ with given me so much.</span> It's more than just a good show. It was the first show that really got me interested in TV shows and movies. It taught me that it's worth thinking about stories deeply, and to analyse them; there's always more to it than just a "good story". It demonstrated to me that stories can have compelling characters and relationships that you can love. It showed me the definition of science fiction and mystery, two of my favourite genres to this day.
 
-It also inspired in me a love for science and beyond. It's no mistake that I took on more science subjects in high school, and ended up pursuing a maths degree. Few people study those things because they already understand their technical significance and applications to society. They study them because they were inspired by something _visceral_. Some people studied physics because they looked up at the night sky and found something beautiful and mysterious. I leaned towards science and maths at least in part because of _Fringe_.
+It also inspired in me a love for science and beyond. It's no mistake that I took on a lot of science subjects in high school, and ended up pursuing a maths degree. Few people study those things because they already understand their technical significance and applications to society. They study them because they were inspired by something _visceral_. Some people embark upon physics because they looked up at the night sky and found something beautiful and mysterious. I engaged with science and maths at least in part because of _Fringe_.
 
-In the episode 'White Tulip', Walter told the other physicist that they weren't able to achieve what they wanted because they were using a lower order Taylor approximation than what's actually needed. I took first year calculus in 2016. So during rewatch that year, I finally understood it. I laughed. Learning maths actually made me enjoy this TV show even more. <span style="color:lightgrey">(It's also funny for another reason: mathematicians often joke that physicists like to approximate maths term too loosely.)</span>
+In the episode 'White Tulip', Walter told the other physicist that they weren't able to achieve what they wanted because they were using a lower order Taylor approximation than what's actually needed. I took first year calculus in 2016. So during my rewatch that year, I finally understood it. I laughed. Studying maths actually made me enjoy this TV show even more. <span style="color:lightgrey">(It's also funny for another reason: mathematicians often joke that physicists like to approximate maths term too loosely.)</span>
 
 ### The heart of _Fringe_
 
-I love the show. But every time I rewatch it, I'm reminded that I'm always thinking about the best parts of the show, and not of the show as a whole. Memory will trick you like that. We'll get more into my ratings and the data analysis later in this post; for now I want to discuss the show at a qualitative level.
+I love the show. But every time I rewatch it, I'm reminded that I'm always thinking about the best parts of the show, and not of the show as a whole. Memory will trick you like that. We'll get more into my ratings and the data analysis later in this post; for now I want to discuss the show at a qualitative level. And I want to start with what makes the show great.
 
-At the core of _Fringe_ is really just two themes: <span style="color:#8B19FF">"how far would you go for the people you love?"</span>, and <span style="color:#8B19FF">"actions have consequences"</span>. These themes are constantly recurring throughout the show, and when they coincide together, you get the best parts of _Fringe_. These are powerful themes, because the former provides an emotional core, while the latter sets up for uncertainty and tragedy, producing the tension needed to grip audiences. This is a powerful formula for deeply moving and fulfilling stories. For example, the episodes 'Peter', 'White Tulip', 'The Day We Died', 'And Those We've Lost', 'August', 'Marionette' and 'The Firefly' all combine these two themes, and they're easily some of the best episodes of the show.
+At the core of _Fringe_ are really just two themes: <span style="color:#8B19FF">"how far would you go for the people you love?"</span>, and <span style="color:#8B19FF">"actions have consequences"</span>. These themes are constantly recurring throughout the show, and when they coincide together, you get the best parts of _Fringe_. These are powerful themes, because the former provides an emotional core, while the latter sets up for uncertainty and tragedy, producing the tension needed to grip audiences. This is a powerful formula for deeply moving and fulfilling stories. For example, the episodes 'Peter', 'White Tulip', 'The Day We Died', 'And Those We've Lost', 'August', 'Marionette' and 'The Firefly' all combine these two themes, and they're easily some of the best episodes of the show.
 
 ### The Peter-Walter axis
 
@@ -465,13 +472,13 @@ Ignoring the fact that my ratings have a higher variance baseline, we see that b
 
 If a viewer were to follow by main skip list, what would be the impact?
 
-Since the episodes skipped are all in Seasons 1 and 2, their impact is isolated to those seasons. If the main skip list was followed
+Since the episodes skipped are all in Seasons 1 and 2, their impact is isolated to those seasons. If the main skip list was followed:
 
 |  | My rating | IMDb rating |
 | --- | --- | --- |
-| __Season 1__ | Avg: 7.35, Std: 0.64 | Avg: 8.08, Std: 0.44 |
-| __Season 2__ | Avg: 7.97, Std: 1.07 | Avg: 8.49, Std: 0.57 |
-| __Show average__ | Avg: 7.79, Std: 0.91 | Avg: 8.29, Std: 0.45 |
+| __Season 1__ | Avg: 7.15 → __7.35__, Std: 0.78 → 0.64 | Avg: 8.02 → __8.08__, Std: 0.46 → 0.44 |
+| __Season 2__ | Avg: 7.39 → __7.97__, Std: 1.36 → 1.07 | Avg: 8.20 → __8.49__, Std: 0.70 → 0.57 |
+| __Show average__ | Avg: 7.60 → __7.79__, Std: 1.04 → 0.91 | Avg: 8.22 → __8.29__, Std: 0.49 → 0.45 |
 
 <span style="color:lightgrey">Std is standard deviation, a measure of variance/spread of the data. Lower means more consistent.</span>
 
@@ -481,9 +488,9 @@ If the additional 7 episodes from the second list are skipped:
 
 |  | My rating | IMDb rating |
 | --- | --- | --- |
-| __Season 1__ | Avg: 7.58, Std: 0.51 | Avg: 8.23, Std: 0.39 |
-| __Season 2__ | Avg: 8.27, Std: 0.95 | Avg: 8.65, Std: 0.49 |
-| __Show average__ | Avg: 7.89, Std: 0.88 | Avg: 8.34, Std: 0.42 |
+| __Season 1__ | Avg: 7.15 → __7.58__, Std: 0.78 → 0.51 | Avg: 8.02 → __8.23__, Std: 0.46 → 0.39 |
+| __Season 2__ | Avg: 7.39 → __8.27__, Std: 1.36 → 0.95 | Avg: 8.20 → __8.65__, Std: 0.70 → 0.49 |
+| __Show average__ | Avg: 7.60 → __7.89__, Std: 1.04 → 0.88 | Avg: 8.22 → __8.34__, Std: 0.49 → 0.42 |
 
 For me, Season 1 now becomes better than Season 4, and Season 2 now becomes the best season of _Fringe_. The show average is at 7.9, which is much closer to the 8 in my mind from before this analysis. This is the true impact of the skip list: <span style="color:#8B19FF">it provides an experience of the show to new viewers that much more closely resembles the _Fringe_ I hold so highly in my head.</span> It significantly increases the average quality and consistency of the show, which in turn <span style="color:#8B19FF">maximises the chances of converting new viewers into fans.</span>
 
