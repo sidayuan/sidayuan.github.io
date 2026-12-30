@@ -116,11 +116,9 @@ If you got to the end of Season 3 using this skip list and now consider yourself
 
 __From this point on, you're in the spoilers territory.__
 
-<span style="color:red">[TO-DO: signpost where we're going and what kind of questions we'll be answering in the retrospective. Why this retrospective is worthwhile. Something like "Fringe is a fascinating show for many reasons..."]</span>
+We'll be diving into what makes _Fringe_ great, and where its shortcomings are. We'll be examining the show structurally, and unravel its complicated relationship with its own politics. The latter is especially fascinating; _Fringe_ is a show that refuses to confront its own politics for most of its run, and it held the show back. But when it finally does, it reaches new heights that we couldn't have imagined.
 
-- Fringe is a show that refuses to confront its own politics. But when it finally does, it reaches new heights.
-
-_Fringe_ is not a perfect TV show. It's not even my favourite show. But to me, it's <span style="color:#8B19FF">the most important.</span>
+Let me begin by saying that _Fringe_ is not a perfect TV show. It's not even my favourite show. But to me, it's <span style="color:#8B19FF">the most important.</span>
 
 ### My history with the show
 
@@ -152,7 +150,7 @@ At the beginning of Season 1, Peter loathes his father and is very short with hi
 
 From their work together throughout Season 1, their relationship gradually changes. Peter develops empathy and respect for his father, going so far as to proactively protect his mental health, while Walter is able to finally play a fatherly role in Peter's life. We see the two characters resolving their conflicts and finding new meaning in their relationship.
 
-Since the audience becomes acquainted to this fragile growth, their relationship is used throughout to elevate the show emotionally. For example, we see the desperation in Peter to save his father in 'Grey Matters', and we see that reciprocated in 'The Firefly'. We feel deeply for their rekindled relationship because we saw the beautiful struggle it took to get there. And when the show ends with "I love you, dad", we feel the devastation so completely and utterly. <span style="color:#8B19FF">When _Fringe_ focuses on Peter and Walter's relationship, we get an outstanding show.</span>
+The payoff from the investment into this relationship is constant. Since the audience becomes acquainted to this fragile growth, their relationship is used throughout to elevate the show emotionally. For example, we see the desperation in Peter to save his father in 'Grey Matters', and we see that reciprocated in 'The Firefly'. We feel deeply for their rekindled relationship because we saw the beautiful struggle it took to get there. And when the show ends with "I love you, dad", we feel the devastation so completely and utterly. <span style="color:#8B19FF">When _Fringe_ focuses on Peter and Walter's relationship, we get an outstanding show.</span>
 
 ### The Peter-Olivia axis
 
@@ -164,28 +162,34 @@ While not as hard-hitting as the father-son relationship, the romance is still a
 
 ### Breadcrumbs and red herrings
 
-In Seasons 1 and 2, _Fringe_ masterfully puts breadcrumbs and foreshadowing that hints at where the show is going. It does so without giving away too much of it to spoil the twists and turns, but provides just enough for the audience to believe that it's going somewhere interesting. Examples like Peter being touchy when his mother is mentioned, Walter saying "I don't want to lose him again", and when the LSD-fuelled psychic who can identify people from the other side briefly hesitate when talking to Peter. It's an effective remedy to <span style="color:#8B19FF">give audiences a reason to stay</span> through the case-of-the-week episodes which make up the majority of the first two seasons.
+... are what audiences are first met with when they're introduced to the show.
 
-Where it doesn't work so well is when details are called to attention as an obvious marker for a setup, but the payoff never happens. For example, as the end of the 'The Same Old Story', the eipsode ends with a dramatic and ominous reveal that the antagonist is a clone. But this is never brought up again. This happens again one season later with 'Of Human Action'. And what about Olivia's stepdad sending her creepy birthday cards? Or Olivia saying she knows the face of the man who's going to kill her? These red herrings are a detraction from the show, especially on a rewatch, as they demonstrate <span style="color:#8B19FF">a lack of intentionality</span>, or seams in how the show was produced.
+A defining characteristic of Seasons 1 and 2 is that _Fringe_ cleverly puts breadcrumbs and foreshadowing that hints at where the show is going. It does so without giving away too much of it to spoil the twists and turns, but provides just enough for the audience to believe that it's going somewhere interesting. Examples like Peter being touchy when his mother is mentioned, Walter saying "I don't want to lose him again", and when the LSD-fuelled psychic who can identify people from the other side briefly hesitate when talking to Peter. It's an effective remedy to <span style="color:#8B19FF">give audiences a reason to stay</span> through the procedural, case-of-the-week episodes which make up the majority of the first two seasons.
+
+Where it doesn't work so well is when details are called to attention as an obvious marker for a setup, but the payoff never happens. For example, as the end of the 'The Same Old Story', the eipsode ends with a dramatic and ominous reveal that the antagonist is a clone. But this is never brought up again. Egregiously, this happens again one season later with 'Of Human Action'. And what about Olivia's stepdad sending her creepy birthday cards? Or Olivia saying she knows the face of the man who's going to kill her? These red herrings are a detraction from the show, especially on a rewatch, as they demonstrate <span style="color:#8B19FF">a lack of intentionality</span>. That is, we see the seams in how the show was produced.
 
 For a similar reason, it's not a payoff at all if a callback happens way <span style="color:#8B19FF">too far down the line.</span> For example, the Observer child was introduced in a mediocre episode in Season 1, yet was brought back <span style="color:#8B19FF">71 episodes later.</span> At that point that's a shallow reference, not a compelling payoff.
 
 ### The four arcs
 
- _Fringe_ has five seasons, but there's a more useful way to partition the show.
+ _Fringe_ has five seasons, but there's a more useful way to partition the show. Down the line, we'll see that this is backed by the data analysis.
 
- __The Beginning Arc.__ This is the first 35 episodes of _Fringe_, or the entire first season plus the first 15 episodes of the second season. Calling this an arc might be a stretch, as it feels more like a _phase_. In this initial phase, the show is trying to find its footing. The majority of these are mostly mediocre case-of-the-week episodes, and even the story-driven episodes can feel wildly inconsistent. Two things define this first "arc": the show is throwing a wide range of things at the wall and <span style="color:#8B19FF">seeing what sticks</span>, and <span style="color:#8B19FF">it's not revealed who the enemies really are.</span> Therefore, the Beginning Arc can be thought of as a baseline in which the show has yet to explore its core themes. I wish this initial phase was shorter, and that's the intention behind my skip list.
+ __The Beginning Arc.__ This is the first 35 episodes of _Fringe_, or the entire first season plus the first 15 episodes of the second season. Calling this an arc might be a stretch, as it feels more like a _phase_. In this initial phase, the show is trying to find its footing. The majority of these are mostly mediocre case-of-the-week episodes, and even the story-driven episodes can feel wildly inconsistent. Two things define this first "arc": the show is throwing a wide range of things at the wall and <span style="color:#8B19FF">seeing what sticks</span>, and <span style="color:#8B19FF">it's not revealed who the enemies really are.</span> It relies on mystery box storytelling (J. J. Abram's signature move) far more than the other arcs. Therefore, the Beginning Arc can be thought of as a baseline in which the show has yet to explore its core themes, but tries to keep audiences through the allure of mystery. I wish this initial phase was shorter, and that's the intention behind my skip list.
 
- __The Golden Arc.__ Or the inter-universe war arc. This is comprised of the remainder of Season 2 (from 'Peter') and all of Season 3, which is 30 episodes. The episode before ('Jacksonville') is when we learn that Peter is from the otherside, and the 'Peter' is when we finally meet the man behind the man -- the primary antagonist -- and what terrible tragedy motivates him. This arc is all about the war between the two universes. It begins with its reveal and ends with the ceasefire. I call it the "Golden" Arc because it's <span style="color:#8B19FF">the best and most important arc</span> of the show. <span style="color:#8B19FF">It's uniquely _Fringe_</span>, and it's what cements the show as great in the eyes of the fans.
+ __The Golden Arc.__ Or the inter-universe war arc. This is comprised of the remainder of Season 2 (from 'Peter') and all of Season 3, which are 30 episodes. The episode before ('Jacksonville') is when we learn that Peter is from the other side, and the episode 'Peter' is when we finally meet the man behind the man -- the primary antagonist -- and what terrible tragedy motivates him. This arc is all about the war between the two universes. It begins with its reveal and ends with the ceasefire. I call it the "Golden" Arc because it's <span style="color:#8B19FF">the best and most important arc</span> of the show. <span style="color:#8B19FF">It's uniquely _Fringe_</span>, and it's what cements the show as great in the eyes of the fans.
 
- __The Reset Arc.__ This is just Season 4, minus Episode 19 ('Letters of Transit'). 21 Episodes. This arc is defined by a reset of the timeline where Peter went missing. But again, this feels less like an arc and more like a phase, as Season 4 appears to really just be <span style="color:#8B19FF">"more _Fringe_"</span>. I explain this later.
+ __The Reset Arc.__ This is just Season 4, minus Episode 19 ('Letters of Transit'). 21 Episodes. This arc is defined by a reset of the timeline where Peter went missing. This also feels less like an arc and more like a phase, as Season 4 appears to really just be <span style="color:#8B19FF">"more _Fringe_"</span>. I explain this later.
 
- __The Future Arc.__ This is Episode 19 ('Letters of Transit') plus Season 5. 14 Episodes. Otherwise known as the Observer invasion arc. This arc tells a self-contained end-to-end story about a displaced Fringe team being resistance fighters against a brutal occupation. It's by far the <span style="color:#8B19FF">most distinct</span> of the arcs, but it's very _Fringe_ and it definitely concludes the show. It's also <span style="color:#8B19FF">some of the best work</span> in the show.
+ __The Future Arc.__ This is Episode 19 ('Letters of Transit') plus Season 5. 14 Episodes. Otherwise known as the Observer invasion arc. This arc tells a self-contained end-to-end story about a displaced Fringe team being resistance fighters against a brutal occupation. It's by far the <span style="color:#8B19FF">most distinct</span> of the arcs, but it's very _Fringe_ because the core themes are still at the forefront. And it definitively concludes the show. It's also <span style="color:#8B19FF">some of the best work</span> in the show, in part because it subverts the politics of the show. 
+
+ We've said enough about the Beginning Arc, so let's dive into the rest.
 
 
 ### The Golden Arc
 
-The moment Peter's origin story is revealed, we get a face as well as a motivation to the antagonist. <span style="color:#8B19FF">This humanises the enemy, and makes the situation more emotionally, morally and situationally nuanced.</span> It's not your run-of-the-mill bad guy. It's not even a paramilitary wannabes. It's a real clandestine war between two equally capable worlds. I've never seen anything like it. It's an incredible spy thriller, and this new dimension to the show is used to tell unique and compelling stories. I love the "Universe B" episodes. Each universe is infiltrating the other. There is beautiful symmetry here. I love Fauxlivia, Walternate and all of the alternate versions of the _Fringe_ team; they're well-characterised and very distinct from the versions we're acquainted with. All five of my favourite _Fringe_ episodes are in this stretch of 31 episodes. <span style="color:#8B19FF">It's easily the best part of the show and when I think of _Fringe_, I think of this.</span>
+The moment Peter's origin story is revealed, we get a face as well as a motivation to the antagonist. <span style="color:#8B19FF">This humanises the enemy, and makes the situation more emotionally, morally and situationally nuanced.</span> It's not your run-of-the-mill bad guy. It's not even a paramilitary wannabes. It's a real clandestine war between two equally capable worlds. I've never seen anything like it. It's an incredible spy thriller, and this new dimension to the show is used to tell unique and compelling stories. For example, think about the episode 'Olivia', in which they're gaslighting her that she's Fauxlivia, and by the end of the episode, she tragically believes it. And then in the episode 'The Plateau', the only reason the resolution worked out in her favour is because she's not actually Fauxlivia. Have you seen any stories like this being told elsewhere? I can't. Stuff like this is uniquely _Fringe_.
+
+I love the "Universe B" episodes. Each universe is infiltrating the other. There is beautiful symmetry here. I love Fauxlivia, Walternate and all of the alternate versions of the _Fringe_ team; they're well-characterised and very distinct from the versions we're acquainted with. All five of my favourite _Fringe_ episodes are in this stretch of 30 episodes. <span style="color:#8B19FF">It's easily the best part of the show and when I think of _Fringe_, I think of this.</span>
 
 One thing that _Fringe_ loves to do is to take its time to process major events by following it up with a bunch of case-of-the-week episodes. It uses these episodes as a backdrop while the characters emotionally process the implications of what went down. For example, the few episodes following Olivia learning about Peter's origin and deliberating with Walter whether to tell him. The six episodes following Olivia's return from the other side and how she processes the tragedy and humiliation of having her life stolen. This is a good idea. <span style="color:#8B19FF">It draws out the tension longer so that audiences drown in it.</span> The show often takes opportunities to have the themes in those case-of-the-week episodes mirror the wider situation with our characters. 'White Tulip' is the greatest example here, where the two major themes of the show are shared between Walter and the self-contained story in the episode. This is a major reason why I significantly prefer case-of-the-week episodes after the Beginning Arc, as there's actually something for the characters to mull over in parallel.
 
@@ -197,7 +201,7 @@ When you've played the songs you want to play but the people want more, what do 
 
 Lincoln being introduced to the Universe A Fringe team was an awkward mistake. I like his character, but where's his place? <span style="color:#8B19FF">He feels more out of place than Peter is, and Peter doesn't even exist!</span> We all know Peter's coming back, so where's all this investment into Lincoln and his crush on Olivia going? The answer is nowhere. And to solve the Lincoln problem, they killed off alt-Lincoln and replaced him with this new Lincoln. Why even bother?
 
-The other timeline changes felt worse than unnecessary; they erased some of the progress in the previous seasons. The worst part is William Bell. I was perfectly content with Bell sacrificing himself at the end of a Season 2 as a misunderstood hero. Now, all of a sudden, he's a world-ending genocidal maniac? While I find Season 4 mostly watchable, the finale to Season 4 was awful for so many reasons. One of them being Olivia having the ability to catch bullets and generate infinite energy. Come on. <span style="color:#8B19FF">This season is a fever dream.</span>
+The other timeline changes felt worse than unnecessary; they erased some of the progress in the previous seasons. The worst part is William Bell. I was perfectly content with Bell sacrificing himself at the end of a Season 2 as a misunderstood hero. Now, all of a sudden, he's a world-ending genocidal maniac? While I find Season 4 mostly watchable, the finale to Season 4 was awful for so many reasons. Another of them being Olivia having the ability to catch bullets and generate infinite energy. Come on. <span style="color:#8B19FF">This season is a fever dream.</span>
 
 Another thing emulated in Season 4 from Season 1 is case-of-the-week episodes where the antagonist is motivated by a psychosexual fixation on women. These episodes are 'Same Old Story' and 'Inner Child' in Season 1, and 'Wallflower' and 'A Short Story About Love' in Season 4. I hate this stuff. It's not fascinating. It's just gross misogynist tropes with the latter two antagonists being straight up incels. 'Wallflower' is the worst one because they really tried to make the guy sympathetic, and I just can't for the love of god understand why. Thankfully it's _only_ four episodes, but it's four episodes too much. This is why I'm a big fan of the skip list -- I don't want a prospective _Fringe_ fan being turned off by stuff like this and missing out on all the great parts of the show.
 
@@ -205,13 +209,13 @@ Another thing emulated in Season 4 from Season 1 is case-of-the-week episodes wh
 
 Episode 19 of Season 4 is our introduction to the Observer invasion arc. And thank god for that because right before the finale to Season 4 we're finally shown a glimpse of something that's actually worth watching.
 
-<span style="color:#8B19FF">The Future Arc, without a doubt, is great _Fringe_.</span> I found that while it wasn't knocking out my favourite episodes of the show, Season 5 is consistently great. Emphasis on the consistency -- I really do find this season to be <span style="color:#8B19FF">by far the most consistent season in terms quality.</span>
+<span style="color:#8B19FF">The Future Arc, without a doubt, is great _Fringe_.</span> As we'll see later, some even consider it the best _Fringe_. For me, it wasn't knocking out my favourite episodes of the show from the Golden Arc, but Season 5 is consistently fantastic. Emphasis on the consistency -- I really do find this season to be <span style="color:#8B19FF">by far the most consistent season in terms quality.</span>
 
 'Transilience Thought Unifier Model-11' is a great opener to Season 5. I'm honestly shocked by the beautiful moments in the episode where the show breathes, which is unfortunately rare for _Fringe_. I love all the off-screen implications. The worldbuilding on display for this season is excellent. It also has the benefit of no case-of-the-week episodes, which is undoubtly a factor in its consistency. The finale to Season 5 is incredible. And that final scene. Wow. Bring a tissue box or two. <span style="color:#8B19FF">It's the perfect way to end the show.</span>
 
 <span style="color:#8B19FF">Windmark is the villain I wish Jones and Newton were.</span> I absolutely loved Jones and his episodes in Season 1 were consistently the best. Unfortunately, he was wasted in the Season 1 finale with an underwhelming motivation, and Season 4 decided to rehash this as well. Newton was a worthy stand-in for Jones in Season 2, but he also became wasted potential in Season 3. Windmark on the other hand met and exceeded the on-screen presence of Jones and Newton, and has a satisfying motivation and character arc.
 
-Etta, on the other hand, lacked the oomph that the three main characters have: a distinct characteristic that leaves an impression. Olivia is a tortured stoic. Peter is a charismatic rogue. Walter is an adorable mad genius with regret. Etta is... well-adjusted? <span style="color:#8B19FF">There's no tension there.</span> And when she dies, we see her for what she is: a sacrificial lamb to eccentuate the tension in our main characters. More could've been done here.
+Etta, on the other hand, lacked the oomph that the three main characters have: a distinct characteristic that leaves an impression. Olivia is a tortured stoic. Peter is a charismatic rogue. Walter is an adorable mad genius with guilt. Etta is... well-adjusted? <span style="color:#8B19FF">There's no tension there.</span> And when she dies, we see her for what she is: a sacrificial lamb to eccentuate the tension in our main characters. More could've been done here.
 
 The resolution to Peter's grief arc is also dissatisfying. After all the insane things he does out of grief, he arrives back at... status quo. That's it? Where's the impact from his actions? That's the second core theme of the show missing from this subplot. In general, <span style="color:#8B19FF">whenever _Fringe_ falls short of something great, you can use this thematic analysis to understand what it's missing and how it could've been improved.</span>
 
@@ -219,44 +223,49 @@ The resolution to Peter's grief arc is also dissatisfying. After all the insane 
 
 Overall, the Observer invasion arc is my second favourite storyline of the show. It's a perfect ending. I absolutely love it.
 
+And a major aspect for why it's so great is because it had the courage to finally break away from the show's oldest tradition: avoiding its own politics.
+
+
 ### The politics of _Fringe_
 
 I know, I know. No one likes to talk about politics in art (unless you're a freak like me). But let's face it: <span style="color:#8B19FF">_Fringe_ is political.</span> It's a show about the FBI. It has megacorporations. It features the criminal justice system. It has warfare. It was picked up by Fox, which at the time was owned by Rupert Murdoch's News Corp. So let's talk about it.
 
-Something that always held _Fringe_ back was the same affliction that held back most superhero films: <span style="color:#8B19FF">the Fringe team served the status quo.</span> Everything that challenges the status quo is bad. The end goal -- the _moral_ goal -- is a return to the status quo. This not only made the impact of the resolution to the major arcs predictable, but also meant that <span style="color:#8B19FF">the show inherently adopted a conservative ideology.</span> The idea that the current organisation of society is the best one, and that any deviation is dangerous and must be opposed. This structural conservatism holds the show back from the possibility of resolutions involving _change_.
+Something that always held _Fringe_ back was the same structural affliction that held back most superhero films: <span style="color:#8B19FF">the Fringe team served the status quo.</span> Everything that challenges the status quo is bad. The end goal -- the _moral_ goal -- is a return to the status quo. This not only made the impact of resolutions to episodes and storylines predictable, but also meant that <span style="color:#8B19FF">the show inherently adopted a conservative ideology.</span> The idea that the current organisation of society is the best one, and that any deviation is dangerous and must be opposed. This structural conservatism held the show back from the possibility of resolutions involving _change_.
 
 But the conversatism of _Fringe_ is beyond just the structure of its narrative. In fact, it's pretty blatant. Allow me to present the evidence supporting this:
-- <span style="color:#8B19FF">Only a fraction of the episodes (27/100) had sympathetic antagonists.</span> These are villains who are humanised with sympathetic motivations. These antagonists are generally viewed as victims themselves, and that their actions to harm others involve some degree of reluctance. These are the exceptions that prove the rule, in which the antagonists of most episodes are largely evil for the sake of being evil and therefore deserve the hand of god (i.e. a bullet). <span style="color:#8B19FF">The show prioritises moral absolutism rather than an interest in why criminals exist.</span>
 - _Fringe_ doesn't just have an uncritical view of government authority, but reverence. No one in the show questions the use of mass surveillance technology and militarised law enforcement agents. And this was during the era of the Patriot Act. <span style="color:#8B19FF">The show endorses these things as necessary to protect the US from terrorists.</span> Any time authority is portrayed as bad, it's due to bad actors and not the system itself.
-- The show references 9/11 over and over again. We see the association between terrorism and commercial flights in Season 1 Episode 1 'Pilot', Season 1 Episode 13 'The Transformation' and Season 4 Episode 16 'Nothing As It Seems'. We see the Twin Towers standing at the end of Season 1, reminding us of the tragedy in our world. The Twin Towers are shown a few times throughout the show. <span style="color:#8B19FF">These images reinforce the perception that terrorism is fundamentally what the Fringe team opposes.</span> And conversely, much of what opposes the Fringe team are the forces of terrorism.
-- <span style="color:#8B19FF">The show views bureaucracy and oversight as a barrier to efficiency, and therefore, justice.</span> The most obvious representation of this is Harris, an auditor of Fringe Division who is portrayed as a loathsome, sleazy hypocrite, and ultimately corrupt and condemned to death by burning. Harris is the only person who demands the Fringe team to follow protocol, but he is so hated that -- as intended -- <span style="color:#8B19FF">protocol and oversight become tainted by association.</span> Conversely, Olivia, who is depicted as the moral beacon of the show, is constantly frustrated by bureaucracy as a friction to justice and bypasses it whenever she deems it morally necessary. In the first episode of Season 2, Fringe Division is at risk of being shutdown by politics. Literally. The resolution to this is Broyles showing senators evidence of shapeshifting technology, and argues that the US is already at war and the target of malicious infiltrations. I can't help but be reminded of real world tensions between the US and its adversaries.
+- The show references 9/11 over and over again. We see the association between terrorism and commercial flights in Season 1 Episode 1 'Pilot', Season 1 Episode 13 'The Transformation' and Season 4 Episode 16 'Nothing As It Seems'. We see the Twin Towers standing at the end of Season 1, reminding us of the tragedy in our world. The Twin Towers are shown a few times throughout the show. <span style="color:#8B19FF">These images reinforce the perception that terrorism is fundamentally what the Fringe team opposes.</span> And conversely, much of what opposes the Fringe team are the forces of terrorism. This framing serves the justify how the Fringe team operates; at all costs.
+- <span style="color:#8B19FF">The show views bureaucracy and oversight as a barrier to efficiency, and therefore, justice.</span> The most obvious representation of this is Harris, an auditor of Fringe Division who is portrayed as a loathsome, sleazy hypocrite, and ultimately corrupt and condemned to death by burning. Harris is the only person who demands the Fringe team to follow protocol, but he is so hated that -- as intended -- <span style="color:#8B19FF">protocol and oversight become tainted by association.</span> Conversely, Olivia, who is depicted as the moral beacon of the show, is constantly frustrated by bureaucracy as a friction to justice and bypasses it whenever she deems it morally necessary. In the first episode of Season 2, Fringe Division is at risk of being shutdown by politics. Literally. The resolution to this is Broyles showing senators evidence of shapeshifting technology, and argues that the US is already at war and the target of malicious infiltrations. This echoes the hawkish, neoconservative framing of real world tensions between the US and its adversaries.
 - <span style="color:#8B19FF">Megacorporations with unchecked power are depicted as morally neutral.</span> In Season 1, Massive Dynamic is seen as a mysterious and intimidating force. However, we're given reasons to doubt this due the charismatic human face the show uses to represent the entity: Nina Sharp. By Season 2, all doubts of Massive Dynamic being nefarious are thrown out the window as being misunderstood. The audience therefore stops questioning why there appears to be an odd relationship between a private for-profit company and the FBI. We also don't question why this company has mass surveillance and dangerous technologies that far exceed what the FBI have at their disposal. The fact that Massive Dynamic is a military contractor isn't called into question either. In Season 3, Massive Dynamic isn't just an external entity. It's family. William Bell, its billionaire CEO, has been exonerated through a selfless sacrifice. Our lovable Walter Bishop inherits Massive Dynamic. <span style="color:#8B19FF">The audience now views the all-powerful company as an extension of the Fringe family, rather than an unchecked war profiteer and monopoly worthy of scrutiny and oversight. This is the world that the Fringe team protects.</span>
+- <span style="color:#8B19FF">Only a fraction of the episodes (27/100) had sympathetic antagonists.</span> These are villains who are humanised with sympathetic motivations. These antagonists are generally viewed as victims themselves, and that their actions to harm others involve some degree of reluctance. These are the exceptions that prove the rule, in which the antagonists of most episodes are largely evil for the sake of being evil and therefore deserve the hand of god (i.e. a bullet). <span style="color:#8B19FF">The show prioritises moral absolutism rather than an interest in why criminals exist.</span>
 - Perhaps the most brazen representation of _Fringe_'s strange sense of conversative morality is Season 3 Episode 12 'Concentrate and Ask Again'. In this episode, the antagonists are veterans who experienced the deaths of their unborn children due to exposure to a horrifying chemical weapon during testing. They're out on a revenge mission against the executives who are responsible for inventing and pushing out the chemical weapon, with their planned attack on at a donor event for a politician where one of the executives was attending. Olivia foiled the attack by finding the men at the event and executing them. While it's clear that the terrorist actions of the veterans are wrong, their identifying of those responsible isn't. However, at no point in the episode was the horrific concept of for-profit American companies creating war-crime-level chemical weapons was interrogated. Neither was the fact that the US military and government were interested in applications of the WMD. Instead, the show assumes the audience agrees that the only wrongdoing is committed by these traumatised veterans who are consumed by grief. <span style="color:#8B19FF">So when the Fringe team's actions defend and protect the terrifying weapons industrial complex by murdering its misguided victims, it's hard not to wonder whether Olivia's sense of morality has a major blindspot.</span>
 
 I know, that's a lot. There's more, but you get the idea.
 
-When watching _Fringe_, I never think of it as an authoritarian right-wing TV show that aligns with Bush-era politics, despite the mountain of evidence to the contrary. Why is that? Because there _is_ a lot of empathy on display for wrongdoers, which is pointedly unconservative. It's quite a radical idea, that good people can do horrific things. You guessed it; I'm talking about the bountiful empathy that the show has for Walter. He knowingly risked the residents of two universes to kidnap a son that wasn't his. He knowingly kept his knowledge of the degradation of the universes a secret for nearly two decades as things got worse. Walter is responsible for deaths in the tens of thousands, and yet the show depicts Walter's regret at every opportunity and applies the progressive idea that people can change, and that punishing a wrongdoer is just adding another tally to the total number of victims. And frankly, Walter does deserve empathy. So as strange as it sounds, <span style="color:#8B19FF">_Fringe_ really is an authoritarian right-wing show that feels empathetic and progressive.</span> Kinda like that male figure in your life who has right-wing politics but if you push deep enough he'll admit something shockingly sentimental.
+Whenever I put on _Fringe_, I never think of myself as watching an authoritarian right-wing TV show that aligns with Bush-era politics, despite the mountain of evidence to the contrary. Why is that? Because there _is_ a lot of empathy on display for wrongdoers, which is pointedly unconservative. It's quite a radical idea, that good people can do horrific things. You guessed it; I'm talking about the bountiful empathy the show has for Walter. He knowingly risked the residents of two universes to kidnap a son that wasn't his. He knowingly kept his knowledge of the degradation of the universes a secret for nearly two decades as things got worse. Walter is responsible for deaths in the tens of thousands, and yet the show depicts Walter's regret at every opportunity and applies the progressive idea that people can change, and that punishing a wrongdoer is just adding another tally to the total number of victims. And frankly, Walter does deserve empathy. So as strange as it sounds, <span style="color:#8B19FF">_Fringe_ really is an authoritarian right-wing show that feels empathetic and progressive.</span> Kinda like that male figure in your life who has right-wing politics but if you push deep enough he'll admit something shockingly sentimental.
 
-But like the idea that people can change, so does _Fringe_. And in the Future Arc, _Fringe_ does a complete 180 and becomes... <span style="color:#8B19FF">an anti-authoritarian, anti-imperialistic, pro-revolution left-wing show?</span> What??
+But like the idea that people change, so does _Fringe_. And in the Future Arc, _Fringe_ does a complete 180 and becomes... <span style="color:#8B19FF">an anti-authoritarian, anti-imperialistic, pro-revolution left-wing show?</span> What??
 
 No seriously, think about it:
 - In 2036, the Observers establish a racially supremacist apartheid state. It's an <span style="color:#8B19FF">extreme authoritarian, patriarchal, right-wing occupation project that views "natives" as animals.</span> Reminds you of anywhere? <span style="color:lightgrey">(Of course I'm talking about the Third Reich!)</span> This is the morally unambiguous evil. There are even Nazi uniforms for god's sake!
-- <span style="color:#8B19FF">The role of Fringe Division in supporting an authoritarian, oppressive system is finally called into question.</span> In 2036, Fringe Division functions much like it used to. <span style="color:#8B19FF">It hasn't really changed</span> -- what did change is the fact that there's now a second, higher class of humans that the Fringe Division can't touch. But even this isn't new: the Fringe Division never prosecuted the military-industrial complex and the elites back then either. The show makes it very clear that despite Broyles' efforts to go soft on his fellow humans like a reluctant manager, his role fundamentally a collaborationist one: police the occupied population through violent mechanisms to support the apartheid state.
-- The original Fringe team play the role of <span style="color:#8B19FF">underground revolutionaries that refuse compromise with the apartheid project.</span> In no uncertain terms, their goal is to topple the oppressive state in any means necessary, or die trying.
+- <span style="color:#8B19FF">The role of Fringe Division in supporting an authoritarian, oppressive system is finally called into question.</span> In 2036, Fringe Division functions much like it used to. <span style="color:#8B19FF">It hasn't really changed.</span> What did change is the fact that there's now a second, higher class of humans that the Fringe Division can't touch. But even this isn't new: they never prosecuted the military-industrial complex and the elites back then either. The show makes it very clear that despite Broyles' efforts to go soft on his fellow humans like a reluctant manager, his role is fundamentally a collaborationist one: police the occupied population through violent mechanisms to support the apartheid state.
+- The original Fringe team play the role of <span style="color:#8B19FF">underground revolutionaries that refuse to compromise with the apartheid project.</span> In no uncertain terms, their goal is to topple the oppressive state in any means necessary, or die trying.
 - The Fringe team now has <span style="color:#8B19FF">an expanded range of morally permissible actions that they used to consider abhorrent when they were agents of US authoritarianism</span>, despite these actions can be considered terrorism. These include assassinations of high ranking officers <span style="color:lightgrey">(contrast this with 'Concentrate and Ask Again'!)</span>, guerrilla warfare, destruction of infrastructure, torture and killing of law enforcement, infiltration and corruption of law enforcement, using makeshift chemical weapons to cause instability, and ultimately the destruction of an entire state. In short, <span style="color:#8B19FF">the Fringe team is engaging in radical left-wing terrorism.</span>
 - Anthropogenic climate change is another theme in this arc. The Observers are intentionally polluting the air to make it more palatable to them, but poisonous to everything else on the planet. The Fringe team tries to disrupt this process through direct action. So, <span style="color:#8B19FF">eco-terrorism.</span>
 - There's <span style="color:#8B19FF">agit-prop</span> everywhere. Posters by the resistance to the occupation persuading the public to resist.
 
-The shock of the Future Arc isn't the fact that it's set in the future. It's the fact that the politics of the show inverted completely. <span style="color:#8B19FF">The concept of a Fringe Division is revealed for what it is: a violent state apparatus with the purpose of enforcing control.</span> The Fringe team is no longer a part of that, but actively works to undermine it. The morality of the show becomes more coherent in this season, and it's not a coincidence that this coincides with the more consistent quality of the episodes. Since <span style="color:#8B19FF">the Fringe team no longer serves the status quo</span>, we get a truly satisfying conclusion: change for a better world. Now _this_ is great _Fringe_. <span style="color:lightgrey">(Sure, for now we're likely back to the more familiar authoritarianism of the US, but the show seeds hope in the form of an explicitly more empathetic humanity in the future. Now _that_ doesn't sound conservative.)</span>
+The shock of the Future Arc isn't the fact that it's set in the future. It's the fact that the politics of the show inverted completely. <span style="color:#8B19FF">The concept of a Fringe Division is revealed for what it is: a violent state apparatus with the purpose of enforcing control.</span> So all  of it gets dismantled; surveillance technology is evil. Interrogations by law enforcement officers are are violence. The Fringe Division implodes. Massive Dynamic is erased to non-existence by an anti-matter bomb that Walter sets up. We might as well call this arc the Apology Arc, since it's almost as if _Fringe_ is issuing an apology. "Oh yeah, all of that stuff we used to implicitly endorse? That's wrong. We can see how that's kinda evil. We disavow. Sorry guys."
+
+So our Fringe team is no longer a part of a violent instrument of an authoritarian state, but actively works to undermine it. The morality of the show becomes more coherent in this season, and it's not a coincidence that this coincides with the more consistent quality of the episodes. Since <span style="color:#8B19FF">the Fringe team no longer serves the status quo</span>, we get a truly satisfying conclusion: change for a better world. Now _this_ is great _Fringe_. <span style="color:lightgrey">(Sure, for now we're likely back to the more familiar authoritarianism of the US, but the show seeds hope in the form of an explicitly more empathetic humanity in the future. Now _that_ doesn't sound conservative.)</span>
 
 
 ### Conclusion
 
-_Fringe_, for all of its imperfections, turned out to be an pretty great show at the end of the day. We're blessed to have a complete story from beginning to end. We saw beautiful relationships blossom. We experienced the twists and turns that pulled the rug from under us and revealed whole new dimensions (literally) to the world of _Fringe_.
+_Fringe_, for all of its imperfections, turned out to be an pretty great show at the end of the day. We're blessed to have a complete story from beginning to end. We saw beautiful relationships blossom. We experienced the twists and turns that pulled the rug from under us and revealed whole new dimensions (literally) to its world.
 
 <span style="color:#8B19FF">It's rare for a show to get better as it goes.</span> _Fringe_ started off charming, but not great. <span style="color:#8B19FF">It grew into greatness, again and again.</span> Even when _Fringe_ lost its way in Season 4, it was still better than Season 1. And the latter was what got all of us into the show, so that's still really impressive.
 
-_Fringe_ is a show with soul. Whatever shortcomings it has, it's more than made up for in Walter and his relationship with Peter. It's a show about the consequences of actions, and that's what makes it thrilling. But what makes the show magical is what it's about at its heart: what people do for those they love.
+_Fringe_ is a show with soul. Whatever shortcomings it has, it's more than made up for in Walter and his relationship with Peter. It's a show about the consequences of actions, and that's what makes it thrilling. It shows that people change for the better. This is punctuated by the fact that the show itself even changed for the better and atoned for its shortcomings. But what makes the show truly magical is what it's about at its heart: what people do for those they love.
 
 <span style="color:#8B19FF">At the heart of _Fringe_ is love.</span>
 
@@ -274,10 +283,10 @@ And that's why I'll keep coming back to the show <span style="color:#8B19FF">for
 
 Random thoughts:
 - I wish _Fringe_ episode runtimes remained at the Season 1 runtime of around 50 minutes.
-- I liked Broyles and Astrid. I wish they did more with Astrid than just having her as a stand-in for the audience. Even the most interesting Astrid episode was just about alternate Astrid.
+- I liked Broyles and Astrid. I wish they did more with Astrid than just having her as a stand-in for the audience. Even the most interesting Astrid episode was only about alternate Astrid.
 - I consistently love the "weird" episodes. Even 'Brown Betty', which has the lowest IMDb score of the show. Even lower than 'Unearthed'? Really??
 - I don't like episodes with monsters. Dunno why. Just never really my thing.
-- I find it unintentionally funny that Olivia keeps killing suspects.
+- I find it unintentionally funny that Olivia keeps killing the suspects.
 
 
 ## My top 10 _Fringe_ episodes
@@ -327,7 +336,7 @@ This is the soul of _Fringe_. The emotional depth. The answering of questions yo
 
 ## A statistical analysis of _Fringe_
 
-In my most recent rewatch of the show, I did something different. After each episode, I'd record my rating for the episode along with some brief thoughts. After I finished the rewatch, I enriched this dataset with variables that could potentially explain my ratings. For example:
+In my most recent rewatch of the show, I did something different. <span style="color:#8B19FF">After each episode, I'd record my rating for the episode along with some brief thoughts.</span> After I finished the rewatch, I enriched this dataset with variables that could potentially explain my ratings. For example:
 - The director and writers for each episode.
 - Whether an episode was a case-of-the-week.
 - Whether an episode was set in Universe B.
@@ -336,7 +345,7 @@ In my most recent rewatch of the show, I did something different. After each epi
 
 ... and so on. This meant I now have a pretty rich dataset in which we can do some analysis to gain insights into the show as well as audience tastes. That's exactly what we'll dive into in the following.
 
-This is a very different style of analysis compared to the qualitative retrospective above, so the findings are going to be very different. It'll be interesting to see how much agreement there is between the two styles of analysis of _Fringe_.
+This is a very different style of analysis compared to the qualitative retrospective above, so the findings are expected to be different. It'll be interesting to see how much agreement there is between the two styles of analyses of the show.
 
 
 ### Why did I do this?
@@ -353,28 +362,28 @@ This is a very different style of analysis compared to the qualitative retrospec
 
 To be honest, it all started because I like to rate movies. I too have a [Letterboxd account](https://letterboxd.com/sida1049/).
 
-The reason why I rate movies is because it challenges me to think about why I liked or didn't like it. Calling a movie "good" or "bad" is a thought-terminating reaction. If that's the only way we talked about media, we'd never know how a film could've been improved, what parts of it was good vs what wasn't, and how to create a good film equipped with the learnings from what came before. If my instinct is to give a new movie an 8/10 but there's another movie I watched that was also 8/10 but I liked the latter more, it forces me to defend or revise the former's rating. It's an exciting, organic process in which you arrive at reasons that make sense to you. You're arguing against yourself. It's an enriching exercise.
+The reason why I rate movies is because <span style="color:#8B19FF">it challenges me to think about why I liked or didn't like it.</span> Calling a movie "good" or "bad" is a thought-terminating reaction. If that's the only way we talked about media, we'd never know how a film could've been improved, what parts of it was good vs what wasn't, and how to create a good film equipped with the learnings from what came before. If my instinct is to give a new movie an 8/10 but there's another movie I watched that was also 8/10 but I liked the latter more, it forces me to defend or revise the former's rating. It's an organic, dialectic process in which you arrive at reasons that make sense to you. <span style="color:#8B19FF">You're arguing against yourself.</span> It's an enriching exercise.
 
-Some say that rating something is reductive. I agree. But that misses the point; it's not the score that I'm after, but the thought process for how I land on a score that's actually valuable. Something about destinations and journeys.
+Some say that rating something is reductive. I agree. But that misses the point; it's not the score that I'm after, but the <span style="color:#8B19FF">thought process</span> for how I land on a score that's actually valuable. Something about destinations and journeys.
 
-With _Fringe_, my initial thought was to look at how my rating moved from episode to episode, season to season. I had a general vibe of the quality across the seasons, but I wanted confirmation. But as I started filling out my spreadsheet, I realised that I have something much richer. I had a dataset for which I can do statistcal analysis on. It made me realise I can answer questions like:
+With _Fringe_, my initial thought was to look at how my ratings moved from episode to episode, season to season. I had a general vibe of the quality across the seasons, but I wanted confirmation. But as I started filling out my spreadsheet, I realised that I have something much richer. A dataset for which I can do statistical analysis on. It made me realise I can answer questions like:
 - Does the writing or directing matter more?
-- Who are my favourite characters?
+- Who are my favourite characters according to the data?
 - How do my tastes compare to the general audience based on IMDb's average scores?
 - What's the theoretically perfect _Fringe_ episode?
 
-This got me very, very excited. We can learn things beyond _Fringe_, and extrapolate insights to the general realm of storytelling itself.
+This got me very, very excited. We can learn things beyond _Fringe_, and <span style="color:#8B19FF">extrapolate insights to the general realm of storytelling itself.</span>
 
 
 #### Why Fringe is a great show to analyse
 
-It was an accident, but halfway into filling out my ratings spreadsheet, I realised something. I had struck gold: _Fringe_ is the perfect TV show to do statistical analysis on. There are two reasons for this.
+It was an accident, but halfway into filling out my ratings spreadsheet, I realised something. I had struck gold: _Fringe_ is the perfect TV show to do statistics on. There are two reasons for this.
 
-The first is that the show has 100 episodes. For a TV show, that's a lot. If _Fringe_ only had two seasons, then forget about doing statistics. If it had three seasons, maybe we can do a little bit. But with five whole season and 100 episodes, we're in business. That's a dataset, baby.
+The first is that the show has 100 episodes. For a TV show, that's a lot. If _Fringe_ only had two seasons, then forget about doing statistics. If it had three seasons, maybe we can do a little bit. But with five whole season and 100 episodes, we're in business. <span style="color:#8B19FF">That's a dataset, baby.</span>
 
-The second reason for why the show is perfect for statistics, is precisely because _Fringe_ is not a perfect show. In fact, ratings for episodes can vary rather sharply. For example, I rated 'Of Human Action' a five. The very next episode 'August' is a nine. That's a massive jump. And in statistics, variance is everything. The more variance in a dataset, the more insights you can get from it. We're essentially trying to breakdown the movements of episode ratings by the differences from episode to episode.
+The second reason for why the show is perfect for statistics, is precisely because _Fringe_ is not a perfect show. In fact, <span style="color:#8B19FF">ratings for episodes can vary rather sharply.</span> For example, I rated 'Of Human Action' a five. The very next episode 'August' is a nine. That's a massive jump. And in statistics, variance is everything. The more variance in a dataset, the more insights you can get from it. We're essentially trying to <span style="color:#8B19FF">break down the movements of episode ratings by the differences from episode to episode.</span>
 
-Let's think of a counterexample. _Andor_ is an absolute banger of a show. It's also extremely consistent. While I haven't rated it, I imagine most of the episode are probably a nine or ten. Since the ratings don't vary much, it's very difficult or even impossible to attribute the movements of its ratings based on the stuff in each episode. Because there simply isn't much of a _movement_.
+Let's think of a counterexample. _Andor_ is an absolute banger of a show. It's also extremely consistent. While I haven't rated it, I imagine most of the episode are probably a 9 or 10. Since the ratings don't vary much, it's very difficult or even impossible to attribute the movements of its ratings based on the stuff in each episode. Because there simply isn't much of a _movement_.
 
 So I'm grateful that _Fringe_ isn't always great. <span style="color:lightgrey">That's the statistician in me talking.</span>
 
@@ -393,16 +402,16 @@ My rating system is out of ten:
 
 I also give halves, e.g. 7.5/10.
 
-Anything less than five is the hate territory. It's Dante's levels of hell. Thankfully I didn't end up rating any episode less than five. But there were two episodes got a 5/10, and for a show that I love, that's a lot.
+Anything less than 5 is the hate territory. It's Dante's levels of hell. Thankfully I didn't end up rating any episode less than 5. But there were two episodes got a 5/10, and for a show that I love, that's a lot.
 
 
 #### Why this is also a great retrospective on statistical analysis
 
-Any statistician who isn't a liar will tell you that it's actually very rare for statistics to turn up absolute truths. Statistical methods are used as an absolute last resort when there's no other way to get at the truth of something. In a perfect world, no one should have a need for statistical methods.
+<span style="color:#8B19FF">Any statistician who isn't a liar will tell you that it's actually very rare for statistics to turn up absolute truths.</span> Statistical methods are used as an absolute last resort when there's no other way to get at the truth of something. In a perfect world, no one should have a need for statistical methods.
 
-This is why when academic statisticians conduct any analysis, most of the time the conclusion is "we need to get more data" or "we should conduct more studies". This isn't just procrastination, but an admission of the truth: statistics can point us in the right (but often vague) direction. When we pretend statistical results are the truth, that's when we run into problems and disappointments. Unfortunately, in the private sector, pragmatism is valued above all. Including truth. Which is why businesses that employ people to do stats pretend that statistics is a precise science that can yield the truth. Sometimes, this leads to useful results. Other times, we're in la-la land but we're too "pragmatic" to admit it. That is the curse of statistics: it's extremely useful if we can trust it. But the allure of its potential usefulness blind most people to the _if_ part. Or in other words, wishful thinking.
+This is why when academic statisticians conduct any analysis, most of the time the conclusion is "we need to get more data" or "we should conduct more studies". This isn't just procrastination, but an admission of the truth: <span style="color:#8B19FF">statistics can usually only point us in the right (but often vague) direction.</span> When we pretend statistical results are the truth, that's when we run into problems and disappointments. Unfortunately, in the private sector, pragmatism is valued above all. Including truth. Which is why businesses that employ people to do stats pretend that statistics is a precise science that can yield the truth. Sometimes, this leads to useful results. Other times, we're in la-la land but we're too "pragmatic" to admit it. That is the curse of statistics: it's extremely useful if we can trust it. But the allure of its potential usefulness blind most people to the _if_ part. Or in other words, <span style="color:#8B19FF">wishful thinking.</span>
 
-But today, we're in luck. We're trying to use statistics to understand how different elements of _Fringe_ episodes impact its rating, but unlike most statistical scenarios, we're not totally blind. Because I know what I like. I feel it in my heart of hearts what I prefer and don't prefer about a _Fringe_ episode. Maybe not completely, but at least partially. This means I can actually validate the analysis to assess where it gets things right, and what its blindspots are. This actually makes for an interesting retrospective on statistical analysis itself.
+But today, we're in luck. We're trying to use statistics to understand how different elements of _Fringe_ episodes impact its rating, but unlike most statistical scenarios, we're not totally blind. Because <span style="color:#8B19FF">I know what I like.</span> I feel it in my heart of hearts what I prefer and don't prefer about a _Fringe_ episode. Maybe not completely, but at least partially. This means <span style="color:#8B19FF">I can actually validate the analysis</span> to assess where it gets things right, and what its blindspots are. This actually makes for an interesting retrospective on the methodology itself.
 
 The other neat thing is that we can then apply the same analysis to IMDb ratings with an idea of how much we can trust the insights, based on how much of it is getting right about my tastes.
 
@@ -413,34 +422,33 @@ Without further ado, let's begin.
 
 __Spoilers ahead.__
 
-Before I rewatched the show, if you were to ask me what I'd have rated _Fringe_ as a whole, I'd have given 8/10. This was on the basis that the highs were high and the lows were low, but it's overall a satisfying show. If you were to challenge me to rate the seasons, I'd have given:
-- Season 1: 7.5
-- Season 2: 8
-- Season 3: 8.5
-- Season 4: 7.5
-- Season 5: 8.5
+Before I rewatched the show, if you were to ask me what I'd have rated _Fringe_ as a whole, I'd have given 8/10. If you were to challenge me to rate the seasons, I'd have given:
+
+| Season 1 | Season 2 | Season 3 | Season 4 | Season 5 |
+| :---: | :---: | :---: | :---: | :---: |
+| 7.5 | 8 | 8.5 | 7.5 | 8.5 |
 
 <span style="color:lightgrey">Funnily enough, according to those season averages, the average rating for the show is 7.97, which is surprisingly close to 8. That was pure luck -- I was expecting something much more off.</span>
 
-As it turns out, my average rating for a _Fringe_ episode was 7.6. That's my series average. I was quite shocked at how low this was.
+As it turns out, <span style="color:#8B19FF">my average rating for a _Fringe_ episode was 7.6.</span> I was quite shocked at how low this was.
 
 <span style="color:red">[TO-DO: season ratings]</span>
 
-Looking at the season averages, they were 7.15 for Season 1, 7.39 for Season 2, 8.14 for Season 3, 7.5 for Season 4, and 8.04 for Season 5. My goodness. So in my head, my score of 8/10 for the show really only applied to when the show was at its peak, which are Season 3 and 5, whereas the other seasons fell significant short of it. That is, about half of _Fringe_ falls closer to my "I like it" category rather than "I love it". This provides ammunition for my hypothesis that we always rate the TV shows we love higher than we should, because we only ever think about the best parts and brush past the mediocre parts.
+Looking at my season averages, they were <span style="color:#8B19FF">7.15 for Season 1, 7.39 for Season 2, 8.14 for Season 3, 7.5 for Season 4, and 8.04 for Season 5.</span> My goodness. So in my head, my score of 8/10 for the show really only applied to when the show was at its peak (Seasons 3 and 5), whereas the other seasons fell significant short of it. This provides ammunition for my hypothesis that we always rate the shows we love higher than we should, because we only ever think about the best parts and brush past the mediocre bits.
 
-In comparison, the IMDb audience average per episode is 8.22. IMDb's season averages are 8.02, 8.20, 8.30, 8.21 and 8.45. These scores are inflated compared to mine. This could be due to different interpretations of the rating system - maybe IMDb's 8 is my 7.5. Is my colour red your colour red? Who knows. But one thing that I suspect inflates the IMDb score over time is survivor bias. Viewers who didn't enjoy the show dropped out early, whereas viewers who immediately liked the show stuck around until the end. This is easy to prove: the first episode had 5,698 reviewers on IMDb, whereas the last episode only had 4,166 reviewers. That's a nearly 27% drop off rate for viewers. <span style="color:lightgrey">(That is, if we assume that IMDb reviewers are reliable in reviewing everything they watch and that their viewing habits are representative of the general audience.)</span>
+In comparison, the <span style="color:#8B19FF">IMDb audience average per episode is 8.22. IMDb's season averages are 8.02, 8.20, 8.30, 8.21 and 8.45. </span> These scores are inflated compared to mine, maybe due to different interpretations of the rating system. Maybe IMDb's 8 is my 7.5? Is my colour red your colour red? Who knows. But one thing that I suspect inflates the IMDb score over time is <span style="color:#8B19FF">survivorship bias.</span> Viewers who didn't enjoy the show dropped out early, whereas viewers who immediately liked the show stuck around until the end. This is easy to prove: the first episode had 5,698 reviewers on IMDb, whereas the last episode only had 4,166 reviewers. That's a nearly <span style="color:#8B19FF">27% drop off rate</span> for viewers. <span style="color:lightgrey">(That is, if we assume that IMDb reviewers are reliable in reviewing everything they watch and that their viewing habits are representative of the general audience.)</span>
 
-So is it really the case that Season 5 is significantly better than Season 3? Well, we can answer that later.
+Nevertheless, it seems that <span style="color:#8B19FF">the IMDb audience prefers Season 5 to over any other season by a significant margin.</span> Does that lend credance to my hypothesis that _Fringe_'s conservatism was always holding it back, and that when it went full blown left-wing terrorism that it unleashed its true potential? It sounds like a stretch when I put it like that, but I do think there's something to it. I postulate that <span style="color:#8B19FF">audiences respond well to stories about the liberation, sacrifice, and fighting imperialism from the perspective of the oppressed underdogs.</span> It's why people still tune into stories about World War 2 over 80 laters year. It's why people love _Star Wars_. _Fringe_ already has a strong cast of characters, ideas and lore, so when it's put into an anti-imperialism context, it's no surprise that it takes the show to new heights for many viewers.
 
-Nevertheless, the IMDb prefers Season 5 to over any other season by a pretty significant margin. Does that lend credance to my hypothesis that _Fringe_'s conservatism was always holding it back, and that when it went full blown left-wing terrorism that it unleashed its true potential? It sounds like a stretch when I put it like that, but I do think there's something to it. I postulate that audiences respond well to stories about the liberation, sacrifice, and fighting imperialism from the perspective of the oppressed underdogs. It's why people still tune into stories about World War 2 over 80 laters year. It's why people love _Star Wars_. _Fringe_ already has a strong cast of characters, ideas and lore, so when it's put into the anti-imperialism context, it's no surprise that it takes the show to new heights for many viewers.
+Conversely, a question to ask is if I believed in my hypothesis about the Future Arc and politics of _Fringe_, why is Season 3 still slightly higher (+0.1) on average? A fair challenge, but it really boils down to the fact that <span style="color:#8B19FF">Season 3 had more "greatest-of-all-time" episodes, whereas the baseline quality of Season 5 was higher due to the inverted setting.</span> <span style="color:lightgrey">Specifically, the lowest rating I gave for episodes in the Future Arc was 7.5, whereas Season 3 had six episodes (27%) that were 7s. So if it wasn't for the four episodes that I rated 9.5 or higher, Season 5 would've edged out for sure.</span>
 
-Conversely, a question to ask is if I believed in my hypothesis about the Future Arc and politics of _Fringe_, why is Season 3 still slightly higher (+0.1) on average? A fair challenge, but it really boils down to the fact that Season 3 had more greatest-of-all-time episodes, whereas the baseline quality of Season 5 was higher due to the inverted setting. Specifically, the lowest rating I gave for episodes in the Future Arc was 7.5, whereas Season 3 had six episodes (27%) that were 7s. So if it wasn't for the four episodes that I rated 9.5 or higher, Season 5 would've edged out for sure.
-
-Taking a step back, I wonder how strongly do my episode ratings correlate with IMDb's ratings. That is, do they consistently move in the same direction? The correlation coefficient between the two ratings is 0.60. This means that they're definitely correlated: on average when my rating for an episode is higher or lower, so is the IMDb audience rating. However, the two rating systems are far from being perfectly correlated.
+Taking a step back, I wonder: do my ratings they consistently move in the same direction as IMDb ratings? If I think an episode is better than another, does the IMDb audience tend to agree? <span style="color:#8B19FF">The correlation coefficient between the two ratings is 0.60.</span> This means that they're definitely correlated: on average when my rating for an episode is higher or lower, so is the IMDb audience rating. However, the two rating systems are far from being perfectly correlated, which indicates that <span style="color:#8B19FF">my tastes diverge from that of the general audience.</span>
 
 <span style="color:red">[TO-DO: episode ratings]</span>
 
-Moreover, it looks like there's a wider spread in the distribution of my ratings compared to IMDb's.
+Two things immediately jump out. Firstly notice how the Season 2 Episode 16 'Peter' marks a turning point for the show, where <span style="color:#8B19FF">the average ratings both for the IMDb audience and myself jumps drastically from that episode onwards.</span> That's another reason why it makes sense to partition the show with the Beginning Arc and the Golden Arc, with 'Peter' as the separation point.
+
+Secondly, it looks like <span style="color:#8B19FF">my ratings have a wider spread</span> than IMDb's.
 
 <span style="color:red">[TO-DO: ratings distribution]</span>
 
@@ -450,7 +458,7 @@ Another interesting question is how much variance there is in distribution of sc
 
 <span style="color:red">[TO-DO: standard deviation by season]</span>
 
-Ignoring the fact that my ratings have a higher variance baseline, we see that both myself and the general audience agree that Season 2 is the most inconsistent in terms of episode quality. It has the highest highs and lowest lows, so this doesn't surprise me. But that's where our agreement stops According to my ratings, Season 5 is by _far_ the most consistent season. But the IMDb audience thinks Season 3 is the most consistent. Meanwhile, I think Season 3 is the second most _inconsistent_. This sharp disagreement in season consistency is very interesting. It hints that there are major disagreements between my preferences and that of the general audience.
+Ignoring the fact that my ratings have a higher variance baseline, we see that both myself and the general audience agree that <span style="color:#8B19FF">Season 2 is the most inconsistent in terms of episode quality.</span> It has the highest highs and lowest lows, so this doesn't surprise me. And again, it lends credence to thinking about the show in arcs rather than seasons. But that's where our agreement stops According to my ratings, Season 5 is by _far_ the most consistent season. But the IMDb audience thinks Season 3 is the most consistent. Meanwhile, I think Season 3 is the second most _inconsistent_. This sharp disagreement in season consistency again hints that there are major disagreements between my preferences and that of the general audience.
 
 
 ### How skipping episodes improves the show
@@ -461,34 +469,34 @@ Since the episodes skipped are all in Seasons 1 and 2, their impact is isolated 
 
 |  | My rating | IMDb rating |
 | --- | --- | --- |
-| Season 1 | Avg: 7.35, Std: 0.64 | Avg: 8.08, Std: 0.44 |
-| Season 2 | Avg: 7.97, Std: 1.07 | Avg: 8.49, Std: 0.57 |
-| Show average | Avg: 7.79, Std: 0.91 | Avg: 8.29, Std: 0.45 |
+| __Season 1__ | Avg: 7.35, Std: 0.64 | Avg: 8.08, Std: 0.44 |
+| __Season 2__ | Avg: 7.97, Std: 1.07 | Avg: 8.49, Std: 0.57 |
+| __Show average__ | Avg: 7.79, Std: 0.91 | Avg: 8.29, Std: 0.45 |
 
 <span style="color:lightgrey">Std is standard deviation, a measure of variance/spread of the data. Lower means more consistent.</span>
 
-We see that by applying the main skip list, Season 2 becomes significantly better and more consistent. For me, it makes Season 2 almost as goood as Season 5. For the general audience, it makes it the best season of _Fringe_.
+We see that by applying the main skip list, <span style="color:#8B19FF">Season 2 becomes significantly better and more consistent.</span> For me, it makes Season 2 almost as good as Season 5. For the general audience, it makes it the best season of _Fringe_.
 
 If the additional 7 episodes from the second list are skipped:
 
 |  | My rating | IMDb rating |
 | --- | --- | --- |
-| Season 1 | Avg: 7.58, Std: 0.51 | Avg: 8.23, Std: 0.39 |
-| Season 2 | Avg: 8.27, Std: 0.95 | Avg: 8.65, Std: 0.49 |
-| Show average | Avg: 7.89, Std: 0.88 | Avg: 8.34, Std: 0.42 |
+| __Season 1__ | Avg: 7.58, Std: 0.51 | Avg: 8.23, Std: 0.39 |
+| __Season 2__ | Avg: 8.27, Std: 0.95 | Avg: 8.65, Std: 0.49 |
+| __Show average__ | Avg: 7.89, Std: 0.88 | Avg: 8.34, Std: 0.42 |
 
-For me, Season 1 now becomes better than Season 4, and Season 2 now becomes the best season of _Fringe_. The show average is at 7.9, which is much closer to the 8 in my mind from before this analysis. This is the true impact of the skip list: it provides an experience of the show to new viewers that much more closely resembles the _Fringe_ I hold so highly in my head. It significantly increases the average quality and consistency of the show, which in turn maximises the chances of converting new viewers into fans.
+For me, Season 1 now becomes better than Season 4, and Season 2 now becomes the best season of _Fringe_. The show average is at 7.9, which is much closer to the 8 in my mind from before this analysis. This is the true impact of the skip list: <span style="color:#8B19FF">it provides an experience of the show to new viewers that much more closely resembles the _Fringe_ I hold so highly in my head.</span> It significantly increases the average quality and consistency of the show, which in turn <span style="color:#8B19FF">maximises the chances of converting new viewers into fans.</span>
 
 
 ### Regression analysis methodology
 
 We now want to understand how the different aspects of _Fringe_ episodes impact our episode ratings. Before we get into it, it's worth going over the methodology we're using since we'll be reusing it over and over.
 
-Regression analysis is a class of statistical methods for understanding how a set of variables move with a target variable. Or in other words, estimating the relationship between variables. In our case, since we want to understand (for example) how whether an episode is case-of-the-week is associated with a change in the episode's ratings. I'm gonna say it: I prefer episodes that aren't case-of-the-week, so I might expect something like "an episode being case-of-the-week is associated with a 0.5 decrease in my ratings, on average". The goal is to estimate that effect, which I'm guessing off the top of my head is a 0.5 decrease but it could be anything (even an increase). This can be done by:
-1. Designing a regression model. This means deciding which variables (e.g. whether an episode is case-of-the-week, whether an episode takes place in Universe B) are going to be part of the model.
-2. Estimating the model's parameters based on the dataset. This means doing the maths to fit the regression model on the data, which gives us the model parameters that  represent the effects associated with those variables (e.g. case-of-the-week is associated with a decrease in my rating by 0.5, Universe B is associated with an increase in my rating by 0.5).
+Regression analysis is a class of statistical methods for understanding how a set of variables move with a target variable. Or in other words, <span style="color:#8B19FF">estimating the relationship between variables.</span> In our case, we want to understand (for example) how whether an episode is case-of-the-week is associated with a change in the episode's ratings. I'm gonna say it: I prefer episodes that aren't case-of-the-week, so I might expect something like <span style="color:#8B19FF">"an episode being case-of-the-week is associated with a 0.5 decrease in my ratings, on average"</span>. The goal is to estimate that effect, which I'm guessing off the top of my head is a 0.5 decrease but it could be anything (even an increase). This can be done by:
+1. __Designing a regression model.__ This means deciding which variables (e.g. whether an episode is case-of-the-week, whether an episode takes place in Universe B) are going to be part of the model.
+2. __Estimating the model's parameters based on the dataset.__ This means doing the maths to fit the regression model on the data, which gives us the model parameters (actual numbers) that represent the effects associated with those variables.
 
-Not every variable we include in the model will have statistical evidence of having any effect based on the data. For example, maybe I include a variable in my regression model for whether the episode features John Scott. Based on the data, the effect associated with John Scott's appearance is very small relative to than the statistical uncertainty associated with the estimate ("standard error"). When this happens, we say that there's no evidence of that variable's effect. And this makes sense: maybe it really doesn't make a difference to my enjoyment of an episode whether John Scott appears in it or not. If that's the case, then we want the regression analysis to reflect this by suggesting that there's no statistically significant effect.
+<span style="color:#8B19FF">Not every variable we include in the model will have statistical evidence of having any effect based on the data.</span> For example, maybe I include a variable in my regression model for whether the episode features John Scott. Based on the data, the effect associated with John Scott's appearance is very small relative to than the statistical uncertainty associated with the estimate ("standard error"). When this happens, we say that there's no evidence of that variable's effect. And this makes sense: maybe it really doesn't make a difference to my enjoyment of an episode whether John Scott appears in it or not. If that's the case, then we want the regression analysis to reflect this by suggesting that there's no statistically significant effect.
 
 <details markdown="1">
 <summary>Additional details if you're interested.</summary>
@@ -501,12 +509,12 @@ One last point. Heteroscedasticity. This is a statistical issue in which the "re
 </details>
 <br>
 
-The way that we'll be conducting the regression analysis will be split into two parts. The first is where we intentionally choose a set of variables that represent a specific lens in which we can view the show. These are:
+The way that we'll be conducting the regression analysis will be split into two parts. The first is where we intentionally choose a set of variables that <span style="color:#8B19FF">represent a specific lens through which we try to explain our ratings.</span> These are:
 - __Episode attributes.__ Qualitative aspects of an episode, such as whether an episode is case-of-the-week or not.
 - __Character appearances.__ Trying to understand if audiences like/dislike episodes with particular characters.
-- __Director and writers.__ Trying to understand whether audiences like/dislike a particular writer or director.
+- __Director and writers.__ Trying to understand whether audiences like/dislike particular writers or directors.
 
-The second part to the regression analysis is putting variables from all three of the above sets together into one model, to try and produce the model that best explains our ratings. You can think of this as our best attempt at understanding mine and IMDb audience's preferences for _Fringe_ episodes, whereas the above is for trying to understand our preferences from very specific angles.
+The second part to the regression analysis is putting variables from all three of the above sets together into one model, to try and produce the model that <span style="color:#8B19FF">best explains</span> our ratings. You can think of this as our best attempt at understanding mine and IMDb audience's preferences for _Fringe_ episodes, whereas the above is for trying to understand our preferences from very specific angles.
 
 ### Episode attributes analysis
 
@@ -517,26 +525,26 @@ We begin by looking at episode attributes. In my dataset, these are:
 - `out_of_timeline_episode`. True if the episode is a surprising time jump from the previous. So 'Peter', 'Subject 13', 'The Day We Died' and 'Letters of Transit'.
 - `olivia_peter_relationship_focus`. True if an episode has a significant focus on or development for Olivia and Peter's relationship.
 - `walter_peter_relationship_focus`. Same but for Walter and Peter's relationship.
-- `observer_focus`. True if the episode prominently features Observers. Brief appearances don't count, such as in 'Over There: Part 1' when September walks past Olivia and drops her a note.
-- `major_character_death_event`. True if the episode features the death of a recurring character which we didn't know about prior and they stay dead by the end of the episode. A lot of qualifiers I know, but it's to disqualify stuff like 'Peter' in which the Peter who died isn't a recurring character in the show, and 'Brave New World: Part 2' in which Olivia gets shot in the head but comes back to life minutes later.
-- `has_sympathetic_antagonist`. True if the antagonist for the episode is someone who's portrayed sympathetically. This roughly means that they're depicted as having sympathetic motivations, a tragic character, a victim of circumstance and/or their horrific actions are seen as out of their control or something they didn't have a choice over, or even can be argued as ethical.
-- `has_monster`. True if the episode significantly features a monster. I'm counting that fungus in 'Alone in the World' as one. I'm not counting the parasites in 'Snakehead', because they're just freaky infections.
+- `observer_focus`. True if the episode prominently features Observers. <span style="color:lightgrey">Brief appearances don't count, such as in 'Over There: Part 1' when September walks past Olivia and drops her a note.</span>
+- `major_character_death_event`. True if the episode features the death of a recurring character which we didn't know about prior and they stay dead by the end of the episode. <span style="color:lightgrey">A lot of qualifiers I know, but it's to disqualify stuff like 'Peter' in which the Peter who died isn't a recurring character in the show, and 'Brave New World: Part 2' in which Olivia gets shot in the head but comes back to life minutes later.</span>
+- `has_sympathetic_antagonist`. True if the antagonist for the episode is someone who's portrayed sympathetically by the show. This roughly means that they're depicted as having sympathetic motivations, a tragic character, a victim of circumstance and/or their horrific actions are seen as out of their control or something they didn't have a choice over, or even can be argued as ethical.
+- `has_monster`. True if the episode significantly features a monster. I'm counting that fungus in 'Alone in the World' as one. <span style="color:lightgrey">I'm not counting the parasites in 'Snakehead', because they're just freaky infections.</span>
 
-Aside from these, the only other variable I'm including in the regression analysis is episode number. It acts as a control variable in case the survivorship bias in inflating the scores of later episodes is significant.
+Aside from these, the only other variable I'm including in the regression analysis is episode number. It acts as a <span style="color:#8B19FF">control variable</span> in case the survivorship bias in inflating the scores of later episodes is significant.
 
-By running this regression model, we're trying to understand how ratings can be explained from the _perspective_ of episode attributes. <span style="color:lightgrey">A regression model is just a perspective based on the variables it includes after all.</span>
+By running this regression model, we're trying to understand <span style="color:#8B19FF">how ratings can be explained from the _perspective_ of episode attributes.</span> <span style="color:lightgrey">A regression model is just a perspective based on the variables it includes after all.</span>
 
 __My ratings as explained by episode attributes:__
 - For a very "normal" _Fringe_ episode that's case-of-the-week with nothing special (all other variables set to false), my average rating for such an episode is 6.8. Think of this as my baseline rating. <span style="color:lightgrey">An example of such an episode is 'What Lies Below', which I rated 7.</span>
-- I __love__ Universe B episodes! Such episodes are associated with me rating them +1.01 higher on average. This matches what I'd have expected, as some of my favourite Golden Arc episodes are Universe B episodes.
-- I __love__ out-of-timeline episodes! The effect on my rating is +0.90 on average. There are only four of these episodes, and three of them are certified bangers, so this checks out.
-- I __love__ episodes with an Observer focus! +0.60 on average. Also doesn't surprise me.
-- I prefer sympathetic antagonists. +0.35. I'm a huge proponent of humanising antagonists in stories, so this is expected. I'd have expected this to be higher, but then again I'm reminded that _Fringe_ doesn't always do this well. <span style="color:lightgrey">E.g. 'Wallflower'.</span>
-- I prefer episodes with a focus on Walter and Peter's relationship. +0.31. As expected, although the evidence for this is much milder than I'd have expected. I think the reason for this is due to subpar Season 1 episodes in which their relationship advances.
-- I prefer episodes with a focus on Olivia and Peter's relationship. +0.29. Yup. I'm a romantic.
-- I don't prefer case-of-the-week episodes. -0.39. Very unsurprising. Despite some amazing case-of-the-week episodes, a lot of them are mediocre and far less exciting than focusing on the wider story.
+- I <span style="color:limegreen">__love__</span> Universe B episodes! Such episodes are associated with me rating them __+1.01__ higher on average. This matches what I'd have expected, as some of my favourite Golden Arc episodes are Universe B episodes.
+- I <span style="color:limegreen">__love__</span> out-of-timeline episodes! The effect on my rating is __+0.90__ on average. There are only four of these episodes, and three of them are certified bangers, so this checks out.
+- I <span style="color:limegreen">__love__</span> episodes with an Observer focus! __+0.60__ on average. Also doesn't surprise me.
+- I <span style="color:forestgreen">prefer</span> sympathetic antagonists. __+0.35__. I'm a huge proponent of humanising antagonists in stories, so this is expected. I'd have expected this to be higher, but then again I'm reminded that _Fringe_ doesn't always do this well. <span style="color:lightgrey">E.g. 'Wallflower'.</span>
+- I <span style="color:forestgreen">prefer</span> episodes with a focus on Walter and Peter's relationship. __+0.31__. As expected, although the evidence for this is much milder than I'd have expected. I think the reason for this is due to subpar Season 1 episodes in which their relationship advances.
+- I <span style="color:forestgreen">prefer</span> episodes with a focus on Olivia and Peter's relationship. __+0.29__. Yup. I'm a romantic.
+- I <span style="color:orangered">don't prefer</span> case-of-the-week episodes. __-0.39__. Very unsurprising. Despite some amazing case-of-the-week episodes, a lot of them are mediocre and far less exciting than focusing on the wider story.
 - The remaining variables aren't significant; there's no statistical evidence suggesting that they have any effect on my ratings. This is largely expected
-- As a whole, these episode attributes explain 35% of my ratings (i.e. how they move from episode to episode). This means there's a lot to episodes that can't be explained by episode attributes alone, which makes sense.
+- As a whole, <span style="color:#8B19FF">these episode attributes explain 35% of my ratings</span> (i.e. how they move from episode to episode). This means there's a lot to my ratings that can't be explained by episode attributes alone, which makes sense.
 
 <span style="color:lightgrey">If interested, you can check out the specific regression results below, but I've already summarise the interesting bits above. You're not missing anything by skipping it.</span>
 
@@ -567,21 +575,21 @@ The R<sup>2</sup> is the proportion of variance in the ratings that are explaine
 </details>
 <br>
 
-Overall, the regression results affirm what I already knew deep down. The only thing that surprised me was that the model didn't find sufficient evidence that I don't like monsters in my _Fringe_. I suspect this may be due to the fact that the model realised that monster episodes can be largely captured by the other variables in the model. <span style="color:lightgrey">Specifically, case-of-the-week episodes that don't involve Universe B and largely don't have sympathetic antagonists.</span> Here we see the primary limitation of our analysis: there are only a limited number of _Fringe_ episodes and certain episode attributes cluster with others, which can be inconvenient for understanding the effect of the rarer episode attributes. We can only work with what we have.
+Overall, <span style="color:#8B19FF">the regression results affirm what I already knew deep down.</span> The only thing that surprised me was that the model didn't find sufficient evidence that I don't like monsters in my _Fringe_. I suspect this may be due to the fact that the model realised that monster episodes can be largely captured by the other variables in the model. <span style="color:lightgrey">Specifically, case-of-the-week episodes that don't involve Universe B and largely don't have sympathetic antagonists.</span> Here we see the primary limitation of our analysis: there are only a limited number of _Fringe_ episodes and certain episode attributes cluster with others, which can be inconvenient for understanding the effect of the rarer episode attributes. But alas, we must play the hand we've been dealt.
 
-From the analysis on my ratings, I'm very happy with the reliability of the analysis. It's putting numbers in the direction of what I already know to be true regarding my tastes. This gives us confidence in our methodology. And as such, we can now proceed with trying to understand the tastes of the general audience by running the same procedure on the IMDb ratings.
+From the analysis on my ratings, I'm pretty happy with the reliability of the analysis. It's putting numbers in the direction of what I already know to be true regarding my tastes. This gives us confidence in our methodology. And as such, we can now proceed with trying to understand the tastes of the general audience by running the same procedure on the IMDb ratings.
 
 __IMDb audience ratings as explained by episode attributes:__
 - The IMDb audience baseline score for a "normal" case-of-the-week episode is 7.9. That's higher than mine by a whole point.
-- The IMDb audience __loves__ out-of-timeline episodes! +0.58.
-- The IMDb audience prefers Universes B episodes. +0.25.
-- The IMDb audience prefers episodes a focus on Observers. +0.23.
-- The IMDb audience prefers episodes where a major character dies. +0.21.
-- The IMDb audience prefers episodes with a focus on Walter and Peter's relationship. +0.20.
-- The IMDb audience doesn't prefer episodes with monsters. -0.25.
-- The IMDb audience doesn't prefer case-of-the-week episodes. -0.27.
+- The IMDb audience <span style="color:limegreen">__loves__</span> out-of-timeline episodes! __+0.58__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> Universes B episodes. __+0.25__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> episodes a focus on Observers. __+0.23__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> episodes where a major character dies. __+0.21__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> episodes with a focus on Walter and Peter's relationship. __+0.20__.
+- The IMDb audience <span style="color:orangered">doesn't prefer</span> episodes with monsters. __-0.25__.
+- The IMDb audience <span style="color:orangered">doesn't prefer</span> case-of-the-week episodes. __-0.27__.
 - The remaining variables lack any evidence of significant effect on IMDb ratings.
-- As a whole, episode attributes explain 48% of IMDb audience ratings.
+- As a whole, <span style="color:#8B19FF">episode attributes explain 48% of IMDb audience ratings.</span>
 
 <details markdown="1">
 <summary><span style="color:lightgrey">Regression results table</span></summary>
@@ -606,24 +614,24 @@ R<sup>2</sup> = 0.476885
 <br>
 
 The IMDb audience and I both agree on our love for out-of-timeline episodes, Universe B episodes, Observers, and Walter and Peter's relationship. We also don't prefer case-of-the-week stuff. But we disagree on the following:
-- I prefer sympathetic antagonists, but the IMDb audience doesn't care. Based on the stats, I like empathy and moral ambiguity more than the general audience.
-- I prefer episodes that focus on Olivia and Peter's relationship, whereas the IMDb audience is indifferent. This actually really surprised me! I guess I like romance more than the average _Fringe_ audience, who can go without it.
+- I prefer sympathetic antagonists, but the IMDb audience doesn't care. Based on the stats, <span style="color:#8B19FF">I like empathy and moral ambiguity more than the general audience.</span>
+- I prefer episodes that focus on Olivia and Peter's relationship, whereas the IMDb audience is indifferent. This actually really surprised me! I guess <span style="color:#8B19FF">I like romance more than the average _Fringe_ audience</span>, who can go without it.
 
-Moreover, episodes attributes explain way more of the general audience's ratings (48%) than mine (35%). This means the general audience cares more about episode attributes than I do. Wow.
+Moreover, episodes attributes explain way more of the general audience's ratings (48%) than mine (35%). This means <span style="color:#8B19FF">the general audience cares more about episode attributes than I do.</span>
 
 
 ### Character appearances analysis
 
-Let's now move onto the character appearances analysis. The way we do this is by creating a variable per character, which is set to true for an episode if they appeared in it significantly. <span style="color:lightgrey">September's cameos don't count.</span>
+Let's now move onto character appearances. The way we do this is by creating a variable per character, which is set to true for an episode if they appeared in it significantly. <span style="color:lightgrey">September's cameos don't count.</span>
 
 It doesn't make much sense to include the core _Fringe_ team since they appear in nearly every episode. I also didn't include Francis because he only appears in Season 1, so including him in the model would turn him into a proxy for Season 1 ratings.
 
 <span style="color:red">[TO-DO: Bar chart of character appearances]</span>
 
-In our regression model for character appearances, we also need to control for the most influential episode attributes, otherwise their effects will be confounded the character appearances.
+In our regression model for character appearances, we also <span style="color:#8B19FF">need to control for the most influential episode attributes</span>, otherwise the effects of the character appearances will likely be confounded.
 
 __My ratings as explained by character appearances:__
-- I __love__ episodes with Newton! + 0.80. Honestly, I generally forget about Newton by the time I finish my rewatches, especially compared to Jones, so this is very surprising to me. Looking at my spreadsheet, there's really no other way to put it. The episodes he's in are consistently great and there aren't any other variable that can consistently explain those scores. I guess his presence really does turns the heat up.
+- I <span style="color:limegreen">__love__</span> episodes with Newton! __+0.80__. Honestly, I generally forget about Newton by the time I finish my rewatches, especially compared to Jones, so this is very surprising to me. But looking at my spreadsheet, there's really no other way to put it. The episodes he's in are consistently great and there aren't any other variable that can consistently explain those scores. I guess his presence really does turns the heat up.
 
 <details markdown="1">
 <summary><span style="color:lightgrey">Regression results table</span></summary>
@@ -646,13 +654,13 @@ R<sup>2</sup> = 0.356299
 </details>
 <br>
 
-That's it. Newton's literally the only character who has any consistent impact on my ratings. Compared to the episode attributes model, the proportion of my ratings explained only went up by 0.4 percentage points. So overall, my ratings aren't really impacted by character appearances.
+That's it. Newton's literally the only character who has any consistent impact on my ratings. Compared to the episode attributes model, the proportion of my ratings explained only went up by 0.4 percentage points. So overall, <span style="color:#8B19FF">my ratings aren't really impacted by character appearances.</span>
 
 
 __IMDb ratings as explained by character appearances:__
-- The IMDb audience prefers William Bell. +0.36.
-- The IMDb audience prefers Walternate. +0.33.
-- The IMDb audience prefers September. +0.31.
+- The IMDb audience <span style="color:forestgreen">prefers</span> William Bell. __+0.36__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> Walternate. __+0.33__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> September. __+0.31__.
 
 <details markdown="1">
 <summary><span style="color:lightgrey">Regression results table</span></summary>
@@ -676,33 +684,33 @@ R<sup>2</sup> = 0.494111
 </details>
 <br>
 
-The closest that the IMDb audience ever got to their wish of seeing the trifecta of Walternate, Bell and September all in one episode is Season 2 Episode 22 'Over There: Part 1'. Although September was only in it for 2 seconds.
+The closest that the IMDb audience ever got to their wish of seeing the trifecta of Walternate, Bell and September all in one episode is 'Over There: Part 1'. Although September was only in it for 2 seconds.
 
-Compared to the episode attributes model, the proportion of IMDb ratings explained went up by 1.7 percentage points. So character appearances also don't matter much for IMDb ratings, although slightly more so than my ratings.
+Compared to the episode attributes model, the proportion of IMDb ratings explained went up by 1.7 percentage points. So <span style="color:#8B19FF">character appearances also don't matter much for IMDb ratings</span>, although slightly more so than my ratings.
 
 
 ### Writers and directors analysis
 
-Next, we want to understand how the choice of writers and directors impact episode ratings. A typical episode of _Fringe_ has one director and multiple writers. Across its entire run, there are many writers and directors, some with many episode credits and many with few. We exclude all writers and directors who have less than 4 episode credits under their belt.
+Next, we want to understand how the choice of writers and directors impact episode ratings. A typical episode of _Fringe_ has one director and multiple writers. Across its entire run, there are many writers and directors, some with many episode credits and many with few. For the sake of a meaningful analysis, <span style="color:#8B19FF">we exclude all writers and directors who have less than four episode credits under their belt.</span>
 
 <span style="color:red">[TO-DO: Bar charts for writers and directors]</span>
 
 For the regression model based on writers and directors, we simply pool all writers and directors into the model (and do backwards elimination as usual). The only control variable we keep is episode number to factor in survivorship bias. <span style="color:lightgrey">Also, there are a few duos who always collaborate on the same episodes. These are the writing duos Ashley Edward Miller & Zack Stentz, and Glen Whitman & Robert Chiapetta. In order for the regression to work, we need to drop one of each duo, but we interpret the effect of the remaining writer as the effect of the duo together.</span>
 
 __My ratings as explained by writers and directors:__
-- Monica Owusu-Breen is my favourite writer! Episodes where she's a writer on has a whooping +1.62 higher rating on average. Wow!
-- The duo Ashley Edward Miller & Zack Stentz gets second place at +1.34!
-- J. H. Wyman gets third place at +0.80! He was also a showrunner for Seasons 2 to 5.
-- Jeff Pinker gets fourth place at +0.62! He was also a showrunner for Seasons 1 to 4.
-- Josh Singer gets fifth place at +0.58!
-- J. R. Orci gets sixth place at +0.54! He was also a co-creator.
+- <span style="color:#8B19FF">__Monica Owusu-Breen__ is my favourite writer!</span> Episodes where she's a writer on has a whooping __+1.62__ higher rating on average. Wow!
+- The duo __Ashley Edward Miller & Zack Stentz__ gets second place at __+1.34__!
+-__ J. H. Wyman__ gets third place at __+0.80__! He was also a showrunner for Seasons 2 to 5.
+- __Jeff Pinker__ gets fourth place at __+0.62__! He was also a showrunner for Seasons 1 to 4.
+- __Josh Singer__ gets fifth place at __+0.58__!
+- __J. R. Orci__ gets sixth place at __+0.54__! He was also a co-creator of the series.
 - I don't have any directors that I liked more than the average, but instead I have directors that I really didn't prefer.
-- Frederick E. O. Toye is my least preferred director at -0.93.
-- Joe Chappelle is a close second at -0.87.
-- Charles Breeson is third at -0.65.
-- The writers and directors model explains 39% of my ratings.
+- __Frederick E. O. Toye__ is my least preferred director at __-0.93__.
+- __Joe Chappelle__ is a close second at __-0.87__.
+- __Charles Breeson__ is third at __-0.65__.
+- <span style="color:#8B19FF">The writers and directors model explains 39% of my ratings.</span>
 
-Since this model explains my ratings more than the last couple of models, it means I care more about the writing and directing of an episode more than what's actually in it. This doesn't surprise me at all. I know that for the most part I care more about how well a story is written and presented more than what it's actually about. It's nice to finally have the stats to back that up!
+Since this model explains my ratings more than the last couple of models, it means <span style="color:#8B19FF">I care more about the writing and directing of an episode more than what's actually in it.</span> This doesn't surprise me at all. I know that for the most part I care more about how well a story is written and presented more than what it's actually about. It's nice to finally have the stats to back that up!
 
 
 <details markdown="1">
@@ -731,11 +739,11 @@ R<sup>2</sup> = 0.390360
 
 
 __IMDb ratings as explained by writers and directors:__
-- The IMDb audience's favourite writer is the duo Ashley Edward Miller & Zack Stentz at +0.67! She's actually the _only_ writer that had a significant effect on the IMDb rating.
-- The IMDb audience's favourite director is Akiva Goldsman at +0.58!
-- The IMDb audience's second favourite director is David Straiton at +0.44.
-- That's it. It seems like the IMDb audience doesn't have strong opinions about writers and directors.
-- The writers and directors model explains 29% of the IMDb ratings.
+- <span style="color:#8B19FF">The IMDb audience's favourite writer is the duo __Ashley Edward Miller & Zack Stentz__</span> at __+0.67__! They're actually the _only_ writers that had a significant effect on the IMDb rating.
+- <span style="color:#8B19FF">The IMDb audience's favourite director is __Akiva Goldsman__</span> at __+0.58__!
+- The IMDb audience's second favourite director is __David Straiton__ at __+0.44__.
+- That's it. It seems like <span style="color:#8B19FF">the IMDb audience doesn't have strong opinions about writers and directors.</span>
+- <span style="color:#8B19FF">The writers and directors model explains 29% of the IMDb ratings.</span>
 
 <details markdown="1">
 <summary><span style="color:lightgrey">Regression results table</span></summary>
@@ -757,9 +765,9 @@ R<sup>2</sup> = 0.294801
 </details>
 <br>
 
-This is a _sharp_ fall from how much the episode attributes model explained the IMDb ratings (48%). This means the general audience cares significant less about the writing and directing of an episode compared to what's actually in it. So compared to the general audience, I care significantly more about writing and directing. There you have it: according to the stats, I'm more pretentious than the average viewer.
+This is a _sharp_ fall from how much the episode attributes model explained the IMDb ratings (48%). This means <span style="color:#8B19FF">the general audience cares significant less about the writing and directing of an episode compared to what's actually in it.</span> So <span style="color:#8B19FF">compared to the general audience, I care significantly more about writing and directing.</span> There you have it: according to the stats, I'm more pretentious than the average viewer.
 
-The other interesting thing is that for the first time, in both models, the episode number became a significant variable. This can't be survivorship bias, because it's significant for me (i.e. a survivor) too. On average, after every episode, my rating goes up by +0.009, while the IMDb rating goes up by +0.005. So this means the 100th episode gets a +0.9 boost for my rating and +0.5 boost for the IMDb rating. The reason for this is because we don't have Universe B (Seasons 3 and 4) and Observer-focus (mostly in Season 5) variables in this model, so the episode number variable absorbed their impacts.
+The other interesting thing is that for the first time, in both models, the episode number became a significant variable. This can't be survivorship bias, because it's significant for me (i.e. a survivor) too. On average, after every episode, my rating goes up by +0.009, while the IMDb rating goes up by +0.005. So this means the 100th episode gets a +0.9 boost for my rating and +0.5 boost for the IMDb rating. The reason for this is because we don't have Universe B (Seasons 3 and 4) and Observer-focus (mostly in Season 5) variables in this model, so <span style="color:#8B19FF">the episode number variable absorbed their impacts.</span>
 
 One interesting question to ask is whether the writing matters more than directing? To answer this question, I ran two new regression models on each set of ratings: a writers-only model, and a directors-only model. Now, we can look at how much of the ratings are explained by each model:
 
@@ -768,29 +776,29 @@ One interesting question to ask is whether the writing matters more than directi
 | __My ratings__ | 28% | 15% |
 | __IMDb ratings__ | 22% | 11% |
 
-We see that the writers-only model explains about twice as much as the directors-only model for mine and IMDb's ratings. So we even have a quantifiable figure: the writing of a _Fringe_ episode matters about twice as much as the directing. Whether this holds up more generally beyond _Fringe_ is speculation, but my gut feeling is that in general, writing probably matters more. At the very least, it's definitely true in the case of _Fringe_.
+We see that the writers-only model explains about twice as much as the directors-only model for mine and IMDb's ratings. So we even have a quantifiable figure: <span style="color:#8B19FF">the writing of a _Fringe_ episode matters about twice as much as the directing.</span> Whether this holds up more generally beyond _Fringe_ is speculation, but my gut feeling is that in general, writing probably matters more. At the very least, it's definitely true in the case of _Fringe_.
 
 
 ### The best explanation of the ratings
 
-We've now conducted analysis on every variable I collected in my dataset. We've learnt a lot so far, but it's time to put everything together. We want a single model that explains as much of the ratings as possible. This will finally tell us what set of variables _really_ matter, with a larger set of control variables for (hopefully) more accuracy.
+We've now conducted analysis on every variable I collected in my dataset. We've learnt a lot so far, but it's time to put everything together. <span style="color:#8B19FF">We want a single model that explains as much of the ratings as possible.</span> This will finally tell us what set of variables _really_ matter, with a larger set of control variables for (hopefully) more accuracy.
 
 To do this, we include every variable that made it into all of our previous models, and let the backward elimination process prune us towards our final set of variables.
 
-__My ratings as explained by the best model:__
-- I __love__ episodes written by Monica Owusu-Breen! +1.40.
-- I __love__ episodes with Newton! +1.20.
-- I __love__ out-of-timeline episodes! + 1.13.
-- I __love__ episodes written by J. R. Orci! + 0.77.
-- I __love__ episodes taking place in Universe B! +0.69
-- I __love__ episodes with a focus on Observers! + 0.62.
-- I prefer episodes written by J. H. Wyman. +0.49.
-- I prefer episodes with sympathetic antagonists. +0.43.
-- I prefer episodes with a focus on Olivia and Peter's relationship. +0.29.
-- I don't prefer case-of-the-week episodes. -0.44.
-- I don't prefer episodes directed by Joe Chappelle. -0.46.
-- I __really dislike__ episodes directed by Frederick E. O. Toye. -0.80.
-- This model explains 57% of my ratings.
+__My ratings as explained by the <span style="color:#8B19FF">best model</span>:__
+- I <span style="color:limegreen">__love__</span> episodes written by Monica Owusu-Breen! __+1.40__.
+- I <span style="color:limegreen">__love__</span> episodes with Newton! __+1.20__.
+- I <span style="color:limegreen">__love__</span> out-of-timeline episodes! __+1.13__.
+- I <span style="color:limegreen">__love__</span> episodes written by J. R. Orci! __+0.77__.
+- I <span style="color:limegreen">__love__</span> episodes taking place in Universe B! __+0.69__.
+- I <span style="color:limegreen">__love__</span> episodes with a focus on Observers! __+0.62__.
+- I <span style="color:forestgreen">prefer</span> episodes written by J. H. Wyman. __+0.49__.
+- I <span style="color:forestgreen">prefer</span> episodes with sympathetic antagonists. __+0.43__.
+- I <span style="color:forestgreen">prefer</span> episodes with a focus on Olivia and Peter's relationship. __+0.29__.
+- I <span style="color:orangered">don't prefer</span> case-of-the-week episodes. __-0.44__.
+- I <span style="color:orangered">don't prefer</span> episodes directed by Joe Chappelle. __-0.46__.
+- I <span style="color:orangered">__really dislike__</span> episodes directed by Frederick E. O. Toye. __-0.80__.
+- <span style="color:#8B19FF">This model explains 57% of my ratings.</span>
 
 
 <details markdown="1">
@@ -821,17 +829,17 @@ R<sup>2</sup> = 0.568096
 <br>
 
 
-__IMDb ratings as explained by the best model:__
-- The IMDb audience __loves__ out-of-timeline episodes! +0.52.
-- The IMDb audience prefers episodes directed by Akiva Goldsman. +0.49.
-- The IMDb audience prefers episodes with September. +0.42.
-- The IMDb audience prefers episodes written by Ashley Edward Miller & Zack Stentz. +0.37.
-- The IMDb audience prefers episodes directed by David Straiton. +0.31.
-- The IMDb audience prefers episodes written by the duo Glen Whitman & Robert Chiapetta. +0.25.
-- The IMDb audience prefers episodes with major character death. + 0.21.
-- The IMDb audience prefers episodes with Walternate. +0.19.
-- The IMDb audience doesn't prefer case-of-the-week episodes. -0.22.
-- This model explains 61% of the IMDb ratings.
+__IMDb ratings as explained by the <span style="color:#8B19FF">best model</span>:__
+- The IMDb audience <span style="color:limegreen">__loves__</span> out-of-timeline episodes! __+0.52__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> episodes directed by Akiva Goldsman. __+0.49__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> episodes with September. __+0.42__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> episodes written by Ashley Edward Miller & Zack Stentz. __+0.37__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> episodes directed by David Straiton. __+0.31__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> episodes written by the duo Glen Whitman & Robert Chiapetta. __+0.25__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> episodes with major character death. __+0.21__.
+- The IMDb audience <span style="color:forestgreen">prefers</span> episodes with Walternate. __+0.19__.
+- The IMDb audience <span style="color:orangered">doesn't prefer</span> case-of-the-week episodes. __-0.22__.
+- <span style="color:#8B19FF">This model explains 61% of the IMDb ratings.</span>
 
 <details markdown="1">
 <summary><span style="color:lightgrey">Regression results table</span></summary>
@@ -865,24 +873,24 @@ R<sup>2</sup> = 0.609297
 
 And there we have it! Those models are the best explanations for my ratings and IMDb ratings with the variables available in the dataset I collected. These estimates should be taken as the final and most accurate estimates from this exercise, as these models are able to control for more confounders than the previous ones.
 
-Interestingly, despite my love for seeing Walter and Peter's relationship, it has now disappeared in the most explanatory model compared to the episodes attributes model. Why is that? Simply, it gets significantly absorbed by the effects of the writers, who have written about half of all episodes that have a major focus on their relationship. This makes sense; since their relationship is the core of the show, it's inseparable from good writing.
+Interestingly, despite my love for seeing Walter and Peter's relationship, it has now disappeared in the most explanatory model compared to the episodes attributes model. Why is that? Simply, it gets significantly absorbed by the effects of the writers included, who have written about half of all episodes that have a major focus on their relationship. This makes sense; <span style="color:#8B19FF">since their relationship is the core of the show, it's inseparable from good writing.</span>
 
 There are a couple of variables bordering on significance that are worth mentioning:
-- There's weak evidence (bordering on significance) that IMDb ratings go up by 0.002 after every episode. This is the best evidence of survivorship bias we have from this dataset. I believe it. If we were to correct the IMDb ratings for survivorship bias, the season average ratings would be 8.00, 8.14, 8.20, 8.07 and 8.27. We see that even after the survivorship bias correction, Season 5 still edges out on top. The series average becomes 8.12 (down from 8.22). With this correct, the two most highly rated episodes are 'Peter' and 'White Tulip' respectively (whereas it used to be 'Peter' and 'An Enemy of Fate'), which now aligns with my top 2 episodes! This affirms the idea that we've meaningfully captured survivorship bias in our model, and also suggests that it's not automatically ruling out variables that fell just outside of statistical significance.
-- The only other borderline significant variable is William Bell for the IMDb ratings. The IMDb audience seems to prefer episodes with Bell, at +0.28.
+- There's weak evidence (bordering on significance) that IMDb ratings go up by +0.002 after every episode. <span style="color:#8B19FF">This is the best evidence of survivorship bias we have from this dataset.</span> I believe it. If we were to correct the IMDb ratings for survivorship bias, the season average ratings would be 8.00, 8.14, 8.20, 8.07 and 8.27. We see that even after the survivorship bias correction, Season 5 still edges out on top. The series average becomes 8.12 (down from 8.22). With this correction, the two most highly rated episodes are 'Peter' and 'White Tulip' respectively (whereas it used to be 'Peter' and 'An Enemy of Fate'), which <span style="color:#8B19FF">now aligns with my top two episodes!</span> This affirms the idea that we've meaningfully captured survivorship bias in our model, and also demonstrates that we shouldn't always automatically rule out variables that fall just outside of statistical significance.
+- The only other borderline significant variable is William Bell for the IMDb ratings. The IMDb audience seems to <span style="color:forestgreen">prefer</span> episodes with Bell, at __+0.28__.
 
-One interesting detail is that my total set of variables is able to explain more of the IMDb ratings than my ratings. I thought that maybe this was due to the fact that my scores are in 0.5 steps whereas IMDb scores at in 0.1 steps, so I checked whether this was the case and it wasn't. <span style="color:lightgrey">I checked by rounding the IMDb scores and then seeing whether the proportion explained went down significantly. It didn't.</span> This really does mean that this dataset is better at explaining the general audience's ratings than mine. But still, even being able to explain over 50% is already way more than what I had expected coming into this analysis.
+One interesting detail is that my total set of variables is able to explain more of the IMDb ratings than my ratings. I thought that maybe this was due to the fact that my scores are in 0.5 steps whereas IMDb scores at in 0.1 steps, but I checked and this wasn't the case. <span style="color:lightgrey">I checked by rounding the IMDb scores and then seeing whether the proportion explained went down significantly. It didn't.</span> This really does mean that <span style="color:#8B19FF">this dataset is better at explaining the general audience's ratings than mine.</span> But still, even being able to explain over 50% is already way more than what I had expected coming into this analysis.
 
 
 #### The theoretically perfect _Fringe_ episode
 
 Now that we have the best breakdowns possible for how my ratings and the IMDb audience ratings work, we can imagine what the theoretically perfect _Fringe_ episode looks like for each rating system.
 
-My ideal _Fringe_ episode:
+__My ideal _Fringe_ episode:__
 - is written by Monica Owusu-Breen. Maybe in collaboration with J. R. Orci and/or J. H. Wyman.
 - has Newton.
 - is an out-of-timeline episode.
-- takes place in Universe B.
+- prominently features Universe B as a setting.
 - has a focus on Observers.
 - has a sympathetic antagonist.
 - has a focus on Olivia and Peter's relationship.
@@ -891,7 +899,7 @@ My ideal _Fringe_ episode:
 
 The closest example I can think of is Season 3 Episode 22 'The Day We Died', except imagine it's somehow set in Universe B, they make Walternate more sympathetic, September is heavily involved and Newton plays a formidable opposition. To be honest, since I rated 'The Day We Died' 9.5 already, any one of those would probably push it to a 10/10.
 
-IMDb audience's ideal _Fringe_ episode:
+__IMDb audience's ideal _Fringe_ episode:__
 - is an out-of-timeline episode.
 - is directed by Akiva Goldsman or David Straiton.
 - has September and Walternate and Bell.
@@ -904,17 +912,17 @@ Honestly, this is just Season 2 Episode 16 'Peter, except William Bell makes an 
 
 ### Learnings from this exercise
 
-What did I learn from this analysis exercise? Well, I learnt a lot about myself.
-- I'm pretentious. I care more about writing and directing than the general audience. I care about that more than the details of who or what's in story.
-- I'm a softy. Compared to others, I like romance, sympathetic wrongdoers and moral ambiguity.
+What did I learn from this analysis exercise? Well, a lot about myself.
+- I'm pretentious. <span style="color:#8B19FF">I care more about writing and directing than the general audience.</span> I care about that more than the details of who or what's in story.
+- I'm a softy. <span style="color:#8B19FF">Compared to others, I like romance, sympathetic wrongdoers and moral ambiguity.</span>
 
 And that's all backed by the maths.
 
-I've learnt a lot about _Fringe_. I never thought about think of the show in four separate arcs, until I saw the split in my ratings data. I learnt which episodes to tell new viewers to skip if I want to convert them into a fellow _Fringe_ fan. I learnt about the tastes of the general viewer.
+I've learnt a lot about _Fringe_. I never thought about the show as four separate arcs, until I saw the split in my ratings data. I learnt which episodes to tell new viewers to skip if I want to convert them into a fellow _Fringe_ fan. I learnt about the tastes of the general audience.
 
-I learnt about how a simple, classic regression methodology in statistics can be successfully applied to extract insights about a TV show. Even without using any advanced statistical machinery, the methodology was spitting truths from the data that I already knew deep down to be true. Truly, regressions are underrated. And that's another truth I've always felt deep down that got validated from this exercise.
+I learnt about how <span style="color:#8B19FF">a simple, classic regression methodology in statistics can be successfully applied to extract insights about a TV show.</span> Even without using any advanced techniques, the methodology was spitting truths from the data that I already knew deep down to be true. Regressions are underrated. And that's another truth I've always felt deep down that got validated from this exercise.
 
-I really enjoyed this exercise, and I'd recommend it to anyone. At the end of the day, it's not the results that matters. It's the exercise _itself_ that's valuable. It doesn't really matter what the exercise is, be it scoring every episode of your favourite show, doing statistics on it, or writing a long retrospective. By undertaking _an_ exercise, you're spending dedicated time _thinking_. You arrive at new thoughts. New truths. New reasons to love something. New ideas to pursue in the future.
+I really enjoyed this exercise, and I'd recommend it to anyone. At the end of the day, it's not the results that matters. <span style="color:#8B19FF">It's the exercise _itself_ that's valuable.</span> It doesn't really matter what the exercise is, be it scoring every episode of your favourite show, doing statistics on it, or writing a long retrospective. By undertaking _an_ exercise, <span style="color:#8B19FF">you're spending dedicated time _thinking_.</span> You arrive at new thoughts. New truths. New reasons to love something. New ideas to pursue in the future.
 
 <span style="color:red">[TO-DO: find a suitable Fringe quote.]</span>
 
@@ -937,4 +945,4 @@ There is a fair amount of subjective judgement I had to make with some of the ep
 
 If you see an opportunity for improvement, I fully encourage you to create your own dataset.
 
-It's fun!
+<span style="color:#8B19FF">It's fun!</span>
