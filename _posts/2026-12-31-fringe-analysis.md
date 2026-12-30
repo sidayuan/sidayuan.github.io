@@ -11,6 +11,10 @@ tags:
 published: True
 ---
 
+![Fringe posters]({{ "/assets/images/2026-12-31-fringe-analysis/fringe_posters.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 100%; border-radius: 12px;" }
+<br>
+<br>
+
 ## Why should you read this post?
 
 - You're looking for a <span style="color:#8B19FF">new TV show to watch.</span> [Let me help you.](#why-watch-fringe)
@@ -51,7 +55,17 @@ In this post:
 
 ## Intro to _Fringe_
 
-<span style="color:red">[TO-DO: image of Fringe posters]</span>
+![Fringe cast](/assets/images/2026-12-31-fringe-analysis/fringe_cast_banner.png){: style="display: block; margin-left: auto; margin-right: auto; width: 90%; border-radius: 12px;" }
+<br>
+
+<div style="text-align: center; color: grey;">
+<i>
+"This is the part of day that I look forward to most. When I know there's something bizarre out there."
+<br>
+- Walter Bishop (in 'The No-Brainer')
+</i>
+</div>
+<br>
 
 _This section is spoiler-free._
 
@@ -118,8 +132,21 @@ If you want to understand how skipping these episodes improve the show based on 
 
 If you got to the end of Season 3 using this skip list and now consider yourself a fan of the show (as you should), consider watching some of the episodes you've skipped to get more _Fringe_, or doing a full rewatch one day. [Take a look](#data) at the ratings and my comments for each of the skipped episodes to get a feel for if they're worth your time.
 
+<br>
 
 ## A retrospective on _Fringe_
+
+![Fringe Season 3 banner](/assets/images/2026-12-31-fringe-analysis/fringe_season_3_banner.png){: style="display: block; margin-left: auto; margin-right: auto; width: 80%; border-radius: 12px;" }
+<br>
+
+<div style="text-align: center; color: grey;">
+<i>
+"When you open your mind to the impossible, sometimes you find the truth."
+<br>
+- Walter Bishop (in 'Olivia. In the Lab. With the Revolver.')
+</i>
+</div>
+<br>
 
 __From this point on, you're in the spoilers territory.__
 
@@ -128,6 +155,8 @@ We'll be diving into what makes _Fringe_ great, and where its shortcomings are. 
 Let me begin by saying that _Fringe_ is not a perfect TV show. It's not even my favourite show. But to me, it's <span style="color:#8B19FF">the most important.</span>
 
 ### My history with the show
+
+<img src="/assets/images/2026-12-31-fringe-analysis/fringe_no_brainer.jpg" alt="Fringe 'The No-Brainer'" style="float: right; width: 40%; height: auto; margin: 0 0 1rem 1.5rem; border-radius: 12px;">
 
 I was 11-years-old when I turned on the TV one night in Christchurch, New Zealand. What I saw was a hand coming out of a screen, grabbing a poor victim's head, later finding out that it liquefied his brains. It took me 18 years later to recognise it for what it was. <span style="color:#8B19FF">A metaphor.</span> I was the victim. The hand was _Fringe_ reaching out from the TV, grabbing a hold of my frontal lobe for all eternity.
 
@@ -151,6 +180,8 @@ At the core of _Fringe_ are really just two themes: <span style="color:#8B19FF">
 
 ### The Peter-Walter axis
 
+<img src="/assets/images/2026-12-31-fringe-analysis/fringe_walter_peter.png" alt="Walter and Peter" style="float: right; width: 40%; height: auto; margin: 0 0 1rem 1.5rem; border-radius: 12px;">
+
 Since these themes are fundamentally coupled with the relationship between Peter and Walter, we can thus say that <span style="color:#8B19FF">their father-son relationship is the soul of the show.</span>
 
 At the beginning of Season 1, Peter loathes his father and is very short with him. He views Walter with suspicion and incompetence. Walter on the other hand seems desperate to rekindle his relationship with his son. The conflict between the characters makes for a powerful setup.
@@ -161,6 +192,8 @@ The payoff from the investment into this relationship is constant. Since the aud
 
 ### The Peter-Olivia axis
 
+<img src="/assets/images/2026-12-31-fringe-analysis/fringe_olivia_peter.png" alt="Olivia and Peter" style="float: right; width: 40%; height: auto; margin: 0 0 1rem 1.5rem; border-radius: 12px;">
+
 Olivia and Peter's relationship is another axis of the show. There was always an expectation that they'd be together from the very first episode, yet _Fringe_ takes its time with this. From episode to episode, you get friendly banter between the two. Occasionally, there'll be a shot of one of them touching the other in a platonic way. But <span style="color:#8B19FF">it took 35 episodes</span> for their relationship to finally move to something beyond just colleagues. That's one hell of a slowburn.
 
 While not as hard-hitting as the father-son relationship, the romance is still a draw for the show. I'll admit that every time I rewatch the show, seeing their interactions as colleagues and beyond is always something I look forward to. Olivia's stoicism and independence means even the smallest reciprocation of affection before start of their relationship is tantalising.
@@ -169,9 +202,13 @@ While not as hard-hitting as the father-son relationship, the romance is still a
 
 ### Breadcrumbs and red herrings
 
+<img src="/assets/images/2026-12-31-fringe-analysis/fringe_background_observer.png" alt="A hidden Observer" style="float: right; width: 40%; height: auto; margin: 0 0 1rem 1.5rem; border-radius: 12px;">
+
 ... are what audiences are first met with when they're introduced to the show.
 
-A defining characteristic of Seasons 1 and 2 is that _Fringe_ cleverly puts breadcrumbs and foreshadowing that hints at where the show is going. It does so without giving away too much of it to spoil the twists and turns, but provides just enough for the audience to believe that it's going somewhere interesting. Examples like Peter being touchy when his mother is mentioned, Walter saying "I don't want to lose him again", and when the LSD-fuelled psychic who can identify people from the other side briefly hesitate when talking to Peter. It's an effective remedy to <span style="color:#8B19FF">give audiences a reason to stay</span> through the procedural, case-of-the-week episodes which make up the majority of the first two seasons.
+A defining characteristic of Seasons 1 and 2 is that _Fringe_ cleverly puts breadcrumbs and foreshadowing that hints at where the show is going. It does so without giving away too much of it to spoil the twists and turns, but provides just enough for the audience to believe that it's going somewhere interesting.
+
+Examples such as Peter being touchy when his mother is mentioned, Walter saying "I don't want to lose him again", and when the LSD-fuelled psychic who can identify people from the other side briefly hesitate when talking to Peter. It's an effective remedy to <span style="color:#8B19FF">give audiences a reason to stay</span> through the procedural, case-of-the-week episodes which make up the majority of the first two seasons.
 
 Where it doesn't work so well is when details are called to attention as an obvious marker for a setup, but the payoff never happens. For example, as the end of the 'The Same Old Story', the eipsode ends with a dramatic and ominous reveal that the antagonist is a clone. But this is never brought up again. Egregiously, this happens again one season later with 'Of Human Action'. And what about Olivia's stepdad sending her creepy birthday cards? Or Olivia saying she knows the face of the man who's going to kill her? These red herrings are a detraction from the show, especially on a rewatch, as they demonstrate <span style="color:#8B19FF">a lack of intentionality</span>. That is, we see the seams in how the show was produced.
 
@@ -194,6 +231,8 @@ For a similar reason, it's not a payoff at all if a callback happens way <span s
 
 ### The Golden Arc
 
+<img src="/assets/images/2026-12-31-fringe-analysis/fringe_peter_episode.png" alt="Season 2 Episode 16 'Peter'" style="float: right; width: 40%; height: auto; margin: 0 0 1rem 1.5rem; border-radius: 12px;">
+
 The moment Peter's origin story is revealed, we get a face as well as a motivation to the antagonist. <span style="color:#8B19FF">This humanises the enemy, and makes the situation more emotionally, morally and situationally nuanced.</span> It's not your run-of-the-mill bad guy. It's not even a paramilitary wannabes. It's a real clandestine war between two equally capable worlds. I've never seen anything like it. It's an incredible spy thriller, and this new dimension to the show is used to tell unique and compelling stories. For example, think about the episode 'Olivia', in which they're gaslighting her that she's Fauxlivia, and by the end of the episode, she tragically believes it. And then in the episode 'The Plateau', the only reason the resolution worked out in her favour is because she's not actually Fauxlivia. Have you seen any stories like this being told elsewhere? I can't. Stuff like this is uniquely _Fringe_.
 
 I love the "Universe B" episodes. Each universe is infiltrating the other. There is beautiful symmetry here. I love Fauxlivia, Walternate and all of the alternate versions of the _Fringe_ team; they're well-characterised and very distinct from the versions we're acquainted with. All five of my favourite _Fringe_ episodes are in this stretch of 30 episodes. <span style="color:#8B19FF">It's easily the best part of the show and when I think of _Fringe_, I think of this.</span>
@@ -201,6 +240,8 @@ I love the "Universe B" episodes. Each universe is infiltrating the other. There
 One thing that _Fringe_ loves to do is to take its time to process major events by following it up with a bunch of case-of-the-week episodes. It uses these episodes as a backdrop while the characters emotionally process the implications of what went down. For example, the few episodes following Olivia learning about Peter's origin and deliberating with Walter whether to tell him. The six episodes following Olivia's return from the other side and how she processes the tragedy and humiliation of having her life stolen. This is a good idea. <span style="color:#8B19FF">It draws out the tension longer so that audiences drown in it.</span> The show often takes opportunities to have the themes in those case-of-the-week episodes mirror the wider situation with our characters. 'White Tulip' is the greatest example here, where the two major themes of the show are shared between Walter and the self-contained story in the episode. This is a major reason why I significantly prefer case-of-the-week episodes after the Beginning Arc, as there's actually something for the characters to mull over in parallel.
 
 ### The Reset Arc
+
+<img src="/assets/images/2026-12-31-fringe-analysis/fringe_lincoln_in_team.png" alt="Lincoln joins Fringe" style="float: right; width: 40%; height: auto; margin: 0 0 1rem 1.5rem; border-radius: 12px;">
 
 The ending to Season 3 is the natural ending to _Fringe_. But since the showrunners wanted another season, they introduced a last-minute cliffhanger: Peter suddenly disappears after he saves the day. This was frustrating, but all in service of more _Fringe_, right? Well... we get more of the show, but <span style="color:#8B19FF">something feels _different_.</span> It's as if the show has lost its purpose after the Golden Arc concluded.
 
@@ -213,6 +254,8 @@ The other timeline changes felt worse than unnecessary; they erased some of the 
 Another thing emulated in Season 4 from Season 1 is case-of-the-week episodes where the antagonist is motivated by a psychosexual fixation on women. These episodes are 'Same Old Story' and 'Inner Child' in Season 1, and 'Wallflower' and 'A Short Story About Love' in Season 4. I hate this stuff. It's not fascinating. It's just gross misogynist tropes with the latter two antagonists being straight up incels. 'Wallflower' is the worst one because they really tried to make the guy sympathetic, and I just can't for the love of god understand why. Thankfully it's _only_ four episodes, but it's four episodes too much. This is why I'm a big fan of the skip list -- I don't want a prospective _Fringe_ fan being turned off by stuff like this and missing out on all the great parts of the show.
 
 ### The Future Arc
+
+<img src="/assets/images/2026-12-31-fringe-analysis/fringe_an_enemy_of_fate.png" alt="Season 5 Episode 13 'An Enemy of Fate'" style="float: right; width: 40%; height: auto; margin: 0 0 1rem 1.5rem; border-radius: 12px;">
 
 Episode 19 of Season 4 is our introduction to the Observer invasion arc. And thank god for that because right before the finale to Season 4 we're finally shown a glimpse of something that's actually worth watching.
 
@@ -235,6 +278,8 @@ And a major aspect for why it's so great is because it had the courage to finall
 
 ### The politics of _Fringe_
 
+<img src="/assets/images/2026-12-31-fringe-analysis/fringe_flashing_badges.jpg" alt="Olivia and Broyles flashing their badges" style="float: right; width: 40%; height: auto; margin: 0 0 1rem 1.5rem; border-radius: 12px;">
+
 I know, I know. No one likes to talk about politics in art (unless you're a freak like me). But let's face it: <span style="color:#8B19FF">_Fringe_ is political.</span> It's a show about the FBI. It has megacorporations. It features the criminal justice system. It has warfare. It was picked up by Fox, which at the time was owned by Rupert Murdoch's News Corp. So let's talk about it.
 
 Something that always held _Fringe_ back was the same structural affliction that held back most superhero films: <span style="color:#8B19FF">the Fringe team served the status quo.</span> Everything that challenges the status quo is bad. The end goal -- the _moral_ goal -- is a return to the status quo. This not only made the impact of resolutions to episodes and storylines predictable, but also meant that <span style="color:#8B19FF">the show inherently adopted a conservative ideology.</span> The idea that the current organisation of society is the best one, and that any deviation is dangerous and must be opposed. This structural conservatism held the show back from the possibility of resolutions involving _change_.
@@ -251,9 +296,17 @@ I know, that's a lot. There's more, but you get the idea.
 
 Whenever I put on _Fringe_, I never think of myself as watching an authoritarian right-wing TV show that aligns with Bush-era politics, despite the mountain of evidence to the contrary. Why is that? Because there _is_ a lot of empathy on display for wrongdoers, which is pointedly unconservative. It's quite a radical idea, that good people can do horrific things. You guessed it; I'm talking about the bountiful empathy the show has for Walter. He knowingly risked the residents of two universes to kidnap a son that wasn't his. He knowingly kept his knowledge of the degradation of the universes a secret for nearly two decades as things got worse. Walter is responsible for deaths in the tens of thousands, and yet the show depicts Walter's regret at every opportunity and applies the progressive idea that people can change, and that punishing a wrongdoer is just adding another tally to the total number of victims. And frankly, Walter does deserve empathy. So as strange as it sounds, <span style="color:#8B19FF">_Fringe_ really is an authoritarian right-wing show that feels empathetic and progressive.</span> Kinda like that male figure in your life who has right-wing politics but if you push deep enough he'll admit something shockingly sentimental.
 
-But like the idea that people change, so does _Fringe_. And in the Future Arc, _Fringe_ does a complete 180 and becomes... <span style="color:#8B19FF">an anti-authoritarian, anti-imperialistic, pro-revolution left-wing show?</span> What??
+<img src="/assets/images/2026-12-31-fringe-analysis/fringe_rebels.png" alt="The Fringe team being resistance fighters" style="float: right; width: 40%; height: auto; margin: 0 0 1rem 1.5rem; border-radius: 12px;">
 
-No seriously, think about it:
+But like the idea that people change, so does _Fringe_.
+
+And in the Future Arc, _Fringe_ does a complete 180 and becomes... <span style="color:#8B19FF">an anti-authoritarian, anti-imperialistic, pro-revolution left-wing TV show?</span>
+
+_What?_
+
+No seriously.
+
+Think about it:
 - In 2036, the Observers establish a racially supremacist apartheid state. It's an <span style="color:#8B19FF">extreme authoritarian, patriarchal, right-wing occupation project that views "natives" as animals.</span> Reminds you of anywhere? <span style="color:lightgrey">(Of course I'm talking about the Third Reich!)</span> This is the morally unambiguous evil. There are even Nazi uniforms for god's sake!
 - <span style="color:#8B19FF">The role of Fringe Division in supporting an authoritarian, oppressive system is finally called into question.</span> In 2036, Fringe Division functions much like it used to. <span style="color:#8B19FF">It hasn't really changed.</span> What did change is the fact that there's now a second, higher class of humans that the Fringe Division can't touch. But even this isn't new: they never prosecuted the military-industrial complex and the elites back then either. The show makes it very clear that despite Broyles' efforts to go soft on his fellow humans like a reluctant manager, his role is fundamentally a collaborationist one: police the occupied population through violent mechanisms to support the apartheid state.
 - The original Fringe team play the role of <span style="color:#8B19FF">underground revolutionaries that refuse to compromise with the apartheid project.</span> In no uncertain terms, their goal is to topple the oppressive state in any means necessary, or die trying.
@@ -286,6 +339,9 @@ And that's why I'll keep coming back to the show <span style="color:#8B19FF">for
 </div>
 <br>
 
+![Peter's farewell]({{ "/assets/images/2026-12-31-fringe-analysis/fringe_peter_farewell.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
+
+
 ### Other things
 
 Random thoughts:
@@ -295,6 +351,7 @@ Random thoughts:
 - I don't like episodes with monsters. Dunno why. Just never really my thing.
 - I find it unintentionally funny that Olivia keeps killing the suspects.
 
+<br>
 
 ## My top 10 _Fringe_ episodes
 
@@ -302,46 +359,97 @@ There may be some controversial takes in here, but that's why it's _my_ top 10 l
 
 __10. Season 4 Episode 6 'And Those We've Left Behind'__
 
+![Season 4 Episode 6 'And Those We've Left Behind']({{ "/assets/images/2026-12-31-fringe-analysis/fringe_s4e6.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
+
 A fantastic episode with great emotional pull and some very cool moments. The performances by the wife-husband actors in this episode are just legendary. It's such a great Peter episode too.
+
+<br>
 
 __9. Season 3 Episode 1 'Olivia'__
 
+![Season 3 Episode 1 'Olivia']({{ "/assets/images/2026-12-31-fringe-analysis/fringe_s3e1.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
+
 No downtime at all, and we get a tragedy. A beautiful episode about finding one's place, even if underlying it all is a lie. I appreciate when _Fringe_ takes its time.
+
+<br>
 
 __8. Season 2 Episode 8 'August'__
 
+![Season 2 Episode 8 'August']({{ "/assets/images/2026-12-31-fringe-analysis/fringe_s2e8.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
+
 Best episode up to this point in the show. It's about the beauty and the value of a mundane life. It carries emotional weight that keeps you invested. The payoff from the resolution is incredible. It also provides so much more about the Observers. An absolute banger.
+
+<br>
 
 __7. Season 5 Episode 1 'Transilience Thought Unifier Model-11'__
 
+![Season 5 Episode 1 'Transilience Thought Unifier Model-11']({{ "/assets/images/2026-12-31-fringe-analysis/fringe_s5e1.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
+
 Wow, what a great episode. There are some shockingly beautiful moments where the show breathes, that are quite rare for _Fringe_. Fantastic writing on display. I also love all the story implications that happen off-camera, told through conversations.
+
+<br>
 
 __6. Season 3 Episode 9 'Marionette'__
 
+![Season 3 Episode 9 'Marionette']({{ "/assets/images/2026-12-31-fringe-analysis/fringe_s3e9.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
+
 _Fringe_ goes back to 'normal' after Olivia returns to Universe A, which is how the show likes to process consequences. The scene when Olivia realises the extent of the deceit is heartbreaking, and seeing her try to politely accept it followed by progressively breaking down throughout the episode is beautifully tragic. The case-of-the-week is actually incredible. That ballet scene is an all-timer, and the performance of the guest actor was so exquisitely poignant. The way the episode explored identity is a deep exercise in existential horror that the rest of the show never does as well as this episode.
+
+<br>
 
 __5. Season 3 Episode 22 'The Day We Died'__
 
+![Season 3 Episode 22 'The Day We Died']({{ "/assets/images/2026-12-31-fringe-analysis/fringe_s3e22.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
+
 An incredible episode about blowback and retribution. It has some very emotionally powerful moments, and the flashforward setting is fresh and interesting. We get some key lore questions answered, and the resolution at the end is satisfying. It's finally a point where the show could conclude, but the jarring cliffhanger at the end leaves an opening for Season 4.
+
+<br>
 
 __4. Season 3 Episode 18 'Bloodline'__
 
+![Season 3 Episode 18 'Bloodline']({{ "/assets/images/2026-12-31-fringe-analysis/fringe_s3e18.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
+
 Wow what an episode! Thrilling from beginning to end. The climax of the episode is so powerful and emotional. We get to see Henry again. Lincoln and Francis learn that they're pawns on a chessboard. This episode rescues the show from a seven-episode slump. We're so back!
+
+<br>
 
 __3. Season 3 Episode 3 'The Plateau'__
 
+![Season 3 Episode 3 'The Plateau']({{ "/assets/images/2026-12-31-fringe-analysis/fringe_s3e3.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
+
 The coolest episode of _Fringe_. This is the first full Universe B episode. The antagonist is so cool and the actor's performance is outstanding. The resolution is very satisfying. The directing in this episode is a cut above. The editing for when the possibilities are being calculated is so memorable.
+
+<br>
 
 __2. Season 2 Episode 18 'White Tulip'__
 
+![Season 2 Episode 18 'White Tulip']({{ "/assets/images/2026-12-31-fringe-analysis/fringe_s3e18.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
+
 An absolutely phenomenal case-of-the-week episode. It's a microcosm for what Walter's going through. It's the heart of the show in a nutshell. The emotional beats absolutely land as we feel the ripple effects from 'Peter'. The sci-fi is fantastic. As a cherry on top, the mathematical mistake the physicist made is funny. Easily among the very best of _Fringe_.
+
+<br>
 
 __1. Season 2 Episode 16 'Peter'__
 
+![Season 2 Episode 16 'Peter']({{ "/assets/images/2026-12-31-fringe-analysis/fringe_s2e16.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
+
 This is the soul of _Fringe_. The emotional depth. The answering of questions you didn't even know you had. The culmination of everything that has come before. The inflection point this episode represents for the show. The incredible performance by John Noble. A perfect episode.
 
+<br>
 
 ## A statistical analysis of _Fringe_
+
+![Fringe maths](/assets/images/2026-12-31-fringe-analysis/fringe_maths.png){: style="display: block; margin-left: auto; margin-right: auto; width: 80%; border-radius: 12px;" }
+<br>
+
+<div style="text-align: center; color: grey;">
+<i>
+"Did we gather enough data to extrapolate?"
+<br>
+- Walter Bishop (in 'The Human Kind')
+</i>
+</div>
+<br>
 
 In my most recent rewatch of the show, I did something different. <span style="color:#8B19FF">After each episode, I'd record my rating for the episode along with some brief thoughts.</span> After I finished the rewatch, I enriched this dataset with variables that could potentially explain my ratings. For example:
 - The director and writers for each episode.
@@ -356,16 +464,6 @@ This is a very different style of analysis compared to the qualitative retrospec
 
 
 ### Why did I do this?
-
-<div style="text-align: center; color: grey;">
-<i>
-"'Only those that risk going too far can possibly know how far they can go.' That's what Belly used to say."
-<br>
-- Walter Bishop (in 'The Box')
-</i>
-</div>
-<br>
-
 
 To be honest, it all started because I like to rate movies. I too have a [Letterboxd account](https://letterboxd.com/sida1049/).
 
@@ -931,7 +1029,15 @@ I learnt about how <span style="color:#8B19FF">a simple, classic regression meth
 
 I really enjoyed this exercise, and I'd recommend it to anyone. At the end of the day, it's not the results that matters. <span style="color:#8B19FF">It's the exercise _itself_ that's valuable.</span> It doesn't really matter what the exercise is, be it scoring every episode of your favourite show, doing statistics on it, or writing a long retrospective. By undertaking _an_ exercise, <span style="color:#8B19FF">you're spending dedicated time _thinking_.</span> You arrive at new thoughts. New truths. New reasons to love something. New ideas to pursue in the future.
 
-<span style="color:red">[TO-DO: find a suitable Fringe quote.]</span>
+<br>
+<div style="text-align: center; color: grey;">
+<i>
+"'Only those that risk going too far can possibly know how far they can go.' That's what Belly used to say."
+<br>
+- Walter Bishop (in 'The Box')
+</i>
+</div>
+<br>
 
 ## Data
 
