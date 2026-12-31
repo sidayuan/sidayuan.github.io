@@ -576,8 +576,16 @@ As it turns out, <span style="color:#8B19FF">my average rating for a _Fringe_ ep
     title: { text: "Average rating by season" },
     paper_bgcolor: "transparent",
     plot_bgcolor: "transparent",
+    margin: { t: 50, r: 20, b: 95, l: 55 },
     xaxis: { title: { text: "" } },
-    yaxis: { title: { text: "Average rating" }, range: [0, 10] }
+    yaxis: { title: { text: "Average rating" }, range: [0, 10] },
+    legend: {
+      orientation: "h",
+      x: 0.5,
+      y: -0.10,
+      xanchor: "center",
+      yanchor: "top"
+    }
   };
 
   const config = {
@@ -625,6 +633,13 @@ Let's plot the individual episode ratings.
 
 <div id="episode-ratings-chart"></div>
 
+<div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:0.5rem; margin-top:0.5rem;">
+  <label for="episode-highlight-select" style="font-size:0.9rem;"><b>Highlight:</b></label>
+  <select id="episode-highlight-select" style="padding:0.35rem 0.6rem; font-size:0.95rem;">
+    <option value="">No highlight</option>
+  </select>
+</div>
+
 <script src="https://cdn.plot.ly/plotly-3.1.0.min.js"></script>
 <script>
   (() => {
@@ -664,13 +679,20 @@ Let's plot the individual episode ratings.
       return null;
     };
 
-    // Collect all keys across rows, then keep columns that have at least one boolean-like value
     const candidateKeys = [...new Set(rawRows.flatMap((r) => Object.keys(r || {})))]
       .filter((k) => !NON_BOOL_KEYS.has(k));
 
     const booleanColumns = candidateKeys
       .filter((key) => rawRows.some((r) => toBoolOrNull(r[key]) !== null))
       .map((key) => ({ key, label: formatLabel(key) }));
+
+    const selectEl = document.getElementById("episode-highlight-select");
+    booleanColumns.forEach((col) => {
+      const opt = document.createElement("option");
+      opt.value = col.key;
+      opt.textContent = col.label;
+      selectEl.appendChild(opt);
+    });
 
     const rows = rawRows
       .filter((r) => r && r.season !== undefined && r.season !== null && String(r.season).trim() !== "")
@@ -695,7 +717,6 @@ Let's plot the individual episode ratings.
         };
       });
 
-    const xLabels = rows.map((r) => r.episodeNumber);
     const imdbY = rows.map((r) => r.imdb);
     const mineY = rows.map((r) => r.mine);
 
@@ -713,10 +734,8 @@ Let's plot the individual episode ratings.
     };
 
     const initialDots = buildHighlightArrays(null);
-
     const xIdx = rows.map((_, i) => i);
 
-    // Build one dotted vertical trace with null breaks at each season boundary
     const dividerX = [];
     const dividerY = [];
     let prevSeason = null;
@@ -729,7 +748,6 @@ Let's plot the individual episode ratings.
       prevSeason = r.season;
     });
 
-    // Explicit ticks: episode 1 and multiples of 10, mapped to 0-based xIdx
     const tickVals = [];
     const tickText = [];
     rows.forEach((r, i) => {
@@ -741,7 +759,6 @@ Let's plot the individual episode ratings.
     });
 
     const traces = [
-      // 0: IMDb line (bottom)
       {
         x: xIdx,
         y: imdbY,
@@ -752,7 +769,6 @@ Let's plot the individual episode ratings.
         customdata: rows.map((r) => [r.season, r.episode, r.title]),
         hovertemplate: "S%{customdata[0]}E%{customdata[1]} '%{customdata[2]}'<br>IMDb: %{y}<extra></extra>"
       },
-      // 1: My rating line (on top of IMDb)
       {
         x: xIdx,
         y: mineY,
@@ -763,7 +779,6 @@ Let's plot the individual episode ratings.
         customdata: rows.map((r) => [r.season, r.episode, r.title]),
         hovertemplate: "S%{customdata[0]}E%{customdata[1]} '%{customdata[2]}'<br>Mine: %{y}<extra></extra>"
       },
-      // 2: IMDb indicator dots
       {
         x: xIdx,
         y: initialDots.imdbDots,
@@ -771,15 +786,10 @@ Let's plot the individual episode ratings.
         type: "scatter",
         mode: "markers",
         showlegend: false,
-        marker: {
-          color: "#6495ED",
-          size: 9,
-          line: { color: "#ffffff", width: 1.5 }
-        },
+        marker: { color: "#6495ED", size: 9, line: { color: "#ffffff", width: 1.5 } },
         hoverinfo: "skip",
         cliponaxis: false
       },
-      // 3: My rating indicator dots
       {
         x: xIdx,
         y: initialDots.mineDots,
@@ -787,15 +797,10 @@ Let's plot the individual episode ratings.
         type: "scatter",
         mode: "markers",
         showlegend: false,
-        marker: {
-          color: "#8B19FF",
-          size: 10,
-          line: { color: "#ffffff", width: 1.5 }
-        },
+        marker: { color: "#8B19FF", size: 10, line: { color: "#ffffff", width: 1.5 } },
         hoverinfo: "skip",
         cliponaxis: false
       },
-      // 4: Season start dotted dividers (never touched by restyle)
       {
         x: dividerX,
         y: dividerY,
@@ -808,32 +813,11 @@ Let's plot the individual episode ratings.
       }
     ];
 
-    const dropdownButtons = [
-      {
-        label: "No highlight",
-        method: "restyle",
-        args: [
-          { y: [rows.map(() => null), rows.map(() => null)] },
-          [2, 3]
-        ]
-      },
-      ...booleanColumns.map((col) => {
-        const { imdbDots, mineDots } = buildHighlightArrays(col.key);
-        return {
-          label: col.label,
-          method: "restyle",
-          args: [
-            { y: [imdbDots, mineDots] },
-            [2, 3]
-          ]
-        };
-      })
-    ];
-
-    const layout = {
+const layout = {
       title: { text: "Episode ratings" },
       paper_bgcolor: "transparent",
       plot_bgcolor: "transparent",
+      margin: { t: 50, r: 20, b: 95, l: 55 },
       xaxis: {
         title: { text: "Episode" },
         type: "linear",
@@ -851,31 +835,25 @@ Let's plot the individual episode ratings.
         title: { text: "Rating" },
         range: [0, 10.5]
       },
-      updatemenus: [
-        {
-          x: 0,
-          y: 1.16,
-          xanchor: "left",
-          yanchor: "top",
-          direction: "down",
-          showactive: true,
-          buttons: dropdownButtons
-        }
-      ],
       legend: {
         orientation: "h",
-        x: 1,
-        y: 1.16,
-        xanchor: "right",
+        x: 0.5,
+        y: -0.22,
+        xanchor: "center",
         yanchor: "top"
       }
     };
 
     Plotly.newPlot("episode-ratings-chart", traces, layout, { responsive: true });
+
+    selectEl.addEventListener("change", (e) => {
+      const { imdbDots, mineDots } = buildHighlightArrays(e.target.value || null);
+      Plotly.restyle("episode-ratings-chart", { y: [imdbDots, mineDots] }, [2, 3]);
+    });
   })();
 </script>
 
-You can use the <span style="color:#8B19FF">dropdown box in the top-left corner</span> to highlight episode attributes, character appearances and writer and director contributions.
+<br>
 
 Two things immediately jump out. Firstly notice how the Season 2 Episode 16 'Peter' marks a turning point for the show, where <span style="color:#8B19FF">the average ratings both for the IMDb audience and myself jumps drastically from that episode onwards.</span> That's another reason why it makes sense to partition the show with the Beginning Arc and the Golden Arc, with 'Peter' as the separation point.
 
@@ -943,8 +921,16 @@ Secondly, it looks like <span style="color:#8B19FF">my ratings have a wider spre
       barmode: "overlay",
       paper_bgcolor: "transparent",
       plot_bgcolor: "transparent",
+      margin: { t: 50, r: 20, b: 95, l: 55 },
       xaxis: { title: { text: "Rating" } },
-      yaxis: { title: { text: "Density" } }
+      yaxis: { title: { text: "Density" } },
+      legend: {
+        orientation: "h",
+        x: 0.5,
+        y: -0.22,
+        xanchor: "center",
+        yanchor: "top"
+      }
     };
 
     const config = {
@@ -1001,8 +987,16 @@ Another interesting question is how much variance there is in distribution of sc
       title: { text: "Standard deviation of ratings by season" },
       paper_bgcolor: "transparent",
       plot_bgcolor: "transparent",
+      margin: { t: 50, r: 20, b: 95, l: 55 },
       xaxis: { title: { text: "" } },
-      yaxis: { title: { text: "Standard deviation" }, rangemode: "tozero" }
+      yaxis: { title: { text: "Standard deviation" }, rangemode: "tozero" },
+      legend: {
+        orientation: "h",
+        x: 0.5,
+        y: -0.10,
+        xanchor: "center",
+        yanchor: "top"
+      }
     };
 
     const config = {
