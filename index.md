@@ -27,7 +27,7 @@ Highlights:
   </div>
 
   <div style="flex: 1;">
-    <img src="{{ site.baseurl }}/assets/images/Sida in Lijiang.png" alt="Sida Yuan in Lijiang 2024" style="max-width: 100%; width: auto;">
+    <img src="{{ site.baseurl }}/assets/images/Sida in Lijiang.png" alt="Sida Yuan in Lijiang 2024" style="max-width: 100%; width: auto; border-radius: 48px;">
   </div>
 
 </div>
