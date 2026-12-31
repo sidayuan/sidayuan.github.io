@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Sida Yuan"
-description: Hello! My name is Sida Yuan and I’m a mathematician and a data scientist. This is where I post my personal apps and writings on random things that interest me.
+description: Hello! My name is Sida Yuan and I’m a mathematician and a data person. This is where I post my personal apps and writings on random things that interest me.
 permalink: /
 ---
 
@@ -10,8 +10,8 @@ permalink: /
 I'm a nerd who enjoys exploring various topics. I need a place to dump some of the stuff on my mind, and so here it is.
 
 Highlights:
+- [A retrospective on Fringe: statistical analysis based on data gathered from a rewatch](/blog/fringe-analysis/)
 - [Bridging the gap: Extending the reflection principle via the Brownian bridge](/blog/bridging-the-gap-extending-the-reflection-principle-via-the-brownian-bridge/)
-- [Market simulator game](/app/market_simulator/)
 
 <br>
 
@@ -27,13 +27,13 @@ Highlights:
   </div>
 
   <div style="flex: 1;">
-    <img src="{{ site.baseurl }}/assets/images/Sida in Lijiang.png" alt="Sida Yuan in Lijiang 2024" style="max-width: 100%; width: auto;">
+    <img src="{{ site.baseurl }}/assets/images/Sida in Lijiang.png" alt="Sida Yuan in Lijiang 2024" style="max-width: 100%; width: auto; border-radius: 48px;">
   </div>
 
 </div>
 
 
-I'm a <span style="color:#8B19FF">data scientist</span> by trade and a <span style="color:#8B19FF">mathematician</span> by nature.
+I'm a <span style="color:#8B19FF">data engineer</span> and <span style="color:#8B19FF">data scientist</span> by trade, and a <span style="color:#8B19FF">mathematician</span> by nature.
 
 I currently work at [Canva](https://www.canva.com/). <span style="color:lightgrey">It should go without saying that absolutely nothing on this website reflects the views of my past and present employers, institutions and colleagues. This is my <i>personal</i> space.</span>
 
@@ -84,7 +84,7 @@ I graduated with a Bachelor of Science (Advanced Mathematics) (Honours) from the
   </ul></details>
 
 
-During my time at university, I was conducting mathematics research in stochastic processes
+During my time at university, I conducted mathematics research in stochastic processes
 - S. Yuan and R. Kawai. [Numerical aspects of shot noise representation of infinitely divisible laws and related processes](https://projecteuclid.org/journals/probability-surveys/volume-18/issue-none/Numerical-aspects-of-shot-noise-representation-of-infinitely-divisible-laws/10.1214/20-PS359.full), <i>Probability Surveys</i>, <b>18</b>, 2021.
 - S. Yuan and R. Kawai. [Asymptotic degeneracy and subdiffusivity](https://iopscience.iop.org/article/10.1088/1751-8121/ab69a5), <i>Journal of Physics A: Mathematical and Theoretical</i>, <b>53</b>(9), 2020.
 
