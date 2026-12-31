@@ -2,13 +2,13 @@
 layout: post
 title: "A retrospective on Fringe: statistical analysis based on data gathered from a rewatch"
 author: Sida Yuan
-description: An intro, retrospective and statistical analysis for the sci-fi TV show Fringe.
-date: 2026-12-25
+description: A retrospective and statistical analysis for the sci-fi TV show Fringe. Why you should watch it, which episodes you should skip, and top 10 episodes. Oh, and Fringe's politics.
+date: 2026-12-31
 categories:
   - Media analysis
 tags:
   - Statistics
-published: True
+published: true
 ---
 
 ![Fringe posters]({{ "/assets/images/2026-12-31-fringe-analysis/fringe_posters.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 100%; border-radius: 12px;" }
@@ -955,7 +955,7 @@ Secondly, it looks like <span style="color:#8B19FF">my ratings have a wider spre
   })();
 </script>
 
-It looks like I experience a wider range of emotions, whereas IMDb's ratings are somewhat "same-y", being clustered around a tighter set of scores. Part of this is likely due to the fact that the IMDb episode ratings are averages, so naturally when we look across averages, they tend to vary less. That is, if I were to pluck out a single IMDb user's episode ratings, they'd probably be just as varied as my ratings are.
+It looks like I experienced a wider range of emotions, whereas IMDb's ratings are somewhat "same-y", being clustered around a tighter set of scores. Part of this is likely due to the fact that the IMDb episode ratings are averages, so naturally when we look across averages, they tend to vary less. That is, if I were to pluck out a single IMDb user's episode ratings, they'd probably be just as varied as my ratings are.
 
 Another interesting question is how much variance there is in distribution of scores for each season.
 
@@ -1205,7 +1205,7 @@ Moreover, episodes attributes explain way more of the general audience's ratings
 
 Let's now move onto character appearances. The way we do this is by creating a variable per character, which is set to true for an episode if they appeared in it significantly. <span style="color:lightgrey">September's cameos don't count.</span>
 
-It doesn't make much sense to include the core _Fringe_ team since they appear in nearly every episode. I also didn't include Francis because he only appears in Season 1, so including him in the model would turn him into a proxy for Season 1 ratings.
+It doesn't make much sense to include the core _Fringe_ team since they appear in nearly every episode. I also didn't include Francis because he majorly appears in Season 1 then drops off, so including him in the model would turn him into a proxy for Season 1 ratings.
 
 <div id="character-appearances-chart"></div>
 
