@@ -84,7 +84,7 @@ I graduated with a Bachelor of Science (Advanced Mathematics) (Honours) from the
   </ul></details>
 
 
-During my time at university, I was conducting mathematics research in stochastic processes
+During my time at university, I conducted mathematics research in stochastic processes
 - S. Yuan and R. Kawai. [Numerical aspects of shot noise representation of infinitely divisible laws and related processes](https://projecteuclid.org/journals/probability-surveys/volume-18/issue-none/Numerical-aspects-of-shot-noise-representation-of-infinitely-divisible-laws/10.1214/20-PS359.full), <i>Probability Surveys</i>, <b>18</b>, 2021.
 - S. Yuan and R. Kawai. [Asymptotic degeneracy and subdiffusivity](https://iopscience.iop.org/article/10.1088/1751-8121/ab69a5), <i>Journal of Physics A: Mathematical and Theoretical</i>, <b>53</b>(9), 2020.
 
