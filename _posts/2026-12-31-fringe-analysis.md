@@ -532,7 +532,7 @@ __Spoilers ahead.__
 
 Before I rewatched the show, if you were to ask me what I'd have rated _Fringe_ as a whole, I'd have given 8/10. If you were to challenge me to rate the seasons, I'd have given:
 
-| Season 1 | Season 2 | Season 3 | Season 4 | Season 5 |
+| S1 | S2 | S3 | S4 | S5 |
 | :---: | :---: | :---: | :---: | :---: |
 | 7.5 | 8 | 8.5 | 7.5 | 8.5 |
 
