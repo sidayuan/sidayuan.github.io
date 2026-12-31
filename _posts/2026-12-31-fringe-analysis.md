@@ -426,7 +426,7 @@ The coolest episode of _Fringe_. This is the first full Universe B episode. The 
 
 __2. Season 2 Episode 18 'White Tulip'__
 
-![Season 2 Episode 18 'White Tulip']({{ "/assets/images/2026-12-31-fringe-analysis/fringe_s3e18.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
+![Season 2 Episode 18 'White Tulip']({{ "/assets/images/2026-12-31-fringe-analysis/fringe_s2e18.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
 
 An absolutely phenomenal case-of-the-week episode. It's a microcosm for what Walter's going through. It's the heart of the show in a nutshell. The emotional beats absolutely land as we feel the ripple effects from 'Peter'. The sci-fi is fantastic. As a cherry on top, the mathematical mistake the physicist made is funny. Easily among the very best of _Fringe_.
 
