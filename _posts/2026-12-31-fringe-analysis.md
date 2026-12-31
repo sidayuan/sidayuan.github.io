@@ -341,6 +341,7 @@ And that's why I'll keep coming back to the show <span style="color:#8B19FF">for
 
 ![Peter's farewell]({{ "/assets/images/2026-12-31-fringe-analysis/fringe_peter_farewell.png"}}){: style="display: block; margin-left: auto; margin-right: auto; width: 50%; border-radius: 12px;" }
 
+<br>
 
 ### Other things
 
@@ -350,6 +351,8 @@ Random thoughts:
 - I consistently love the "weird" episodes. Even 'Brown Betty', which has the lowest IMDb score of the show. Even lower than 'Unearthed'? Really??
 - I don't like episodes with monsters. Dunno why. Just never really my thing.
 - I find it unintentionally funny that Olivia keeps killing the suspects.
+
+If you're interested in <span style="color:#8B19FF">my thoughts on other media</span>, check out the podcast I co-host: [BS Storytelling.](https://bs-storytelling.bradwoods.io/episodes)
 
 <br>
 
@@ -537,7 +540,76 @@ Before I rewatched the show, if you were to ask me what I'd have rated _Fringe_ 
 
 As it turns out, <span style="color:#8B19FF">my average rating for a _Fringe_ episode was 7.6.</span> I was quite shocked at how low this was.
 
-<span style="color:red">[TO-DO: season ratings]</span>
+<div id="season-ratings-chart"></div>
+
+<script src="https://cdn.plot.ly/plotly-3.1.0.min.js"></script>
+<script>
+  const rows = [
+    {% for row in site.data.2026-12-31-fringe-analysis.fringe_data %}
+      {
+        season: {{ row.season | jsonify }},
+        imdb: Number({{ row.imdb_rating | jsonify }}),
+        mine: Number({{ row.my_rating | jsonify }})
+      }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ];
+
+  const bySeason = new Map();
+  for (const r of rows) {
+    if (!r.season) continue;
+    if (!bySeason.has(r.season)) {
+      bySeason.set(r.season, { imdbSum: 0, imdbN: 0, mineSum: 0, mineN: 0 });
+    }
+    const acc = bySeason.get(r.season);
+    if (Number.isFinite(r.imdb)) { acc.imdbSum += r.imdb; acc.imdbN += 1; }
+    if (Number.isFinite(r.mine)) { acc.mineSum += r.mine; acc.mineN += 1; }
+  }
+
+  const seasons = [...bySeason.keys()].sort((a, b) => Number(a) - Number(b));
+  const avg = (sum, n) => (n ? Number((sum / n).toFixed(2)) : null);
+
+  const imdbAvg = seasons.map(s => avg(bySeason.get(s).imdbSum, bySeason.get(s).imdbN));
+  const mineAvg = seasons.map(s => avg(bySeason.get(s).mineSum, bySeason.get(s).mineN));
+  const labels = seasons.map(s => `Season ${s}`);
+
+  const layout = {
+    title: { text: "Average rating by season" },
+    paper_bgcolor: "transparent",
+    plot_bgcolor: "transparent",
+    xaxis: { title: { text: "" } },
+    yaxis: { title: { text: "Average rating" }, range: [0, 10] }
+  };
+
+  const config = {
+    responsive: true
+  };
+
+  Plotly.newPlot(
+    "season-ratings-chart",
+    [
+      {
+        x: labels,
+        y: imdbAvg,
+        name: "IMDb avg",
+        type: "scatter",
+        mode: "lines+markers",
+        line: { color: "#6495ED" },
+        marker: { size: 8 }
+      },
+      {
+        x: labels,
+        y: mineAvg,
+        name: "My avg",
+        type: "scatter",
+        mode: "lines+markers",
+        line: { color: "#8B19FF" },
+        marker: { size: 8, symbol: "circle" }
+      }
+    ],
+    layout,
+    config
+  );
+</script>
 
 Looking at my season averages, they were <span style="color:#8B19FF">7.15 for Season 1, 7.39 for Season 2, 8.14 for Season 3, 7.5 for Season 4, and 8.04 for Season 5.</span> My goodness. So in my head, my score of 8/10 for the show really only applied to when the show was at its peak (Seasons 3 and 5), whereas the other seasons fell significant short of it. This provides ammunition for my hypothesis that we always rate the shows we love higher than we should, because we only ever think about the best parts and brush past the mediocre bits.
 
@@ -549,19 +621,423 @@ Conversely, a question to ask is if I believed in my hypothesis about the Future
 
 Taking a step back, I wonder: do my ratings they consistently move in the same direction as IMDb ratings? If I think an episode is better than another, does the IMDb audience tend to agree? <span style="color:#8B19FF">The correlation coefficient between the two ratings is 0.60.</span> This means that they're definitely correlated: on average when my rating for an episode is higher or lower, so is the IMDb audience rating. However, the two rating systems are far from being perfectly correlated, which indicates that <span style="color:#8B19FF">my tastes diverge from that of the general audience.</span>
 
-<span style="color:red">[TO-DO: episode ratings]</span>
+Let's plot the individual episode ratings.
+
+<div id="episode-ratings-chart"></div>
+
+<script src="https://cdn.plot.ly/plotly-3.1.0.min.js"></script>
+<script>
+  (() => {
+    const rawRows = [
+      {% for row in site.data.2026-12-31-fringe-analysis.fringe_data %}
+        {{ row | jsonify }}{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ];
+
+    const NON_BOOL_KEYS = new Set([
+      "season",
+      "episode",
+      "episode_number",
+      "title",
+      "episode_title",
+      "imdb_rating",
+      "my_rating"
+    ]);
+
+    const formatLabel = (key) =>
+      key
+        .replace(/_/g, " ")
+        .trim()
+        .replace(/\b\w/g, (ch) => ch.toUpperCase());
+
+    const toBoolOrNull = (val) => {
+      if (val === null || val === undefined || val === "") return null;
+      if (typeof val === "boolean") return val;
+      if (typeof val === "number") {
+        if (val === 1) return true;
+        if (val === 0) return false;
+        return null;
+      }
+      const s = String(val).trim().toLowerCase();
+      if (s === "true" || s === "yes") return true;
+      if (s === "false" || s === "no") return false;
+      return null;
+    };
+
+    // Collect all keys across rows, then keep columns that have at least one boolean-like value
+    const candidateKeys = [...new Set(rawRows.flatMap((r) => Object.keys(r || {})))]
+      .filter((k) => !NON_BOOL_KEYS.has(k));
+
+    const booleanColumns = candidateKeys
+      .filter((key) => rawRows.some((r) => toBoolOrNull(r[key]) !== null))
+      .map((key) => ({ key, label: formatLabel(key) }));
+
+    const rows = rawRows
+      .filter((r) => r && r.season !== undefined && r.season !== null && String(r.season).trim() !== "")
+      .map((r, idx) => {
+        const sNum = Number(r.season);
+        const relEp = r.episode ?? "";
+        const epNumRaw = r.episode_number ?? r.episode ?? idx + 1;
+        const epNum = Number(epNumRaw);
+        const imdb = Number(r.imdb_rating);
+        const mine = Number(r.my_rating);
+
+        return {
+          season: Number.isFinite(sNum) ? sNum : String(r.season),
+          episode: relEp,
+          episodeNumber: Number.isFinite(epNum) ? epNum : String(epNumRaw),
+          title: r.title ?? r.episode_title ?? "",
+          imdb: Number.isFinite(imdb) ? imdb : null,
+          mine: Number.isFinite(mine) ? mine : null,
+          flags: Object.fromEntries(
+            booleanColumns.map((col) => [col.key, toBoolOrNull(r[col.key])])
+          )
+        };
+      });
+
+    const xLabels = rows.map((r) => r.episodeNumber);
+    const imdbY = rows.map((r) => r.imdb);
+    const mineY = rows.map((r) => r.mine);
+
+    const buildHighlightArrays = (colKey) => {
+      if (!colKey) {
+        return {
+          imdbDots: rows.map(() => null),
+          mineDots: rows.map(() => null)
+        };
+      }
+      return {
+        imdbDots: rows.map((r) => (r.flags[colKey] === true ? r.imdb : null)),
+        mineDots: rows.map((r) => (r.flags[colKey] === true ? r.mine : null))
+      };
+    };
+
+    const initialDots = buildHighlightArrays(null);
+
+    const xIdx = rows.map((_, i) => i);
+
+    // Build one dotted vertical trace with null breaks at each season boundary
+    const dividerX = [];
+    const dividerY = [];
+    let prevSeason = null;
+    rows.forEach((r, i) => {
+      if (prevSeason !== null && r.season !== prevSeason) {
+        const boundary = i - 0.5;
+        dividerX.push(boundary, boundary, null);
+        dividerY.push(0, 10.5, null);
+      }
+      prevSeason = r.season;
+    });
+
+    // Explicit ticks: episode 1 and multiples of 10, mapped to 0-based xIdx
+    const tickVals = [];
+    const tickText = [];
+    rows.forEach((r, i) => {
+      const ep = Number(r.episodeNumber);
+      if (Number.isFinite(ep) && (ep === 1 || (ep > 0 && ep % 10 === 0))) {
+        tickVals.push(i);
+        tickText.push(String(r.episodeNumber));
+      }
+    });
+
+    const traces = [
+      // 0: IMDb line (bottom)
+      {
+        x: xIdx,
+        y: imdbY,
+        name: "IMDb",
+        type: "scatter",
+        mode: "lines",
+        line: { color: "#6495ED", width: 1.5 },
+        customdata: rows.map((r) => [r.season, r.episode, r.title]),
+        hovertemplate: "S%{customdata[0]}E%{customdata[1]} '%{customdata[2]}'<br>IMDb: %{y}<extra></extra>"
+      },
+      // 1: My rating line (on top of IMDb)
+      {
+        x: xIdx,
+        y: mineY,
+        name: "My rating",
+        type: "scatter",
+        mode: "lines",
+        line: { color: "#8B19FF", width: 1.5 },
+        customdata: rows.map((r) => [r.season, r.episode, r.title]),
+        hovertemplate: "S%{customdata[0]}E%{customdata[1]} '%{customdata[2]}'<br>Mine: %{y}<extra></extra>"
+      },
+      // 2: IMDb indicator dots
+      {
+        x: xIdx,
+        y: initialDots.imdbDots,
+        name: "IMDb (flag)",
+        type: "scatter",
+        mode: "markers",
+        showlegend: false,
+        marker: {
+          color: "#6495ED",
+          size: 9,
+          line: { color: "#ffffff", width: 1.5 }
+        },
+        hoverinfo: "skip",
+        cliponaxis: false
+      },
+      // 3: My rating indicator dots
+      {
+        x: xIdx,
+        y: initialDots.mineDots,
+        name: "My rating (flag)",
+        type: "scatter",
+        mode: "markers",
+        showlegend: false,
+        marker: {
+          color: "#8B19FF",
+          size: 10,
+          line: { color: "#ffffff", width: 1.5 }
+        },
+        hoverinfo: "skip",
+        cliponaxis: false
+      },
+      // 4: Season start dotted dividers (never touched by restyle)
+      {
+        x: dividerX,
+        y: dividerY,
+        name: "Season start",
+        type: "scatter",
+        mode: "lines",
+        showlegend: false,
+        hoverinfo: "skip",
+        line: { color: "rgba(148, 163, 184, 0.75)", width: 1.5, dash: "dot" }
+      }
+    ];
+
+    const dropdownButtons = [
+      {
+        label: "No highlight",
+        method: "restyle",
+        args: [
+          { y: [rows.map(() => null), rows.map(() => null)] },
+          [2, 3]
+        ]
+      },
+      ...booleanColumns.map((col) => {
+        const { imdbDots, mineDots } = buildHighlightArrays(col.key);
+        return {
+          label: col.label,
+          method: "restyle",
+          args: [
+            { y: [imdbDots, mineDots] },
+            [2, 3]
+          ]
+        };
+      })
+    ];
+
+    const layout = {
+      title: { text: "Episode ratings" },
+      paper_bgcolor: "transparent",
+      plot_bgcolor: "transparent",
+      xaxis: {
+        title: { text: "Episode" },
+        type: "linear",
+        range: [-0.5, Math.max(0, rows.length - 0.5)],
+        zeroline: false,
+        showline: true,
+        linewidth: 1,
+        showgrid: true,
+        gridcolor: "rgba(148, 163, 184, 0.25)",
+        tickmode: "array",
+        tickvals: tickVals,
+        ticktext: tickText
+      },
+      yaxis: {
+        title: { text: "Rating" },
+        range: [0, 10.5]
+      },
+      updatemenus: [
+        {
+          x: 0,
+          y: 1.16,
+          xanchor: "left",
+          yanchor: "top",
+          direction: "down",
+          showactive: true,
+          buttons: dropdownButtons
+        }
+      ],
+      legend: {
+        orientation: "h",
+        x: 1,
+        y: 1.16,
+        xanchor: "right",
+        yanchor: "top"
+      }
+    };
+
+    Plotly.newPlot("episode-ratings-chart", traces, layout, { responsive: true });
+  })();
+</script>
+
+You can use the <span style="color:#8B19FF">dropdown box in the top-left corner</span> to highlight episode attributes, character appearances and writer and director contributions.
 
 Two things immediately jump out. Firstly notice how the Season 2 Episode 16 'Peter' marks a turning point for the show, where <span style="color:#8B19FF">the average ratings both for the IMDb audience and myself jumps drastically from that episode onwards.</span> That's another reason why it makes sense to partition the show with the Beginning Arc and the Golden Arc, with 'Peter' as the separation point.
 
 Secondly, it looks like <span style="color:#8B19FF">my ratings have a wider spread</span> than IMDb's.
 
-<span style="color:red">[TO-DO: ratings distribution]</span>
+<div id="ratings-dist-chart"></div>
 
-This means IMDb's ratings are somewhat "same-y", being clustered around a tighter set of scores. Part of this is likely due to the fact that the IMDb episode ratings are averages, so naturally when we look across averages, they tend to vary less. That is, if I were to pluck out a single IMDb user's episode ratings, they'd probably be just as varied as my ratings are.
+<script src="https://cdn.plot.ly/plotly-3.1.0.min.js"></script>
+<script>
+  (() => {
+    const distRows = [
+      {% for row in site.data.2026-12-31-fringe-analysis.fringe_data %}
+        {
+          imdb: Number({{ row.imdb_rating | jsonify }}),
+          mine: Number({{ row.my_rating | jsonify }})
+        }{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ];
+
+    const imdbVals = distRows.map(r => r.imdb).filter(Number.isFinite);
+    const mineVals = distRows.map(r => r.mine).filter(Number.isFinite);
+    const allVals = [...imdbVals, ...mineVals];
+
+    const minVal = allVals.length ? Math.floor(Math.min(...allVals) * 10) / 10 : 0;
+    const maxVal = allVals.length ? Math.ceil(Math.max(...allVals) * 10) / 10 : 10;
+    const binSize = (maxVal - minVal) / 10 || 1;
+
+    const sharedBins = {
+      start: minVal,
+      end: maxVal,
+      size: binSize
+    };
+
+    const traces = [
+      {
+        x: imdbVals,
+        name: "IMDb ratings",
+        type: "histogram",
+        histnorm: "probability density",
+        autobinx: false,
+        xbins: sharedBins,
+        opacity: 0.35,
+        marker: {
+          color: "#6495ED",
+          line: { color: "#ffffff", width: 0.5 }
+        }
+      },
+      {
+        x: mineVals,
+        name: "My ratings",
+        type: "histogram",
+        histnorm: "probability density",
+        autobinx: false,
+        xbins: sharedBins,
+        opacity: 0.35,
+        marker: {
+          color: "#8B19FF",
+          line: { color: "#ffffff", width: 0.5 }
+        }
+      }
+    ];
+
+    const layout = {
+      title: { text: "Distribution of ratings" },
+      barmode: "overlay",
+      paper_bgcolor: "transparent",
+      plot_bgcolor: "transparent",
+      xaxis: { title: { text: "Rating" } },
+      yaxis: { title: { text: "Density" } }
+    };
+
+    const config = {
+      responsive: true
+    };
+
+    Plotly.newPlot("ratings-dist-chart", traces, layout, config);
+  })();
+</script>
+
+It looks like I experience a wider range of emotions, whereas IMDb's ratings are somewhat "same-y", being clustered around a tighter set of scores. Part of this is likely due to the fact that the IMDb episode ratings are averages, so naturally when we look across averages, they tend to vary less. That is, if I were to pluck out a single IMDb user's episode ratings, they'd probably be just as varied as my ratings are.
 
 Another interesting question is how much variance there is in distribution of scores for each season.
 
-<span style="color:red">[TO-DO: standard deviation by season]</span>
+<div id="season-std-chart"></div>
+
+<script src="https://cdn.plot.ly/plotly-3.1.0.min.js"></script>
+<script>
+  (() => {
+    const stdRows = [
+      {% for row in site.data.2026-12-31-fringe-analysis.fringe_data %}
+        {
+          season: {{ row.season | jsonify }},
+          imdb: Number({{ row.imdb_rating | jsonify }}),
+          mine: Number({{ row.my_rating | jsonify }})
+        }{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ];
+
+    const bySeason = new Map();
+    for (const r of stdRows) {
+      if (!r.season) continue;
+      if (!bySeason.has(r.season)) {
+        bySeason.set(r.season, { imdbVals: [], mineVals: [] });
+      }
+      const acc = bySeason.get(r.season);
+      if (Number.isFinite(r.imdb)) acc.imdbVals.push(r.imdb);
+      if (Number.isFinite(r.mine)) acc.mineVals.push(r.mine);
+    }
+
+    const seasons = [...bySeason.keys()].sort((a, b) => Number(a) - Number(b));
+    const stdSample = (vals) => {
+      if (vals.length < 2) return null;
+      const mean = vals.reduce((a, b) => a + b, 0) / vals.length;
+      const sqDiff = vals.reduce((sum, v) => sum + (v - mean) ** 2, 0);
+      return Number(Math.sqrt(sqDiff / (vals.length - 1)).toFixed(2));
+    };
+
+    const imdbStd = seasons.map(s => stdSample(bySeason.get(s).imdbVals));
+    const mineStd = seasons.map(s => stdSample(bySeason.get(s).mineVals));
+    const labels = seasons.map(s => `Season ${s}`);
+
+    const layout = {
+      title: { text: "Standard deviation of ratings by season" },
+      paper_bgcolor: "transparent",
+      plot_bgcolor: "transparent",
+      xaxis: { title: { text: "" } },
+      yaxis: { title: { text: "Standard deviation" }, rangemode: "tozero" }
+    };
+
+    const config = {
+      responsive: true
+    };
+
+    Plotly.newPlot(
+      "season-std-chart",
+      [
+        {
+          x: labels,
+          y: imdbStd,
+          name: "IMDb std",
+          type: "scatter",
+          mode: "lines+markers",
+          line: { color: "#6495ED" },
+          marker: { size: 8 }
+        },
+        {
+          x: labels,
+          y: mineStd,
+          name: "My std",
+          type: "scatter",
+          mode: "lines+markers",
+          line: { color: "#8B19FF" },
+          marker: { size: 8, symbol: "circle" }
+        }
+      ],
+      layout,
+      config
+    );
+  })();
+</script>
+
+<span style="color:lightgrey">Standard deviation is a measure of variance.</span>
 
 Ignoring the fact that my ratings have a higher variance baseline, we see that both myself and the general audience agree that <span style="color:#8B19FF">Season 2 is the most inconsistent in terms of episode quality.</span> It has the highest highs and lowest lows, so this doesn't surprise me. And again, it lends credence to thinking about the show in arcs rather than seasons. But that's where our agreement stops According to my ratings, Season 5 is by _far_ the most consistent season. But the IMDb audience thinks Season 3 is the most consistent. Meanwhile, I think Season 3 is the second most _inconsistent_. This sharp disagreement in season consistency again hints that there are major disagreements between my preferences and that of the general audience.
 
@@ -731,7 +1207,91 @@ Let's now move onto character appearances. The way we do this is by creating a v
 
 It doesn't make much sense to include the core _Fringe_ team since they appear in nearly every episode. I also didn't include Francis because he only appears in Season 1, so including him in the model would turn him into a proxy for Season 1 ratings.
 
-<span style="color:red">[TO-DO: Bar chart of character appearances]</span>
+<div id="character-appearances-chart"></div>
+
+<script src="https://cdn.plot.ly/plotly-3.1.0.min.js"></script>
+<script>
+  (() => {
+    const charRows = [
+      {% for row in site.data.2026-12-31-fringe-analysis.fringe_data %}
+        {{ row | jsonify }}{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ];
+
+    const CHAR_COLUMNS = [
+      "has_lincoln_a",
+      "has_lincoln_b",
+      "has_fauxlivia",
+      "has_walternate",
+      "has_nina",
+      "has_september",
+      "has_harris",
+      "has_bell",
+      "has_jones",
+      "has_newton",
+      "has_scott",
+      "has_weiss"
+    ];
+
+    const toBool = (val) => {
+      if (typeof val === "boolean") return val;
+      if (typeof val === "number") return val === 1;
+      if (val === null || val === undefined) return false;
+      const s = String(val).trim().toLowerCase();
+      return s === "true" || s === "yes" || s === "1";
+    };
+
+    const formatCharacterLabel = (col) =>
+      col
+        .replace(/^has_/, "")
+        .replace(/_([ab])$/i, (_, suffix) => ` (${suffix.toUpperCase()})`)
+        .replace(/_/g, " ")
+        .replace(/\b\w/g, (ch) => ch.toUpperCase());
+
+    const counts = CHAR_COLUMNS.map((col) => {
+      const appearances = charRows.reduce((sum, row) => sum + (toBool(row?.[col]) ? 1 : 0), 0);
+      return {
+        key: col,
+        label: formatCharacterLabel(col),
+        count: appearances
+      };
+    }).sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+
+    const traces = [
+      {
+        x: counts.map((d) => d.label),
+        y: counts.map((d) => d.count),
+        type: "bar",
+        marker: {
+          color: "#8B19FF",
+          line: { color: "#ffffff", width: 0.5 }
+        },
+        hovertemplate: "%{x}: %{y} episodes<extra></extra>"
+      }
+    ];
+
+    const layout = {
+      title: { text: "Character appearances" },
+      paper_bgcolor: "transparent",
+      plot_bgcolor: "transparent",
+      xaxis: {
+        title: { text: "" },
+        categoryorder: "array",
+        categoryarray: counts.map((d) => d.label)
+      },
+      yaxis: {
+        title: { text: "Episodes" },
+        rangemode: "tozero"
+      }
+    };
+
+    const config = {
+      responsive: true
+    };
+
+    Plotly.newPlot("character-appearances-chart", traces, layout, config);
+  })();
+</script>
 
 In our regression model for character appearances, we also <span style="color:#8B19FF">need to control for the most influential episode attributes</span>, otherwise the effects of the character appearances will likely be confounded.
 
@@ -798,7 +1358,104 @@ Compared to the episode attributes model, the proportion of IMDb ratings explain
 
 Next, we want to understand how the choice of writers and directors impact episode ratings. A typical episode of _Fringe_ has one director and multiple writers. Across its entire run, there are many writers and directors, some with many episode credits and many with few. For the sake of a meaningful analysis, <span style="color:#8B19FF">we exclude all writers and directors who have less than four episode credits under their belt.</span>
 
-<span style="color:red">[TO-DO: Bar charts for writers and directors]</span>
+<div id="writer-appearances-chart"></div>
+<div id="director-appearances-chart"></div>
+
+<script src="https://cdn.plot.ly/plotly-3.1.0.min.js"></script>
+<script>
+  (() => {
+    const creditRows = [
+      {% for row in site.data.2026-12-31-fringe-analysis.fringe_data %}
+        {{ row | jsonify }}{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ];
+
+    const toBool = (val) => {
+      if (typeof val === "boolean") return val;
+      if (typeof val === "number") return val === 1;
+      if (val === null || val === undefined) return false;
+      const s = String(val).trim().toLowerCase();
+      return s === "true" || s === "yes" || s === "1";
+    };
+
+    const formatCreditName = (rawName) =>
+      rawName
+        .replace(/^[\s_]+|[\s_]+$/g, "")
+        .split(/[\s_]+/)
+        .filter(Boolean)
+        .map((part) => (part.length === 1 ? `${part.toUpperCase()}.` : part.charAt(0).toUpperCase() + part.slice(1)))
+        .join(" ");
+
+    const buildCreditCounts = (prefix) => {
+      const regex = new RegExp(`^${prefix}[_\\s]+(.+)$`, "i");
+      const allKeys = [...new Set(creditRows.flatMap((row) => Object.keys(row || {})))];
+
+      const matches = allKeys
+        .map((col) => {
+          const m = col.match(regex);
+          return m ? { col, label: formatCreditName(m[1]) } : null;
+        })
+        .filter(Boolean);
+
+      return matches
+        .map(({ col, label }) => ({
+          key: col,
+          label,
+          count: creditRows.reduce((sum, row) => sum + (toBool(row?.[col]) ? 1 : 0), 0)
+        }))
+        .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+    };
+
+    const renderCreditBarChart = (containerId, title, xTitle, data) => {
+      const traces = [
+        {
+          x: data.map((d) => d.label),
+          y: data.map((d) => d.count),
+          type: "bar",
+          marker: {
+            color: "#8B19FF",
+            line: { color: "#ffffff", width: 0.5 }
+          },
+          hovertemplate: "%{x}: %{y} episodes<extra></extra>"
+        }
+      ];
+
+      const layout = {
+        title: { text: title },
+        paper_bgcolor: "transparent",
+        plot_bgcolor: "transparent",
+        xaxis: {
+          title: { text: "" },
+          categoryorder: "array",
+          categoryarray: data.map((d) => d.label)
+        },
+        yaxis: {
+          title: { text: "Episodes" },
+          rangemode: "tozero"
+        }
+      };
+
+      Plotly.newPlot(containerId, traces, layout, { responsive: true });
+    };
+
+    const writerCounts = buildCreditCounts("writer");
+    const directorCounts = buildCreditCounts("director");
+
+    renderCreditBarChart(
+      "writer-appearances-chart",
+      "Episodes by writer",
+      "Writer",
+      writerCounts
+    );
+
+    renderCreditBarChart(
+      "director-appearances-chart",
+      "Episodes by director",
+      "Director",
+      directorCounts
+    );
+  })();
+</script>
 
 For the regression model based on writers and directors, we simply pool all writers and directors into the model (and do backwards elimination as usual). The only control variable we keep is episode number to factor in survivorship bias. <span style="color:lightgrey">Also, there are a few duos who always collaborate on the same episodes. These are the writing duos Ashley Edward Miller & Zack Stentz, and Glen Whitman & Robert Chiapetta. In order for the regression to work, we need to drop one of each duo, but we interpret the effect of the remaining writer as the effect of the duo together.</span>
 
